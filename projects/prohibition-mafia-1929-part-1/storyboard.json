@@ -1,0 +1,428 @@
+{
+  "slug": "prohibition-mafia-1929-part-1",
+  "title": "How Prohibition, Mafia Wars, and the 1929 Crash Nearly Broke America",
+  "voice": "en-US-ChristopherNeural",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "showCaptions": true,
+  "archivalAssets": [
+    {
+      "name": "wall-street-1929",
+      "query": "New York Stock Exchange 1929 Wall Street crowd"
+    },
+    {
+      "name": "prohibition-barrels",
+      "query": "Prohibition agents pouring liquor barrels 1920s"
+    },
+    {
+      "name": "al-capone-1930",
+      "query": "Al Capone mugshot 1931"
+    },
+    {
+      "name": "alcatraz-island",
+      "query": "Alcatraz Island prison historical photograph"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook-title",
+      "type": "TitleCard",
+      "startFrame": 0,
+      "durationInFrames": 900,
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.48 },
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.45, "volume": 0.38 }
+      ],
+      "props": {
+        "chapterNumber": "PART I",
+        "eyebrow": "HISTORY RECLAIMED // AMERICAN CHRONICLES",
+        "title": "How Prohibition, Mafia Wars, and the 1929 Crash Nearly Broke America",
+        "subtitle": "From the 18th Amendment and Chicago's Beer Wars to the eve of the Great Depression.",
+        "yearLabel": "1918 - 1931",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/wall-street-1929.jpg"
+      }
+    },
+    {
+      "id": "wall-street-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "Just over a century",
+      "startFrame": 900,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "LOWER MANHATTAN, NYC",
+        "title": "The New York Stock Exchange",
+        "subtitle": "Epicenter of the 1929 financial chain reaction"
+      },
+      "sfx": [
+        { "file": "camera_shutter.wav", "offsetSeconds": 0.08, "volume": 0.5 }
+      ],
+      "props": {
+        "imageSrc": "archival/wall-street-1929.jpg",
+        "caption": "Crowds gathering outside the New York Stock Exchange on Wall Street during the 1929 crisis.",
+        "archiveSource": "LIBRARY OF CONGRESS // WIKIMEDIA COMMONS",
+        "year": "OCTOBER 1929",
+        "startScale": 1.04,
+        "endScale": 1.22,
+        "startX": -18,
+        "endX": 18,
+        "startY": -8,
+        "endY": 10,
+        "tiltDegrees": 2.0
+      }
+    },
+    {
+      "id": "chapter-1-title",
+      "type": "TitleCard",
+      "anchorPhrase": "It was November 1918",
+      "startFrame": 2700,
+      "durationInFrames": 900,
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ],
+      "props": {
+        "chapterNumber": "CHAPTER I",
+        "eyebrow": "THE NOBLE EXPERIMENT",
+        "title": "The 18th Amendment & The Crusade Against Alcohol",
+        "subtitle": "How a century-long temperance movement banned liquor across the entire United States.",
+        "yearLabel": "JANUARY 16, 1920",
+        "accentColor": "#69b7ff",
+        "backgroundImage": "archival/prohibition-barrels.jpg"
+      }
+    },
+    {
+      "id": "volstead-document",
+      "type": "DocumentCutout",
+      "anchorPhrase": "Through the ratification",
+      "startFrame": 3600,
+      "durationInFrames": 1800,
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.05, "volume": 0.56 },
+        { "file": "marker_highlight.wav", "offsetSeconds": 1.2, "volume": 0.54 }
+      ],
+      "props": {
+        "publication": "UNITED STATES CONSTITUTION // FEDERAL STATUTE",
+        "dateLabel": "JANUARY 16, 1920",
+        "stampText": "VOLSTEAD ACT",
+        "headline": "Manufacture and Sale of Intoxicating Liquors Outlawed",
+        "subheadline": "The 18th Amendment transforms American cities overnight at midnight.",
+        "archivalImageSrc": "archival/prohibition-barrels.jpg",
+        "bodyLines": [
+          "1. Section 1 prohibits the manufacture, sale, or transportation of intoxicating liquors within the United States.",
+          "2. Saloons and breweries shut down as federal agents empty barrels into city storm drains.",
+          "3. Grassroots groups like the WCTU and Anti-Saloon League hail the dawn of a sober republic."
+        ],
+        "highlights": [
+          { "lineIndex": 0, "color": "yellow", "triggerFrame": 45 },
+          { "lineIndex": 2, "color": "red", "triggerFrame": 210 }
+        ]
+      }
+    },
+    {
+      "id": "prohibition-barrels-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "To win over public",
+      "startFrame": 5400,
+      "durationInFrames": 2400,
+      "lowerThird": {
+        "tag": "FEDERAL ENFORCEMENT",
+        "title": "Prohibition Agents Destroy Seized Liquor",
+        "subtitle": "Vote Dry campaign and World War I grain conservation"
+      },
+      "sfx": [
+        { "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }
+      ],
+      "props": {
+        "imageSrc": "archival/prohibition-barrels.jpg",
+        "caption": "Federal Prohibition agents pouring confiscated alcohol into street drains under the Volstead Act.",
+        "archiveSource": "HISTORICAL ARCHIVE // WIKIMEDIA COMMONS",
+        "year": "1920 - 1923",
+        "startScale": 1.05,
+        "endScale": 1.2,
+        "startX": 16,
+        "endX": -16,
+        "startY": -8,
+        "endY": 8,
+        "tiltDegrees": 1.8
+      }
+    },
+    {
+      "id": "chapter-2-title",
+      "type": "TitleCard",
+      "anchorPhrase": "Passing a law banning",
+      "startFrame": 7800,
+      "durationInFrames": 900,
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.48 }
+      ],
+      "props": {
+        "chapterNumber": "CHAPTER II",
+        "eyebrow": "THE UNDERGROUND ECONOMY",
+        "title": "Speakeasies, Beer Wars, and the Rise of Al Capone",
+        "subtitle": "How bootlegging and Tommy Guns forged America's most powerful crime syndicate.",
+        "yearLabel": "1920 - 1929",
+        "accentColor": "#e05a47",
+        "backgroundImage": "archival/al-capone-1930.jpg"
+      }
+    },
+    {
+      "id": "bootlegging-routes-map",
+      "type": "MapScene",
+      "anchorPhrase": "Smugglers known as",
+      "startFrame": 8700,
+      "durationInFrames": 2400,
+      "lowerThird": {
+        "tag": "SMUGGLING CORRIDORS",
+        "title": "North American Bootlegging Network",
+        "subtitle": "Whiskey corridors from Canada, Mexico, and Rum Row into Chicago and NYC"
+      },
+      "sfx": [
+        { "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.6 },
+        { "file": "typewriter_click.wav", "offsetSeconds": 1.2, "volume": 0.35 }
+      ],
+      "props": {
+        "projection": "naturalEarth",
+        "fromCenter": [-92, 41],
+        "toCenter": [-85, 39],
+        "fromZoom": 1.85,
+        "toZoom": 2.45,
+        "highlightedCountries": ["United States of America", "Canada", "Mexico"],
+        "routes": [
+          {
+            "id": "canada-chicago",
+            "color": "#f5b942",
+            "dashed": true,
+            "points": [[-79.38, 43.65], [-83.04, 42.33], [-87.63, 41.88]]
+          },
+          {
+            "id": "mexico-chicago",
+            "color": "#e05a47",
+            "dashed": true,
+            "points": [[-99.13, 25.68], [-95.36, 29.76], [-87.63, 41.88]]
+          },
+          {
+            "id": "rum-row-nyc",
+            "color": "#69b7ff",
+            "dashed": true,
+            "points": [[-68.0, 39.5], [-74.0, 40.71], [-87.63, 41.88]]
+          }
+        ],
+        "pins": [
+          { "coordinates": [-87.63, 41.88], "label": "Chicago", "sublabel": "OUTFIT HQ", "appearAtProgress": 0.08, "color": "#e05a47" },
+          { "coordinates": [-74.0, 40.71], "label": "New York", "sublabel": "RUM ROW PORT", "appearAtProgress": 0.38, "color": "#69b7ff" },
+          { "coordinates": [-99.13, 25.68], "label": "Rio Grande", "sublabel": "SOUTHERN BORDER", "appearAtProgress": 0.68, "color": "#f5b942" }
+        ]
+      }
+    },
+    {
+      "id": "al-capone-portrait",
+      "type": "KenBurns",
+      "anchorPhrase": "Behind closed doors",
+      "startFrame": 11100,
+      "durationInFrames": 2400,
+      "lowerThird": {
+        "tag": "THE CHICAGO OUTFIT",
+        "title": "Alphonse 'Scarface' Capone (1899 - 1947)",
+        "subtitle": "From Brooklyn bouncer to absolute boss of Chicago's underworld"
+      },
+      "sfx": [
+        { "file": "camera_shutter.wav", "offsetSeconds": 0.05, "volume": 0.52 }
+      ],
+      "props": {
+        "imageSrc": "archival/al-capone-1930.jpg",
+        "caption": "Al Capone took command of the Chicago Outfit at age 26 after Johnny Torrio retired in 1925.",
+        "archiveSource": "FEDERAL BUREAU OF INVESTIGATION // PUBLIC DOMAIN",
+        "year": "1925 - 1931",
+        "startScale": 1.04,
+        "endScale": 1.18,
+        "startX": -12,
+        "endX": 14,
+        "startY": -6,
+        "endY": 8,
+        "tiltDegrees": 1.9
+      }
+    },
+    {
+      "id": "valentines-massacre-doc",
+      "type": "DocumentCutout",
+      "anchorPhrase": "The most chilling display",
+      "startFrame": 13500,
+      "durationInFrames": 2100,
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.05, "volume": 0.56 },
+        { "file": "marker_highlight.wav", "offsetSeconds": 1.4, "volume": 0.55 }
+      ],
+      "props": {
+        "publication": "CHICAGO SPECIAL EDITION // CRIME DESK",
+        "dateLabel": "FEBRUARY 14, 1929",
+        "stampText": "UNSOLVED MASSACRE",
+        "headline": "Seven Rival Gangsters Executed in North Clark Street Garage",
+        "subheadline": "Gunmen disguised in police uniforms fire over seventy rounds in broad daylight.",
+        "archivalImageSrc": "archival/al-capone-1930.jpg",
+        "bodyLines": [
+          "1. Four assailants arrived in a sedan resembling a police cruiser at 2122 North Clark Street.",
+          "2. Seven members of George 'Bugs' Moran's North Side Gang surrendered their weapons against the brick wall.",
+          "3. Over 70 submachine gun and shotgun rounds ended the rival threat; no killer was ever convicted."
+        ],
+        "highlights": [
+          { "lineIndex": 1, "color": "yellow", "triggerFrame": 40 },
+          { "lineIndex": 2, "color": "red", "triggerFrame": 160 }
+        ]
+      }
+    },
+    {
+      "id": "capone-empire-chart",
+      "type": "DataChart",
+      "anchorPhrase": "Capone loved reminding",
+      "startFrame": 15600,
+      "durationInFrames": 2400,
+      "sfx": [
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.15, "volume": 0.45 }
+      ],
+      "props": {
+        "mode": "bar",
+        "title": "Estimated Annual Revenue of Capone's Chicago Empire (1929)",
+        "subtitle": "Tax-free underground cash flow in millions of 1929 U.S. dollars",
+        "prefix": "$",
+        "unit": "M",
+        "sourceNote": "U.S. TREASURY & HISTORICAL ESTIMATES (1929 USD)",
+        "data": [
+          { "label": "Bootleg Beer & Liquor", "value": 60, "color": "#f5b942" },
+          { "label": "Illegal Gambling & Tracks", "value": 25, "color": "#e05a47" },
+          { "label": "Vice & Nightclubs", "value": 10, "color": "#69b7ff" },
+          { "label": "Racketeering & Protection", "value": 5, "color": "#98c379" }
+        ]
+      }
+    },
+    {
+      "id": "chapter-3-title",
+      "type": "TitleCard",
+      "anchorPhrase": "While Capone was building",
+      "startFrame": 18000,
+      "durationInFrames": 1200,
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ],
+      "props": {
+        "chapterNumber": "CHAPTER III",
+        "eyebrow": "THE COLLAPSE OF ENFORCEMENT",
+        "title": "Hypocrisy, Poisoned Liquor, and Capone's Downfall",
+        "subtitle": "From White House poker rooms to the Treasury accountants who put Scarface behind bars.",
+        "yearLabel": "1921 - 1947",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/alcatraz-island.jpg"
+      }
+    },
+    {
+      "id": "prohibition-timeline",
+      "type": "HistoricalTimeline",
+      "anchorPhrase": "By the late 1920s",
+      "startFrame": 19200,
+      "durationInFrames": 1800,
+      "sfx": [
+        { "file": "map_whoosh.wav", "offsetSeconds": 0.1, "volume": 0.5 }
+      ],
+      "props": {
+        "eraTitle": "Rise and Fall of the Prohibition Era",
+        "startYear": 1918,
+        "endYear": 1947,
+        "accentColor": "#f5b942",
+        "milestones": [
+          {
+            "year": 1920,
+            "yearDisplay": "JAN 1920",
+            "title": "18th Amendment Enforced",
+            "description": "Volstead Act bans commercial alcohol nationwide.",
+            "highlight": true
+          },
+          {
+            "year": 1925,
+            "yearDisplay": "1925",
+            "title": "Capone Takes Chicago",
+            "description": "At age 26, Al Capone leads the Chicago Outfit."
+          },
+          {
+            "year": 1929,
+            "yearDisplay": "1929",
+            "title": "Massacre & Wall St. Crash",
+            "description": "St. Valentine's Day Massacre and Black Tuesday shake America.",
+            "highlight": true
+          },
+          {
+            "year": 1931,
+            "yearDisplay": "OCT 1931",
+            "title": "Tax Evasion Conviction",
+            "description": "Treasury agents convict Capone; sentenced to 11 years."
+          },
+          {
+            "year": 1947,
+            "yearDisplay": "JAN 1947",
+            "title": "End of an Era",
+            "description": "Capone dies in Miami Beach after release from Alcatraz."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tax-evasion-document",
+      "type": "DocumentCutout",
+      "anchorPhrase": "For years FBI agents",
+      "startFrame": 21000,
+      "durationInFrames": 1800,
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.05, "volume": 0.55 },
+        { "file": "marker_highlight.wav", "offsetSeconds": 1.1, "volume": 0.54 }
+      ],
+      "props": {
+        "publication": "U.S. TREASURY DEPARTMENT // SPECIAL INTELLIGENCE UNIT",
+        "dateLabel": "OCTOBER 1931 // FEDERAL VERDICT",
+        "stampText": "CONVICTED",
+        "headline": "Forensic Accountants Bring Down Al Capone on Tax Evasion",
+        "subheadline": "Special Agent Frank Wilson traces secret gambling ledgers straight to Scarface.",
+        "archivalImageSrc": "archival/alcatraz-island.jpg",
+        "bodyLines": [
+          "1. Unable to convict on murder charges, Treasury investigators followed Capone's lavish spending.",
+          "2. Secret betting ledgers proved millions in undeclared income flowed directly to 'Al'.",
+          "3. Sentenced to 11 years in federal prison, Capone was transferred to Alcatraz Island."
+        ],
+        "highlights": [
+          { "lineIndex": 1, "color": "yellow", "triggerFrame": 45 },
+          { "lineIndex": 2, "color": "red", "triggerFrame": 170 }
+        ]
+      }
+    },
+    {
+      "id": "alcatraz-closing",
+      "type": "KenBurns",
+      "anchorPhrase": "Behind bars Capone",
+      "startFrame": 22800,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "SAN FRANCISCO BAY // NEXT: WALL STREET",
+        "title": "Alcatraz Federal Penitentiary",
+        "subtitle": "Capone's downfall clears the stage for the 1929 Crash"
+      },
+      "sfx": [
+        { "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 },
+        { "file": "bass_riser.wav", "offsetSeconds": 2.0, "volume": 0.38 }
+      ],
+      "props": {
+        "imageSrc": "archival/alcatraz-island.jpg",
+        "caption": "Alcatraz Island fortress, where Al Capone served time before his 1939 medical release.",
+        "archiveSource": "NATIONAL ARCHIVES // WIKIMEDIA COMMONS",
+        "year": "1934 - 1947",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": 14,
+        "endX": -14,
+        "startY": -6,
+        "endY": 8,
+        "tiltDegrees": 2.0
+      }
+    }
+  ],
+  "totalFrames": 24600,
+  "durationSeconds": 820,
+  "words": []
+}

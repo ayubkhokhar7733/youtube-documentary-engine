@@ -8,8 +8,9 @@ on:
         required: true
         type: string
       transcript:
-        description: "Paste full multi-paragraph narration transcript (from Gemini or ChatGPT)"
-        required: true
+        description: "Paste narration transcript (leave blank if rendering an existing project slug in projects/)"
+        required: false
+        default: ""
         type: string
       slug:
         description: "Optional project slug (leave blank to auto-generate from title)"
@@ -77,7 +78,7 @@ permissions:
 jobs:
   render-documentary:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
 
     steps:
       - name: Checkout repository
@@ -119,7 +120,7 @@ jobs:
           pipeline/.venv/bin/pip install --upgrade pip
           pipeline/.venv/bin/pip install edge-tts faster-whisper numpy scipy requests google-api-python-client google-auth-oauthlib google-auth-httplib2
 
-      - name: Build script.md and storyboard.json from workflow inputs
+      - name: Prepare episode project (use existing slug or build from transcript)
         id: prep
         env:
           EPISODE_TITLE: ${{ inputs.title }}
@@ -128,7 +129,13 @@ jobs:
           EPISODE_VOICE: ${{ inputs.voice }}
           EPISODE_ACCENT: ${{ inputs.accent_color }}
           EPISODE_ARCHIVAL_QUERY: ${{ inputs.archival_query }}
-        run: node pipeline/create_from_inputs.mjs
+        run: |
+          if [ -n "$EPISODE_SLUG" ] && [ -f "projects/$EPISODE_SLUG/storyboard.json" ] && [ -z "$EPISODE_TRANSCRIPT" ]; then
+            echo "[CI] Using pre-authored project: projects/$EPISODE_SLUG"
+            echo "slug=$EPISODE_SLUG" >> "$GITHUB_OUTPUT"
+          else
+            node pipeline/create_from_inputs.mjs
+          fi
 
       - name: Run full 1080p30 documentary production pipeline
         run: |
@@ -179,4 +186,6 @@ jobs:
           pipeline/.venv/bin/python pipeline/youtube/upload_youtube.py \
             --video "projects/${{ steps.prep.outputs.slug }}/final.mp4" \
             --title "${{ inputs.title }}" \
+            --description "Full documentary exploration on History Reclaimed: ${{ inputs.title }}." \
+            --tags "history,documentary,prohibition,al capone,1929 crash,great depression,american history" \
             --privacy "${{ inputs.youtube_privacy }}"
