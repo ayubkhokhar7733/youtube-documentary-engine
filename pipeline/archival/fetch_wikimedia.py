@@ -113,10 +113,16 @@ def search_and_download(query: str, out_dir: Path, limit: int = 1, prefix: str =
             img_filename = f"{base_slug}.jpg"
             img_path = out_dir / img_filename
 
-            img_resp = session.get(download_url, timeout=45)
-            if img_resp.status_code != 200 or len(img_resp.content) < 10_000:
-                time.sleep(0.3)
+            img_resp = None
+            for attempt in range(3):
+                r = session.get(download_url, timeout=45)
+                if r.status_code == 200 and len(r.content) >= 10_000:
+                    img_resp = r
+                    break
+                time.sleep(2.0 * (attempt + 1))
+            if img_resp is None:
                 continue
+            time.sleep(1.2)
 
             raw_path.write_bytes(img_resp.content)
             if ext != ".jpg":
