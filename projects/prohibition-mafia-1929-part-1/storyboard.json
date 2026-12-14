@@ -9,19 +9,19 @@
   "archivalAssets": [
     {
       "name": "wall-street-1929",
-      "query": "New York Stock Exchange 1929 Wall Street crowd"
+      "query": "Wall Street 1929"
     },
     {
       "name": "prohibition-barrels",
-      "query": "Prohibition agents pouring liquor barrels 1920s"
+      "query": "Prohibition liquor"
     },
     {
       "name": "al-capone-1930",
-      "query": "Al Capone mugshot 1931"
+      "query": "Al Capone"
     },
     {
       "name": "alcatraz-island",
-      "query": "Alcatraz Island prison historical photograph"
+      "query": "Alcatraz Island"
     }
   ],
   "scenes": [
