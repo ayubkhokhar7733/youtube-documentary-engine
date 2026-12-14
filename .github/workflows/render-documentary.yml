@@ -183,9 +183,19 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
         run: |
+          SLUG="${{ steps.prep.outputs.slug }}"
+          DESC_ARG=""
+          THUMB_ARG=""
+          if [ -f "projects/$SLUG/youtube_description.txt" ]; then
+            DESC_ARG="--description-file projects/$SLUG/youtube_description.txt"
+          fi
+          if [ -f "projects/$SLUG/thumbnail_1280x720.jpg" ]; then
+            THUMB_ARG="--thumbnail projects/$SLUG/thumbnail_1280x720.jpg"
+          fi
           pipeline/.venv/bin/python pipeline/youtube/upload_youtube.py \
-            --video "projects/${{ steps.prep.outputs.slug }}/final.mp4" \
+            --video "projects/$SLUG/final.mp4" \
             --title "${{ inputs.title }}" \
             --description "Full documentary exploration on History Reclaimed: ${{ inputs.title }}." \
-            --tags "history,documentary,prohibition,al capone,1929 crash,great depression,american history" \
-            --privacy "${{ inputs.youtube_privacy }}"
+            --tags "history,documentary,ww2,pacific war,battle of midway,iwo jima,okinawa,manhattan project,history reclaimed" \
+            --privacy "${{ inputs.youtube_privacy }}" \
+            $DESC_ARG $THUMB_ARG

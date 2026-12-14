@@ -7,12 +7,20 @@ to secrets/youtube_token.json, and prints the connected channel title.
 
 import argparse
 import json
+import socket
 from pathlib import Path
+import urllib3.util.connection as urllib3_cn
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 from google_auth_oauthlib.flow import InstalledAppFlow
 from googleapiclient.discovery import build
 
+# Force IPv4 on Windows to prevent WinError 10060 IPv6 connect timeouts to googleapis.com
+urllib3_cn.allowed_gai_family = lambda: socket.AF_INET
+
 SCOPES = [
     "https://www.googleapis.com/auth/youtube.upload",
+    "https://www.googleapis.com/auth/youtube",
     "https://www.googleapis.com/auth/youtube.readonly",
 ]
 
@@ -36,7 +44,15 @@ def main():
     token_path.parent.mkdir(parents=True, exist_ok=True)
 
     flow = InstalledAppFlow.from_client_secrets_file(str(client_secret_path), SCOPES)
-    creds = flow.run_local_server(port=0, access_type="offline", prompt="consent")
+    retry = Retry(total=4, connect=4, read=4, backoff_factor=1.0)
+    adapter = HTTPAdapter(max_retries=retry)
+    flow.oauth2session.mount("https://", adapter)
+    creds = flow.run_local_server(
+        port=8765,
+        open_browser=False,
+        access_type="offline",
+        prompt="consent",
+    )
 
     token_payload = {
         "token": creds.token,

@@ -1,0 +1,453 @@
+{
+  "slug": "ww2-pacific-atomic-part-2",
+  "title": "How America Became a Military Superpower in World War II (Part 2: The Pacific War & The Atomic Dawn)",
+  "voice": "en-US-ChristopherNeural",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "showCaptions": true,
+  "archivalAssets": [
+    { "name": "midway-1942", "query": "Battle of Midway" },
+    { "name": "b29-bomber", "query": "B-29 Superfortress" },
+    { "name": "iwo-jima-flag", "query": "Raising the Flag on Iwo Jima" },
+    { "name": "okinawa-1945", "query": "Battle of Okinawa" },
+    { "name": "trinity-nuclear", "query": "Trinity nuclear test" },
+    { "name": "uss-missouri-surrender", "query": "USS Missouri surrender" }
+  ],
+  "scenes": [
+    {
+      "id": "ch5-title",
+      "type": "TitleCard",
+      "startFrame": 0,
+      "durationInFrames": 900,
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.48 },
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.4, "volume": 0.38 }
+      ],
+      "props": {
+        "chapterNumber": "PART II // CHAPTER V",
+        "eyebrow": "HISTORY RECLAIMED // THE PACIFIC THEATER",
+        "title": "The Turning Point at Midway & Vengeance in the Pacific",
+        "subtitle": "How codebreakers, six minutes of dive-bombing, and Operation Vengeance broke Japan's naval dominance.",
+        "yearLabel": "1942 - 1943",
+        "accentColor": "#e05a47",
+        "backgroundImage": "archival/midway-1942.jpg"
+      }
+    },
+    {
+      "id": "midway-pacific-map",
+      "type": "MapScene",
+      "anchorPhrase": "Yamamoto set his sights",
+      "startFrame": 900,
+      "durationInFrames": 1500,
+      "lowerThird": {
+        "tag": "CENTRAL PACIFIC // JUNE 4, 1942",
+        "title": "The Ambush at Midway Atoll",
+        "subtitle": "U.S. cryptanalysts crack Japan's JN-25 naval code"
+      },
+      "sfx": [
+        { "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.6 },
+        { "file": "typewriter_click.wav", "offsetSeconds": 1.1, "volume": 0.36 }
+      ],
+      "props": {
+        "projection": "naturalEarth",
+        "fromCenter": [155, 28],
+        "toCenter": [172, 26],
+        "fromZoom": 1.45,
+        "toZoom": 2.1,
+        "highlightedCountries": ["Japan", "United States of America"],
+        "routes": [
+          {
+            "id": "midway-approach",
+            "color": "#e05a47",
+            "dashed": true,
+            "points": [[139.69, 35.68], [165.0, 31.0], [-177.37, 28.21]]
+          }
+        ],
+        "pins": [
+          { "coordinates": [139.69, 35.68], "label": "Tokyo", "sublabel": "IMPERIAL HQ", "appearAtProgress": 0.08, "color": "#e05a47" },
+          { "coordinates": [-177.37, 28.21], "label": "Midway Atoll", "sublabel": "CARRIER AMBUSH", "appearAtProgress": 0.4, "color": "#f5b942" },
+          { "coordinates": [-157.85, 21.31], "label": "Pearl Harbor", "sublabel": "HYPO CODEBREAKERS", "appearAtProgress": 0.72, "color": "#69b7ff" }
+        ]
+      }
+    },
+    {
+      "id": "midway-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "On June 4",
+      "startFrame": 2400,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "JUNE 4, 1942",
+        "title": "Six Minutes That Changed the Pacific",
+        "subtitle": "Four Japanese frontline aircraft carriers lost at Midway"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.52 }],
+      "props": {
+        "imageSrc": "archival/midway-1942.jpg",
+        "caption": "U.S. dive bombers crippled Akagi, Kaga, Soryu, and Hiryu, breaking the Imperial Japanese Navy.",
+        "archiveSource": "U.S. NAVY ARCHIVE // WIKIMEDIA COMMONS",
+        "year": "JUNE 1942",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": -16,
+        "endX": 16,
+        "startY": -8,
+        "endY": 8,
+        "tiltDegrees": 2.0
+      }
+    },
+    {
+      "id": "midway-losses-chart",
+      "type": "DataChart",
+      "anchorPhrase": "In less than six",
+      "startFrame": 4200,
+      "durationInFrames": 1500,
+      "sfx": [{ "file": "typewriter_click.wav", "offsetSeconds": 0.15, "volume": 0.44 }],
+      "props": {
+        "mode": "bar",
+        "title": "Aircraft Losses at the Battle of Midway (June 1942)",
+        "subtitle": "Japan lost four fleet carriers and its irreplaceable veteran aircrews",
+        "unit": " aircraft",
+        "sourceNote": "U.S. NAVAL HISTORY & HERITAGE COMMAND",
+        "data": [
+          { "label": "Japanese Aircraft Lost", "value": 248, "color": "#e05a47" },
+          { "label": "U.S. Aircraft Lost", "value": 150, "color": "#69b7ff" }
+        ]
+      }
+    },
+    {
+      "id": "ch6-title",
+      "type": "TitleCard",
+      "anchorPhrase": "To reach Japan",
+      "startFrame": 5700,
+      "durationInFrames": 900,
+      "sfx": [{ "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.46 }],
+      "props": {
+        "chapterNumber": "CHAPTER VI",
+        "eyebrow": "THE PACIFIC OFFENSIVE",
+        "title": "Island Hopping, Marianas & The Return to the Philippines",
+        "subtitle": "Bypassing fortified strongholds to put B-29 Superfortresses within striking range of Tokyo.",
+        "yearLabel": "1943 - 1945",
+        "accentColor": "#69b7ff",
+        "backgroundImage": "archival/b29-bomber.jpg"
+      }
+    },
+    {
+      "id": "island-hopping-map",
+      "type": "MapScene",
+      "anchorPhrase": "One by one",
+      "startFrame": 6600,
+      "durationInFrames": 1500,
+      "lowerThird": {
+        "tag": "AMPHIBIOUS ADVANCE",
+        "title": "The Island-Hopping Corridor",
+        "subtitle": "Guadalcanal to Saipan, Leyte Gulf, and mainland Japan"
+      },
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.6 }],
+      "props": {
+        "projection": "naturalEarth",
+        "fromCenter": [146, 5],
+        "toCenter": [134, 21],
+        "fromZoom": 1.65,
+        "toZoom": 2.35,
+        "highlightedCountries": ["Japan", "Philippines", "Papua New Guinea"],
+        "routes": [
+          {
+            "id": "island-hops",
+            "color": "#69b7ff",
+            "dashed": true,
+            "points": [[160.0, -9.4], [145.7, 15.2], [124.9, 11.2], [139.69, 35.68]]
+          }
+        ],
+        "pins": [
+          { "coordinates": [160.0, -9.4], "label": "Guadalcanal", "sublabel": "1942 FOOTHOLD", "appearAtProgress": 0.06, "color": "#69b7ff" },
+          { "coordinates": [145.7, 15.2], "label": "Saipan", "sublabel": "B-29 AIRBASES", "appearAtProgress": 0.36, "color": "#f5b942" },
+          { "coordinates": [124.9, 11.2], "label": "Leyte Gulf", "sublabel": "MACARTHUR RETURNS", "appearAtProgress": 0.68, "color": "#e05a47" }
+        ]
+      }
+    },
+    {
+      "id": "b29-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "Capturing Saipan",
+      "startFrame": 8100,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "MARIANAS AIRBASES",
+        "title": "The B-29 Superfortress Campaign",
+        "subtitle": "1,500-mile heavy bomber corridor to Japan's industrial heartland"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.05, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/b29-bomber.jpg",
+        "caption": "Long-range B-29 Superfortresses operating from Saipan, Tinian, and Guam targeted Japan's industrial cities.",
+        "archiveSource": "U.S. AIR FORCE // WIKIMEDIA COMMONS",
+        "year": "1944 - 1945",
+        "startScale": 1.05,
+        "endScale": 1.2,
+        "startX": 14,
+        "endX": -16,
+        "startY": -6,
+        "endY": 8,
+        "tiltDegrees": 1.9
+      }
+    },
+    {
+      "id": "leyte-document",
+      "type": "DocumentCutout",
+      "anchorPhrase": "Meanwhile in October",
+      "startFrame": 9900,
+      "durationInFrames": 1500,
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.05, "volume": 0.56 },
+        { "file": "marker_highlight.wav", "offsetSeconds": 1.1, "volume": 0.54 }
+      ],
+      "props": {
+        "publication": "PACIFIC COMMAND DISPATCH // LEYTE ISLAND",
+        "dateLabel": "OCTOBER 20, 1944",
+        "stampText": "LIBERATION",
+        "headline": "MacArthur Returns; Imperial Fleet Shattered at Leyte Gulf",
+        "subheadline": "Largest naval battle in modern history ends Japan's naval threat.",
+        "archivalImageSrc": "archival/b29-bomber.jpg",
+        "bodyLines": [
+          "1. General Douglas MacArthur waded ashore on Leyte Island, broadcasting: People of the Philippines, I have returned.",
+          "2. Offshore, the Battle of Leyte Gulf effectively ended the Imperial Japanese Navy as a fighting force.",
+          "3. Intense urban combat in Manila claimed over 100,000 Filipino civilians before liberation in March 1945."
+        ],
+        "highlights": [
+          { "lineIndex": 0, "color": "yellow", "triggerFrame": 35 },
+          { "lineIndex": 1, "color": "red", "triggerFrame": 140 }
+        ]
+      }
+    },
+    {
+      "id": "ch7-title",
+      "type": "TitleCard",
+      "anchorPhrase": "By early 1945",
+      "startFrame": 11400,
+      "durationInFrames": 900,
+      "sfx": [{ "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.48 }],
+      "props": {
+        "chapterNumber": "CHAPTER VII",
+        "eyebrow": "THE ROAD TO THE HOME ISLANDS",
+        "title": "Iwo Jima, Okinawa, and the Cost of Invading Japan",
+        "subtitle": "Volcanic tunnels, Kamikaze waves, and the staggering casualty projections that haunted Washington.",
+        "yearLabel": "FEB - JUNE 1945",
+        "accentColor": "#e05a47",
+        "backgroundImage": "archival/iwo-jima-flag.jpg"
+      }
+    },
+    {
+      "id": "iwo-jima-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "In February 1945",
+      "startFrame": 12300,
+      "durationInFrames": 1500,
+      "lowerThird": {
+        "tag": "MOUNT SURIBACHI // FEB 1945",
+        "title": "36 Days on Iwo Jima",
+        "subtitle": "26,000 U.S. casualties to secure an emergency B-29 landing strip"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.05, "volume": 0.52 }],
+      "props": {
+        "imageSrc": "archival/iwo-jima-flag.jpg",
+        "caption": "U.S. Marines raised the flag atop Mount Suribachi during 36 days of brutal fighting across volcanic ash.",
+        "archiveSource": "NATIONAL ARCHIVES // PUBLIC DOMAIN",
+        "year": "FEBRUARY 1945",
+        "startScale": 1.04,
+        "endScale": 1.18,
+        "startX": -12,
+        "endX": 14,
+        "startY": 8,
+        "endY": -8,
+        "tiltDegrees": 1.8
+      }
+    },
+    {
+      "id": "okinawa-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "Just weeks later",
+      "startFrame": 13800,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "OPERATION ICEBERG // APRIL 1945",
+        "title": "The Invasion of Okinawa",
+        "subtitle": "540,000 U.S. troops 350 miles south of mainland Japan"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/okinawa-1945.jpg",
+        "caption": "Operation Iceberg became the bloodiest battle of the Pacific War across 82 days of monsoon combat.",
+        "archiveSource": "U.S. MARINE CORPS // WIKIMEDIA COMMONS",
+        "year": "APRIL - JUNE 1945",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": 14,
+        "endX": -14,
+        "startY": -6,
+        "endY": 8,
+        "tiltDegrees": 2.0
+      }
+    },
+    {
+      "id": "okinawa-casualty-chart",
+      "type": "DataChart",
+      "anchorPhrase": "On the island itself",
+      "startFrame": 15600,
+      "durationInFrames": 1800,
+      "sfx": [{ "file": "typewriter_click.wav", "offsetSeconds": 0.15, "volume": 0.44 }],
+      "props": {
+        "mode": "bar",
+        "title": "The Human Cost of Okinawa (April - June 1945)",
+        "subtitle": "Staggering casualties that shaped Washington's invasion projections",
+        "unit": "",
+        "sourceNote": "ALLIED & HISTORICAL CASUALTY RECORDS (1945)",
+        "data": [
+          { "label": "Okinawan Civilians Lost", "value": 95000, "color": "#e05a47" },
+          { "label": "Japanese Troops Killed", "value": 90000, "color": "#f5b942" },
+          { "label": "U.S. Troops Wounded", "value": 37000, "color": "#69b7ff" },
+          { "label": "U.S. Troops Killed", "value": 12500, "color": "#98c379" }
+        ]
+      }
+    },
+    {
+      "id": "ch8-title",
+      "type": "TitleCard",
+      "anchorPhrase": "To avoid a bloody",
+      "startFrame": 17400,
+      "durationInFrames": 900,
+      "sfx": [{ "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.5 }],
+      "props": {
+        "chapterNumber": "CHAPTER VIII",
+        "eyebrow": "THE ATOMIC DAWN",
+        "title": "The Manhattan Project & The Atomic Bombings",
+        "subtitle": "From the Trinity test in New Mexico to Hiroshima and Nagasaki.",
+        "yearLabel": "JULY - AUG 1945",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/trinity-nuclear.jpg"
+      }
+    },
+    {
+      "id": "trinity-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "On July 16",
+      "startFrame": 18300,
+      "durationInFrames": 1500,
+      "lowerThird": {
+        "tag": "NEW MEXICO DESERT // JULY 16, 1945",
+        "title": "The Trinity Nuclear Test",
+        "subtitle": "First detonation of a plutonium weapon under J. Robert Oppenheimer"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.52 }],
+      "props": {
+        "imageSrc": "archival/trinity-nuclear.jpg",
+        "caption": "The Trinity detonation vaporized its 100-foot steel tower and turned desert sand into radioactive glass.",
+        "archiveSource": "LOS ALAMOS ARCHIVE // PUBLIC DOMAIN",
+        "year": "JULY 16, 1945",
+        "startScale": 1.04,
+        "endScale": 1.22,
+        "startX": -10,
+        "endX": 10,
+        "startY": 8,
+        "endY": -10,
+        "tiltDegrees": 1.8
+      }
+    },
+    {
+      "id": "hiroshima-nagasaki-doc",
+      "type": "DocumentCutout",
+      "anchorPhrase": "At 8:15",
+      "startFrame": 19800,
+      "durationInFrames": 2100,
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.05, "volume": 0.56 },
+        { "file": "marker_highlight.wav", "offsetSeconds": 1.2, "volume": 0.54 }
+      ],
+      "props": {
+        "publication": "SPECIAL WAR BULLETIN // AUGUST 1945",
+        "dateLabel": "AUGUST 6 & 9, 1945",
+        "stampText": "ATOMIC AGE",
+        "headline": "Atomic Bombs Strike Hiroshima and Nagasaki",
+        "subheadline": "B-29 bombers Enola Gay and Bockscar unleash unprecedented destruction.",
+        "archivalImageSrc": "archival/trinity-nuclear.jpg",
+        "bodyLines": [
+          "1. On August 6, 1945 at 8:15 a.m., Enola Gay dropped Little Boy over Hiroshima, killing an estimated 140,000 by year's end.",
+          "2. On August 9, hours after the Soviet invasion of Manchuria, Bockscar dropped Fat Man on Nagasaki.",
+          "3. Faced with nuclear devastation and Soviet advance, Emperor Hirohito announced Japan's surrender on August 15."
+        ],
+        "highlights": [
+          { "lineIndex": 0, "color": "yellow", "triggerFrame": 35 },
+          { "lineIndex": 2, "color": "red", "triggerFrame": 180 }
+        ]
+      }
+    },
+    {
+      "id": "surrender-missouri-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "On September 2",
+      "startFrame": 21900,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "TOKYO BAY // SEPTEMBER 2, 1945",
+        "title": "Instrument of Surrender Aboard USS Missouri",
+        "subtitle": "World War II ends; America emerges as an unmatched superpower"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/uss-missouri-surrender.jpg",
+        "caption": "Japanese officials signed the formal Instrument of Surrender aboard USS Missouri before General MacArthur.",
+        "archiveSource": "U.S. NATIONAL ARCHIVES // PUBLIC DOMAIN",
+        "year": "SEPTEMBER 2, 1945",
+        "startScale": 1.04,
+        "endScale": 1.18,
+        "startX": 14,
+        "endX": -14,
+        "startY": -6,
+        "endY": 8,
+        "tiltDegrees": 1.9
+      }
+    },
+    {
+      "id": "pacific-timeline-outro",
+      "type": "HistoricalTimeline",
+      "anchorPhrase": "Victory came at a steep",
+      "startFrame": 23700,
+      "durationInFrames": 1800,
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.5 }],
+      "props": {
+        "eraTitle": "From Midway to Global Superpower (1942 - 1945)",
+        "startYear": 1942,
+        "endYear": 1946,
+        "accentColor": "#f5b942",
+        "milestones": [
+          { "year": 1942, "yearDisplay": "JUN 1942", "title": "Battle of Midway", "description": "U.S. Navy sinks four Japanese fleet carriers.", "highlight": true },
+          { "year": 1944, "yearDisplay": "OCT 1944", "title": "Leyte Gulf & Marianas", "description": "B-29 airbases built; Japan's navy neutralized." },
+          { "year": 1945, "yearDisplay": "APR 1945", "title": "Iwo Jima & Okinawa", "description": "Bloodiest island battles of the Pacific War." },
+          { "year": 1945.6, "yearDisplay": "AUG 1945", "title": "Atomic Dawn", "description": "Hiroshima, Nagasaki, and Japan's surrender.", "highlight": true },
+          { "year": 1946, "yearDisplay": "POSTWAR", "title": "Cold War Begins", "description": "U.S. and Soviet rivalry reshapes the globe." }
+        ]
+      }
+    },
+    {
+      "id": "cold-war-cliffhanger",
+      "type": "TitleCard",
+      "anchorPhrase": "Yet the moment",
+      "startFrame": 25500,
+      "durationInFrames": 1500,
+      "sfx": [{ "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.45 }],
+      "props": {
+        "chapterNumber": "NEXT EPISODE",
+        "eyebrow": "HISTORY RECLAIMED // COMING SOON",
+        "title": "The Atomic Age & The Cold War Standoff",
+        "subtitle": "How the wartime alliance with Stalin fractured into the Korean War and the brink of nuclear extinction.",
+        "yearLabel": "1945 - 1991",
+        "accentColor": "#69b7ff",
+        "backgroundImage": "archival/trinity-nuclear.jpg"
+      }
+    }
+  ],
+  "totalFrames": 27000,
+  "durationSeconds": 900,
+  "words": []
+}
