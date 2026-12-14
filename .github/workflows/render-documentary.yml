@@ -1,0 +1,156 @@
+name: Render 1080p30 Documentary Video
+
+on:
+  workflow_dispatch:
+    inputs:
+      title:
+        description: "Episode Title (e.g. How the Panama Canal Changed Global Trade)"
+        required: true
+        type: string
+      transcript:
+        description: "Paste full multi-paragraph narration transcript (from Gemini or ChatGPT)"
+        required: true
+        type: string
+      slug:
+        description: "Optional project slug (leave blank to auto-generate from title)"
+        required: false
+        default: ""
+        type: string
+      voice:
+        description: "Edge-TTS Narrator Voice"
+        required: false
+        default: "en-US-ChristopherNeural"
+        type: choice
+        options:
+          - en-US-ChristopherNeural
+          - en-US-BrianNeural
+          - en-US-GuyNeural
+          - en-GB-RyanNeural
+          - en-US-AriaNeural
+      whisper_model:
+        description: "faster-whisper alignment model"
+        required: false
+        default: "base"
+        type: choice
+        options:
+          - base
+          - small
+          - tiny
+      accent_color:
+        description: "Editorial accent color"
+        required: false
+        default: "#f5b942"
+        type: choice
+        options:
+          - "#f5b942"
+          - "#e05a47"
+          - "#69b7ff"
+          - "#6bc481"
+      archival_query:
+        description: "Optional Wikimedia Commons search query (leave blank to auto-search from title)"
+        required: false
+        default: ""
+        type: string
+      publish_release:
+        description: "Also attach final.mp4 to a GitHub Release for 1-click download"
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  render-documentary:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: engine/package-lock.json
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install system packages (FFmpeg + Chromium libs)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64 || \
+          sudo apt-get install -y --no-install-recommends ffmpeg libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2
+
+      - name: Install Remotion engine dependencies
+        working-directory: engine
+        run: npm ci --no-audit --no-fund
+
+      - name: Cache Python virtualenv
+        id: venv-cache
+        uses: actions/cache@v4
+        with:
+          path: pipeline/.venv
+          key: venv-ubuntu-py312-v1
+
+      - name: Create Python virtualenv and install audio/SFX dependencies
+        if: steps.venv-cache.outputs.cache-hit != 'true'
+        run: |
+          python3 -m venv pipeline/.venv
+          pipeline/.venv/bin/pip install --upgrade pip
+          pipeline/.venv/bin/pip install edge-tts faster-whisper numpy scipy requests
+
+      - name: Build script.md and storyboard.json from workflow inputs
+        id: prep
+        env:
+          EPISODE_TITLE: ${{ inputs.title }}
+          EPISODE_SLUG: ${{ inputs.slug }}
+          EPISODE_TRANSCRIPT: ${{ inputs.transcript }}
+          EPISODE_VOICE: ${{ inputs.voice }}
+          EPISODE_ACCENT: ${{ inputs.accent_color }}
+          EPISODE_ARCHIVAL_QUERY: ${{ inputs.archival_query }}
+        run: node pipeline/create_from_inputs.mjs
+
+      - name: Run full 1080p30 documentary production pipeline
+        run: |
+          node pipeline/produce.mjs \
+            --project "${{ steps.prep.outputs.slug }}" \
+            --voice "${{ inputs.voice }}" \
+            --whisper-model "${{ inputs.whisper_model }}"
+
+      - name: Verify final MP4 with ffprobe
+        run: |
+          ffprobe -v error \
+            -show_entries format=filename,duration,size,bit_rate \
+            -show_entries stream=index,codec_name,codec_type,width,height,r_frame_rate,sample_rate,channels \
+            -of json "projects/${{ steps.prep.outputs.slug }}/final.mp4"
+
+      - name: Upload final.mp4 as Workflow Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.prep.outputs.slug }}-final-mp4
+          path: projects/${{ steps.prep.outputs.slug }}/final.mp4
+          retention-days: 30
+
+      - name: Upload QA Contact Sheet and Keyframes
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.prep.outputs.slug }}-qa-frames
+          path: projects/${{ steps.prep.outputs.slug }}/qa/
+          retention-days: 14
+
+      - name: Publish GitHub Release with final.mp4
+        if: ${{ inputs.publish_release }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="video-${{ steps.prep.outputs.slug }}-${{ github.run_number }}"
+          gh release create "$TAG" \
+            "projects/${{ steps.prep.outputs.slug }}/final.mp4" \
+            --title "${{ inputs.title }} (#${{ github.run_number }})" \
+            --notes "Rendered 1920x1080 30fps documentary via GitHub Actions. Voice: ${{ inputs.voice }}."
