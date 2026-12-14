@@ -9,7 +9,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { stageAssetsForProject } from "../stage_assets.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -228,7 +228,7 @@ export function runQaInspection(slug, options = {}) {
   return { qaDir, reviewHtmlPath, keyframesCount: records.length, bundleDir, propsPath };
 }
 
-if (import.meta.url === `file:///${process.argv[1].replace(/\\/g, "/")}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
   const args = parseArgs(process.argv);
   if (!args.project) {
     console.error("Usage: node pipeline/qa/inspect_frames.mjs --project <video-slug>");

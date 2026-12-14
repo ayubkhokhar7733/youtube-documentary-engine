@@ -7,7 +7,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, "..");
@@ -70,7 +70,7 @@ export function stageAssetsForProject(slug) {
   return { publicDir, stagedAudioRel };
 }
 
-if (import.meta.url === `file:///${process.argv[1].replace(/\\/g, "/")}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
   const slugIdx = process.argv.indexOf("--project");
   const slug = slugIdx !== -1 ? process.argv[slugIdx + 1] : undefined;
   stageAssetsForProject(slug);
