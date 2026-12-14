@@ -10,6 +10,7 @@ import argparse
 import html
 import json
 import re
+import subprocess
 import time
 from pathlib import Path
 import requests
@@ -108,7 +109,8 @@ def search_and_download(query: str, out_dir: Path, limit: int = 1, prefix: str =
 
             ext = ".jpg" if mime == "image/jpeg" else ".png"
             base_slug = prefix if (prefix and limit == 1) else f"{prefix + '-' if prefix else ''}{slugify(active_query)}-{len(downloaded) + 1}"
-            img_filename = f"{base_slug}{ext}"
+            raw_path = out_dir / f"{base_slug}{ext}"
+            img_filename = f"{base_slug}.jpg"
             img_path = out_dir / img_filename
 
             img_resp = session.get(download_url, timeout=45)
@@ -116,7 +118,13 @@ def search_and_download(query: str, out_dir: Path, limit: int = 1, prefix: str =
                 time.sleep(0.3)
                 continue
 
-            img_path.write_bytes(img_resp.content)
+            raw_path.write_bytes(img_resp.content)
+            if ext != ".jpg":
+                subprocess.run(
+                    ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(raw_path), "-q:v", "2", str(img_path)],
+                    check=True,
+                )
+                raw_path.unlink(missing_ok=True)
 
             record = {
                 "filename": img_filename,
