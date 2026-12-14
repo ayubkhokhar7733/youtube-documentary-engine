@@ -9,7 +9,7 @@
   "archivalAssets": [
     { "name": "midway-1942", "query": "Battle of Midway" },
     { "name": "b29-bomber", "query": "B-29 Superfortress" },
-    { "name": "iwo-jima-flag", "query": "Raising the Flag on Iwo Jima" },
+    { "name": "iwo-jima-flag", "query": "Iwo Jima" },
     { "name": "okinawa-1945", "query": "Battle of Okinawa" },
     { "name": "trinity-nuclear", "query": "Trinity nuclear test" },
     { "name": "uss-missouri-surrender", "query": "USS Missouri surrender" }
