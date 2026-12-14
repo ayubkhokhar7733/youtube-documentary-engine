@@ -21,3 +21,6 @@ projects/*/qa/_remotion_props.json
 Thumbs.db
 *.log
 .env
+secrets/
+client_secret*.json
+youtube_token.json

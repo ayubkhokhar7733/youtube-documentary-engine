@@ -56,6 +56,20 @@ on:
         required: false
         default: true
         type: boolean
+      upload_to_youtube:
+        description: "Upload final.mp4 directly to connected YouTube channel"
+        required: false
+        default: false
+        type: boolean
+      youtube_privacy:
+        description: "YouTube privacy status when uploading"
+        required: false
+        default: "unlisted"
+        type: choice
+        options:
+          - unlisted
+          - private
+          - public
 
 permissions:
   contents: write
@@ -96,14 +110,14 @@ jobs:
         uses: actions/cache@v4
         with:
           path: pipeline/.venv
-          key: venv-ubuntu-py312-v1
+          key: venv-ubuntu-py312-v2
 
-      - name: Create Python virtualenv and install audio/SFX dependencies
+      - name: Create Python virtualenv and install audio/SFX/YouTube dependencies
         if: steps.venv-cache.outputs.cache-hit != 'true'
         run: |
           python3 -m venv pipeline/.venv
           pipeline/.venv/bin/pip install --upgrade pip
-          pipeline/.venv/bin/pip install edge-tts faster-whisper numpy scipy requests
+          pipeline/.venv/bin/pip install edge-tts faster-whisper numpy scipy requests google-api-python-client google-auth-oauthlib google-auth-httplib2
 
       - name: Build script.md and storyboard.json from workflow inputs
         id: prep
@@ -154,3 +168,15 @@ jobs:
             "projects/${{ steps.prep.outputs.slug }}/final.mp4" \
             --title "${{ inputs.title }} (#${{ github.run_number }})" \
             --notes "Rendered 1920x1080 30fps documentary via GitHub Actions. Voice: ${{ inputs.voice }}."
+
+      - name: Upload final.mp4 directly to YouTube
+        if: ${{ inputs.upload_to_youtube }}
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          pipeline/.venv/bin/python pipeline/youtube/upload_youtube.py \
+            --video "projects/${{ steps.prep.outputs.slug }}/final.mp4" \
+            --title "${{ inputs.title }}" \
+            --privacy "${{ inputs.youtube_privacy }}"
