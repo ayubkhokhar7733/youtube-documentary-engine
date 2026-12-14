@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: documentary-video-engine
+    runtime: docker
+    plan: standard
+    healthCheckPath: /api/projects
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: 3847

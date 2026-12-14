@@ -1,0 +1,23 @@
+# Dependencies & virtualenvs
+node_modules/
+engine/node_modules/
+pipeline/.venv/
+__pycache__/
+*.pyc
+
+# Build & staged Remotion public outputs
+engine/build/
+engine/public/
+
+# Large rendered media & audio binaries
+*.mp4
+*.wav
+*.mp3
+projects/*/qa/*.png
+projects/*/qa/_remotion_props.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+.env

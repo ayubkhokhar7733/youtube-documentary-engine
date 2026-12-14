@@ -1,0 +1,41 @@
+{
+  "name": "documentary-video-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-first 16:9 1920x1080 30fps Documentary Video Engine powered by Remotion, D3-geo, and Three.js",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "render": "remotion render",
+    "still": "remotion still",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "8.17.10",
+    "@remotion/bundler": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/paths": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "@remotion/shapes": "4.0.549",
+    "@remotion/tailwind-v4": "4.0.549",
+    "@remotion/three": "4.0.549",
+    "d3-geo": "^3.1.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.549",
+    "three": "0.169.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/d3-geo": "^3.1.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@types/three": "0.169.0",
+    "@types/topojson-client": "^3.1.4",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.7.2"
+  }
+}

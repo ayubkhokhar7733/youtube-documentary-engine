@@ -1,0 +1,157 @@
+{
+  "slug": "constantinople-1453",
+  "totalFrames": 1110,
+  "fps": 30,
+  "keyframes": [
+    {
+      "sceneIndex": 1,
+      "sceneId": "chapter-walls",
+      "sceneType": "TitleCard",
+      "checkpoint": "START",
+      "frame": 14,
+      "timestampSec": "0.47",
+      "filename": "scene_01_chapter-walls_start_f14.png",
+      "sizeKb": 2794
+    },
+    {
+      "sceneIndex": 1,
+      "sceneId": "chapter-walls",
+      "sceneType": "TitleCard",
+      "checkpoint": "MID",
+      "frame": 108,
+      "timestampSec": "3.60",
+      "filename": "scene_01_chapter-walls_mid_f108.png",
+      "sizeKb": 2756
+    },
+    {
+      "sceneIndex": 1,
+      "sceneId": "chapter-walls",
+      "sceneType": "TitleCard",
+      "checkpoint": "END",
+      "frame": 200,
+      "timestampSec": "6.67",
+      "filename": "scene_01_chapter-walls_end_f200.png",
+      "sizeKb": 2756
+    },
+    {
+      "sceneIndex": 2,
+      "sceneId": "bosphorus-siege-map",
+      "sceneType": "MapScene",
+      "checkpoint": "START",
+      "frame": 230,
+      "timestampSec": "7.67",
+      "filename": "scene_02_bosphorus-siege-map_start_f230.png",
+      "sizeKb": 1928
+    },
+    {
+      "sceneIndex": 2,
+      "sceneId": "bosphorus-siege-map",
+      "sceneType": "MapScene",
+      "checkpoint": "MID",
+      "frame": 328,
+      "timestampSec": "10.93",
+      "filename": "scene_02_bosphorus-siege-map_mid_f328.png",
+      "sizeKb": 1830
+    },
+    {
+      "sceneIndex": 2,
+      "sceneId": "bosphorus-siege-map",
+      "sceneType": "MapScene",
+      "checkpoint": "END",
+      "frame": 424,
+      "timestampSec": "14.13",
+      "filename": "scene_02_bosphorus-siege-map_end_f424.png",
+      "sizeKb": 1832
+    },
+    {
+      "sceneIndex": 3,
+      "sceneId": "siege-force-comparison",
+      "sceneType": "DataChart",
+      "checkpoint": "START",
+      "frame": 454,
+      "timestampSec": "15.13",
+      "filename": "scene_03_siege-force-comparison_start_f454.png",
+      "sizeKb": 1099
+    },
+    {
+      "sceneIndex": 3,
+      "sceneId": "siege-force-comparison",
+      "sceneType": "DataChart",
+      "checkpoint": "MID",
+      "frame": 555,
+      "timestampSec": "18.50",
+      "filename": "scene_03_siege-force-comparison_mid_f555.png",
+      "sizeKb": 1180
+    },
+    {
+      "sceneIndex": 3,
+      "sceneId": "siege-force-comparison",
+      "sceneType": "DataChart",
+      "checkpoint": "END",
+      "frame": 654,
+      "timestampSec": "21.80",
+      "filename": "scene_03_siege-force-comparison_end_f654.png",
+      "sizeKb": 1151
+    },
+    {
+      "sceneIndex": 4,
+      "sceneId": "golden-horn-archival",
+      "sceneType": "KenBurns",
+      "checkpoint": "START",
+      "frame": 684,
+      "timestampSec": "22.80",
+      "filename": "scene_04_golden-horn-archival_start_f684.png",
+      "sizeKb": 3448
+    },
+    {
+      "sceneIndex": 4,
+      "sceneId": "golden-horn-archival",
+      "sceneType": "KenBurns",
+      "checkpoint": "MID",
+      "frame": 777,
+      "timestampSec": "25.90",
+      "filename": "scene_04_golden-horn-archival_mid_f777.png",
+      "sizeKb": 3513
+    },
+    {
+      "sceneIndex": 4,
+      "sceneId": "golden-horn-archival",
+      "sceneType": "KenBurns",
+      "checkpoint": "END",
+      "frame": 869,
+      "timestampSec": "28.97",
+      "filename": "scene_04_golden-horn-archival_end_f869.png",
+      "sizeKb": 3406
+    },
+    {
+      "sceneIndex": 5,
+      "sceneId": "may-29-chronicle",
+      "sceneType": "DocumentCutout",
+      "checkpoint": "START",
+      "frame": 899,
+      "timestampSec": "29.97",
+      "filename": "scene_05_may-29-chronicle_start_f899.png",
+      "sizeKb": 2270
+    },
+    {
+      "sceneIndex": 5,
+      "sceneId": "may-29-chronicle",
+      "sceneType": "DocumentCutout",
+      "checkpoint": "MID",
+      "frame": 997,
+      "timestampSec": "33.23",
+      "filename": "scene_05_may-29-chronicle_mid_f997.png",
+      "sizeKb": 2259
+    },
+    {
+      "sceneIndex": 5,
+      "sceneId": "may-29-chronicle",
+      "sceneType": "DocumentCutout",
+      "checkpoint": "END",
+      "frame": 1094,
+      "timestampSec": "36.47",
+      "filename": "scene_05_may-29-chronicle_end_f1094.png",
+      "sizeKb": 2297
+    }
+  ]
+}

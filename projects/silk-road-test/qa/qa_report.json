@@ -1,0 +1,127 @@
+{
+  "slug": "silk-road-test",
+  "totalFrames": 1030,
+  "fps": 30,
+  "keyframes": [
+    {
+      "sceneIndex": 1,
+      "sceneId": "chapter-opening",
+      "sceneType": "TitleCard",
+      "checkpoint": "START",
+      "frame": 14,
+      "timestampSec": "0.47",
+      "filename": "scene_01_chapter-opening_start_f14.png",
+      "sizeKb": 2392
+    },
+    {
+      "sceneIndex": 1,
+      "sceneId": "chapter-opening",
+      "sceneType": "TitleCard",
+      "checkpoint": "MID",
+      "frame": 127,
+      "timestampSec": "4.23",
+      "filename": "scene_01_chapter-opening_mid_f127.png",
+      "sizeKb": 2328
+    },
+    {
+      "sceneIndex": 1,
+      "sceneId": "chapter-opening",
+      "sceneType": "TitleCard",
+      "checkpoint": "END",
+      "frame": 238,
+      "timestampSec": "7.93",
+      "filename": "scene_01_chapter-opening_end_f238.png",
+      "sizeKb": 2364
+    },
+    {
+      "sceneIndex": 2,
+      "sceneId": "eurasian-trade-map",
+      "sceneType": "MapScene",
+      "checkpoint": "START",
+      "frame": 268,
+      "timestampSec": "8.93",
+      "filename": "scene_02_eurasian-trade-map_start_f268.png",
+      "sizeKb": 1978
+    },
+    {
+      "sceneIndex": 2,
+      "sceneId": "eurasian-trade-map",
+      "sceneType": "MapScene",
+      "checkpoint": "MID",
+      "frame": 377,
+      "timestampSec": "12.57",
+      "filename": "scene_02_eurasian-trade-map_mid_f377.png",
+      "sizeKb": 1956
+    },
+    {
+      "sceneIndex": 2,
+      "sceneId": "eurasian-trade-map",
+      "sceneType": "MapScene",
+      "checkpoint": "END",
+      "frame": 485,
+      "timestampSec": "16.17",
+      "filename": "scene_02_eurasian-trade-map_end_f485.png",
+      "sizeKb": 1971
+    },
+    {
+      "sceneIndex": 3,
+      "sceneId": "archival-caravan-plate",
+      "sceneType": "KenBurns",
+      "checkpoint": "START",
+      "frame": 515,
+      "timestampSec": "17.17",
+      "filename": "scene_03_archival-caravan-plate_start_f515.png",
+      "sizeKb": 3156
+    },
+    {
+      "sceneIndex": 3,
+      "sceneId": "archival-caravan-plate",
+      "sceneType": "KenBurns",
+      "checkpoint": "MID",
+      "frame": 585,
+      "timestampSec": "19.50",
+      "filename": "scene_03_archival-caravan-plate_mid_f585.png",
+      "sizeKb": 3083
+    },
+    {
+      "sceneIndex": 3,
+      "sceneId": "archival-caravan-plate",
+      "sceneType": "KenBurns",
+      "checkpoint": "END",
+      "frame": 653,
+      "timestampSec": "21.77",
+      "filename": "scene_03_archival-caravan-plate_end_f653.png",
+      "sizeKb": 3108
+    },
+    {
+      "sceneIndex": 4,
+      "sceneId": "chronicle-document-cutout",
+      "sceneType": "DocumentCutout",
+      "checkpoint": "START",
+      "frame": 683,
+      "timestampSec": "22.77",
+      "filename": "scene_04_chronicle-document-cutout_start_f683.png",
+      "sizeKb": 2275
+    },
+    {
+      "sceneIndex": 4,
+      "sceneId": "chronicle-document-cutout",
+      "sceneType": "DocumentCutout",
+      "checkpoint": "MID",
+      "frame": 849,
+      "timestampSec": "28.30",
+      "filename": "scene_04_chronicle-document-cutout_mid_f849.png",
+      "sizeKb": 2271
+    },
+    {
+      "sceneIndex": 4,
+      "sceneId": "chronicle-document-cutout",
+      "sceneType": "DocumentCutout",
+      "checkpoint": "END",
+      "frame": 1014,
+      "timestampSec": "33.80",
+      "filename": "scene_04_chronicle-document-cutout_end_f1014.png",
+      "sizeKb": 2315
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "filename": "silk-road-caravan.jpg",
+    "localPath": "D:\\youtube-automation-flows\\youtube-documentary\\assets\\archival\\silk-road-caravan.jpg",
+    "publicAssetPath": "archival/silk-road-caravan.jpg",
+    "query": "Catalan Atlas caravan Marco Polo",
+    "wikimediaTitle": "File:Catalan Atlas caravan drawing.jpg",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Catalan_Atlas_caravan_drawing.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Catalan_Atlas_caravan_drawing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1920,
+    "height": 1387,
+    "license": "Public domain",
+    "artist": "w:Abraham Cresques",
+    "date": "1375",
+    "description": "W:Catalan Atlas caravan drawing"
+  },
+  {
+    "filename": "constantinople-1453-siege.jpg",
+    "localPath": "D:\\youtube-automation-flows\\youtube-documentary\\assets\\archival\\constantinople-1453-siege.jpg",
+    "publicAssetPath": "archival/constantinople-1453-siege.jpg",
+    "query": "Siege of Constantinople 1453 painting",
+    "wikimediaTitle": "File:Zografos-Makriyannis 02 The fall of Konstantinople.jpg",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Zografos-Makriyannis_02_The_fall_of_Konstantinople.jpg",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Zografos-Makriyannis_02_The_fall_of_Konstantinople.jpg/1920px-Zografos-Makriyannis_02_The_fall_of_Konstantinople.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1920,
+    "height": 1546,
+    "license": "Public domain",
+    "artist": "Panagiotis Zographos",
+    "date": "Historical Archive",
+    "description": "Fanciful depiction of the siege and fall of Constantinople in 1453. Painting by Panagiotis Zografos, under the guidance of Makriyannis."
+  }
+]

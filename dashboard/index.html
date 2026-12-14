@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Documentary Video Engine - Local Studio</title>
+  <style>
+    :root {
+      --bg: #080c14;
+      --panel: #101725;
+      --panel-alt: #151f31;
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #f4f1ea;
+      --muted: rgba(244, 241, 234, 0.64);
+      --gold: #f5b942;
+      --blue: #69b7ff;
+      --red: #e05a47;
+      --green: #6bc481;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+      display: grid;
+      grid-template-columns: 290px 1fr;
+      min-height: 100vh;
+    }
+    aside {
+      background: #0b101b;
+      border-right: 1px solid var(--border);
+      padding: 22px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .brand {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 14px;
+    }
+    .brand-tag {
+      font-family: monospace;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+    .brand h1 {
+      margin: 6px 0 0 0;
+      font-size: 20px;
+      font-weight: 800;
+    }
+    .project-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      overflow-y: auto;
+      flex: 1;
+    }
+    .project-item {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .project-item:hover, .project-item.active {
+      border-color: var(--gold);
+      background: var(--panel-alt);
+    }
+    .project-item-title {
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .project-item-meta {
+      font-family: monospace;
+      font-size: 11px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+    }
+    .pill {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 4px;
+      font-size: 10px;
+      font-family: monospace;
+      font-weight: 700;
+    }
+    .pill-ready { background: rgba(107, 196, 129, 0.18); color: var(--green); }
+    .pill-draft { background: rgba(245, 185, 66, 0.16); color: var(--gold); }
+
+    main {
+      padding: 26px 34px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      max-width: 1380px;
+      width: 100%;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .topbar h2 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 800;
+    }
+    .btn-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    button, .link-btn {
+      border: 1px solid var(--border);
+      background: var(--panel-alt);
+      color: var(--text);
+      padding: 9px 15px;
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+    button:hover, .link-btn:hover {
+      border-color: rgba(255, 255, 255, 0.3);
+    }
+    .btn-primary {
+      background: var(--gold);
+      color: #0b0e14;
+      border-color: var(--gold);
+      font-weight: 800;
+    }
+    .btn-primary:hover {
+      filter: brightness(1.06);
+      border-color: var(--gold);
+    }
+    .btn-primary:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 22px;
+      align-items: start;
+    }
+    @media (max-width: 1080px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .card-title {
+      font-size: 13px;
+      font-family: monospace;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    label {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    input, select, textarea {
+      background: #0a0f19;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      color: var(--text);
+      padding: 9px 11px;
+      font-size: 13px;
+      font-family: inherit;
+    }
+    textarea {
+      resize: vertical;
+      line-height: 1.5;
+    }
+    textarea.mono {
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 12px;
+    }
+    video {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #04060a;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    .terminal {
+      background: #05080f;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 12px;
+      line-height: 1.5;
+      color: #cfe0f5;
+      height: 240px;
+      overflow-y: auto;
+      white-space: pre-wrap;
+    }
+    .status-line {
+      font-family: monospace;
+      font-size: 12px;
+      color: var(--blue);
+    }
+    .hint {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+  </style>
+</head>
+<body>
+  <aside>
+    <div class="brand">
+      <div class="brand-tag">1080p30 Local Engine</div>
+      <h1>Documentary Studio</h1>
+    </div>
+    <button class="btn-primary" id="newEpisodeBtn">+ New Episode</button>
+    <div class="project-list" id="projectList"></div>
+  </aside>
+
+  <main>
+    <div class="topbar">
+      <h2 id="editorHeading">Create Documentary from Transcript</h2>
+      <div class="btn-row">
+        <button id="copyPromptBtn" title="Copy a prompt for Gemini or ChatGPT">Copy Gemini / ChatGPT Prompt</button>
+        <button id="previewSbBtn">Auto-Build Storyboard Preview</button>
+        <button class="btn-primary" id="produceBtn">Generate &amp; Render 1080p30 Video</button>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <!-- Left: Transcript & Settings -->
+      <div class="card">
+        <div class="card-title">
+          <span>1. Transcript &amp; Episode Settings</span>
+          <span id="wordCountBadge" style="color: var(--muted);">0 words</span>
+        </div>
+
+        <div class="form-grid">
+          <label>
+            Episode Title
+            <input id="titleInput" placeholder="e.g. How the Panama Canal Changed Global Trade" />
+          </label>
+          <label>
+            Project Slug (auto-filled)
+            <input id="slugInput" placeholder="e.g. panama-canal" />
+          </label>
+          <label>
+            Narrator Voice (Edge-TTS Free)
+            <select id="voiceSelect">
+              <option value="en-US-ChristopherNeural">Christopher (US Deep Documentary)</option>
+              <option value="en-US-BrianNeural">Brian (US Clear Narrator)</option>
+              <option value="en-US-GuyNeural">Guy (US Broadcast)</option>
+              <option value="en-GB-RyanNeural">Ryan (UK Documentary)</option>
+              <option value="en-US-AriaNeural">Aria (US Female)</option>
+            </select>
+          </label>
+          <label>
+            Whisper Alignment Model
+            <select id="whisperSelect">
+              <option value="base">base (Fast, Recommended)</option>
+              <option value="small">small (Higher Accuracy)</option>
+              <option value="tiny">tiny (Fastest)</option>
+            </select>
+          </label>
+          <label>
+            Wikimedia Archival Search Query (Optional)
+            <input id="archivalQueryInput" placeholder="Leave blank to auto-search from title" />
+          </label>
+          <label>
+            Accent Color
+            <select id="accentSelect">
+              <option value="#f5b942">Editorial Gold (#f5b942)</option>
+              <option value="#e05a47">Documentary Crimson (#e05a47)</option>
+              <option value="#69b7ff">Tactical Blue (#69b7ff)</option>
+              <option value="#6bc481">Archive Emerald (#6bc481)</option>
+            </select>
+          </label>
+        </div>
+
+        <label>
+          Paste Complete Transcript (from Gemini, ChatGPT, or your own notes)
+          <textarea id="transcriptInput" rows="10" placeholder="Paste your multi-paragraph documentary transcript here. Separate each visual beat with a blank line.&#10;&#10;Paragraph 1 becomes the Chapter Title Card.&#10;Paragraphs mentioning places become Animated Maps.&#10;Paragraphs with numbers become Data Charts.&#10;Closing or archival paragraphs become Highlighted Document Cutouts."></textarea>
+        </label>
+
+        <label>
+          Storyboard JSON (Optional: leave blank to auto-build, or click Preview to edit / paste custom JSON)
+          <textarea id="storyboardInput" class="mono" rows="9" placeholder="Auto-generated when you click 'Auto-Build Storyboard Preview' or 'Generate &amp; Render'."></textarea>
+        </label>
+      </div>
+
+      <!-- Right: Video Player & Live Logs -->
+      <div style="display: flex; flex-direction: column; gap: 20px;">
+        <div class="card">
+          <div class="card-title">
+            <span>2. Rendered Episode Preview</span>
+            <span id="videoMeta" style="color: var(--muted);">No video selected</span>
+          </div>
+          <video id="videoPlayer" controls preload="metadata"></video>
+          <div class="btn-row">
+            <a id="openQaLink" class="link-btn" href="#" target="_blank" style="display: none;">Open QA Contact Sheet (review.html)</a>
+            <a id="downloadMp4Link" class="link-btn" href="#" download style="display: none;">Download final.mp4</a>
+          </div>
+          <div class="hint">
+            Tip: After pasting a transcript from Gemini or ChatGPT, click <strong>Auto-Build Storyboard Preview</strong> to inspect the chosen maps, charts, and highlights, or hit <strong>Generate &amp; Render</strong> immediately.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">
+            <span>3. Live Pipeline Console</span>
+            <span id="jobStatus" class="status-line">IDLE</span>
+          </div>
+          <div class="terminal" id="logConsole">Ready. Paste a transcript and click "Generate &amp; Render 1080p30 Video".</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const els = {
+      projectList: document.getElementById("projectList"),
+      newEpisodeBtn: document.getElementById("newEpisodeBtn"),
+      copyPromptBtn: document.getElementById("copyPromptBtn"),
+      previewSbBtn: document.getElementById("previewSbBtn"),
+      produceBtn: document.getElementById("produceBtn"),
+      editorHeading: document.getElementById("editorHeading"),
+      titleInput: document.getElementById("titleInput"),
+      slugInput: document.getElementById("slugInput"),
+      voiceSelect: document.getElementById("voiceSelect"),
+      whisperSelect: document.getElementById("whisperSelect"),
+      archivalQueryInput: document.getElementById("archivalQueryInput"),
+      accentSelect: document.getElementById("accentSelect"),
+      transcriptInput: document.getElementById("transcriptInput"),
+      storyboardInput: document.getElementById("storyboardInput"),
+      wordCountBadge: document.getElementById("wordCountBadge"),
+      videoPlayer: document.getElementById("videoPlayer"),
+      videoMeta: document.getElementById("videoMeta"),
+      openQaLink: document.getElementById("openQaLink"),
+      downloadMp4Link: document.getElementById("downloadMp4Link"),
+      logConsole: document.getElementById("logConsole"),
+      jobStatus: document.getElementById("jobStatus"),
+    };
+
+    let activeSlug = null;
+    let eventSource = null;
+
+    function slugify(str) {
+      return String(str || "")
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "")
+        .slice(0, 48);
+    }
+
+    function updateWordCount() {
+      const words = els.transcriptInput.value.trim().split(/\s+/).filter(Boolean).length;
+      const estSec = Math.round((words / 138) * 60);
+      els.wordCountBadge.textContent = `${words} words (~${estSec}s)`;
+    }
+
+    els.titleInput.addEventListener("input", () => {
+      if (!activeSlug) {
+        els.slugInput.value = slugify(els.titleInput.value);
+      }
+    });
+    els.transcriptInput.addEventListener("input", updateWordCount);
+
+    function appendLog(line) {
+      els.logConsole.textContent += (els.logConsole.textContent ? "\n" : "") + line;
+      els.logConsole.scrollTop = els.logConsole.scrollHeight;
+    }
+
+    function loadProjectIntoUI(proj) {
+      activeSlug = proj.slug;
+      els.editorHeading.textContent = `Episode: ${proj.title}`;
+      els.titleInput.value = proj.title || "";
+      els.slugInput.value = proj.slug || "";
+      els.voiceSelect.value = proj.voice || "en-US-ChristopherNeural";
+      els.transcriptInput.value = proj.script || "";
+      els.storyboardInput.value = proj.storyboard ? JSON.stringify(proj.storyboard, null, 2) : "";
+      updateWordCount();
+
+      if (proj.hasFinalMp4) {
+        const videoUrl = `/projects/${encodeURIComponent(proj.slug)}/final.mp4?t=${Date.now()}`;
+        els.videoPlayer.src = videoUrl;
+        els.videoMeta.textContent = `${proj.durationSeconds}s | ${proj.finalSizeMb} MB | 1080p30`;
+        els.downloadMp4Link.href = videoUrl;
+        els.downloadMp4Link.download = `${proj.slug}-final.mp4`;
+        els.downloadMp4Link.style.display = "inline-flex";
+      } else {
+        els.videoPlayer.removeAttribute("src");
+        els.videoPlayer.load();
+        els.videoMeta.textContent = "Not rendered yet";
+        els.downloadMp4Link.style.display = "none";
+      }
+
+      if (proj.hasQa) {
+        els.openQaLink.href = `/projects/${encodeURIComponent(proj.slug)}/qa/review.html`;
+        els.openQaLink.style.display = "inline-flex";
+      } else {
+        els.openQaLink.style.display = "none";
+      }
+
+      document.querySelectorAll(".project-item").forEach((el) => {
+        el.classList.toggle("active", el.dataset.slug === proj.slug);
+      });
+    }
+
+    async function refreshProjects(selectSlug = null) {
+      const res = await fetch("/api/projects");
+      const data = await res.json();
+      const projects = data.projects || [];
+      els.projectList.innerHTML = "";
+
+      projects.forEach((p) => {
+        const div = document.createElement("div");
+        div.className = "project-item" + (p.slug === (selectSlug || activeSlug) ? " active" : "");
+        div.dataset.slug = p.slug;
+        div.innerHTML = `
+          <div class="project-item-title">${p.title}</div>
+          <div class="project-item-meta">
+            <span>${p.sceneCount} scenes | ${p.durationSeconds}s</span>
+            <span class="pill ${p.hasFinalMp4 ? "pill-ready" : "pill-draft"}">${p.hasFinalMp4 ? `${p.finalSizeMb} MB` : "DRAFT"}</span>
+          </div>
+        `;
+        div.onclick = () => loadProjectIntoUI(p);
+        els.projectList.appendChild(div);
+      });
+
+      if (selectSlug) {
+        const match = projects.find((p) => p.slug === selectSlug);
+        if (match) loadProjectIntoUI(match);
+      } else if (!activeSlug && projects.length > 0) {
+        loadProjectIntoUI(projects[0]);
+      }
+    }
+
+    els.newEpisodeBtn.onclick = () => {
+      activeSlug = null;
+      els.editorHeading.textContent = "Create New Documentary Episode";
+      els.titleInput.value = "";
+      els.slugInput.value = "";
+      els.archivalQueryInput.value = "";
+      els.transcriptInput.value = "";
+      els.storyboardInput.value = "";
+      els.videoPlayer.removeAttribute("src");
+      els.videoPlayer.load();
+      els.videoMeta.textContent = "New episode";
+      els.openQaLink.style.display = "none";
+      els.downloadMp4Link.style.display = "none";
+      updateWordCount();
+      document.querySelectorAll(".project-item").forEach((el) => el.classList.remove("active"));
+    };
+
+    els.copyPromptBtn.onclick = async () => {
+      const promptText = `Write a concise, investigative documentary voiceover transcript in the style of Vox, Johnny Harris, and Lemmino on the topic: [INSERT TOPIC HERE].
+
+Formatting rules:
+1. Write 4 to 6 short paragraphs separated by blank lines (about 15 to 25 words per paragraph).
+2. Paragraph 1 should hook the viewer for the Chapter Title Card.
+3. Paragraph 2 should mention specific cities, regions, or countries for the animated map scene.
+4. Paragraph 3 should include 1 to 3 concrete numbers or statistics for the animated data chart.
+5. Final paragraph should reference surviving records, chronicles, or historical impact for the highlighted document cutout.
+6. Output ONLY spoken narration text with no stage directions or markdown labels.`;
+      await navigator.clipboard.writeText(promptText);
+      const orig = els.copyPromptBtn.textContent;
+      els.copyPromptBtn.textContent = "Copied Prompt!";
+      setTimeout(() => (els.copyPromptBtn.textContent = orig), 1800);
+    };
+
+    els.previewSbBtn.onclick = async () => {
+      const transcript = els.transcriptInput.value.trim();
+      if (!transcript) {
+        alert("Paste a transcript first.");
+        return;
+      }
+      const res = await fetch("/api/preview-storyboard", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          title: els.titleInput.value.trim() || "Untitled Documentary",
+          slug: els.slugInput.value.trim(),
+          transcript,
+          voice: els.voiceSelect.value,
+          accentColor: els.accentSelect.value,
+          archivalQuery: els.archivalQueryInput.value.trim(),
+        }),
+      });
+      const data = await res.json();
+      if (data.error) {
+        alert(data.error);
+        return;
+      }
+      els.storyboardInput.value = JSON.stringify(data.storyboard, null, 2);
+      els.slugInput.value = data.storyboard.slug;
+      appendLog(`[Preview] Auto-built ${data.storyboard.scenes.length} storyboard scenes for "${data.storyboard.slug}".`);
+    };
+
+    els.produceBtn.onclick = async () => {
+      const transcript = els.transcriptInput.value.trim();
+      if (!transcript) {
+        alert("Paste a transcript first.");
+        return;
+      }
+      els.produceBtn.disabled = true;
+      els.logConsole.textContent = "";
+      els.jobStatus.textContent = "RUNNING...";
+
+      try {
+        const res = await fetch("/api/produce", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            title: els.titleInput.value.trim() || "Untitled Documentary",
+            slug: els.slugInput.value.trim(),
+            transcript,
+            voice: els.voiceSelect.value,
+            whisperModel: els.whisperSelect.value,
+            accentColor: els.accentSelect.value,
+            archivalQuery: els.archivalQueryInput.value.trim(),
+            customStoryboardJson: els.storyboardInput.value.trim(),
+          }),
+        });
+        const data = await res.json();
+        if (!res.ok || data.error) {
+          throw new Error(data.error || "Failed to start job");
+        }
+
+        els.slugInput.value = data.slug;
+        els.storyboardInput.value = JSON.stringify(data.storyboard, null, 2);
+
+        if (eventSource) eventSource.close();
+        eventSource = new EventSource(`/api/jobs/${data.jobId}/stream`);
+        eventSource.addEventListener("log", (ev) => {
+          const payload = JSON.parse(ev.data);
+          appendLog(payload.line);
+        });
+        eventSource.addEventListener("status", async (ev) => {
+          const payload = JSON.parse(ev.data);
+          els.jobStatus.textContent = payload.status === "done" ? "COMPLETE" : "FAILED";
+          els.produceBtn.disabled = false;
+          eventSource.close();
+          await refreshProjects(payload.slug);
+        });
+      } catch (err) {
+        appendLog(`[Error] ${err.message}`);
+        els.jobStatus.textContent = "ERROR";
+        els.produceBtn.disabled = false;
+      }
+    };
+
+    refreshProjects();
+  </script>
+</body>
+</html>

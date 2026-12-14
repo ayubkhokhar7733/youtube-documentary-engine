@@ -1,0 +1,44 @@
+{
+  "paper_rustle.wav": {
+    "path": "D:\\youtube-automation-flows\\youtube-documentary\\assets\\sfx\\paper_rustle.wav",
+    "durationSeconds": 0.85,
+    "sampleRate": 44100,
+    "channels": 2
+  },
+  "marker_highlight.wav": {
+    "path": "D:\\youtube-automation-flows\\youtube-documentary\\assets\\sfx\\marker_highlight.wav",
+    "durationSeconds": 0.9,
+    "sampleRate": 44100,
+    "channels": 2
+  },
+  "camera_shutter.wav": {
+    "path": "D:\\youtube-automation-flows\\youtube-documentary\\assets\\sfx\\camera_shutter.wav",
+    "durationSeconds": 0.38,
+    "sampleRate": 44100,
+    "channels": 2
+  },
+  "map_whoosh.wav": {
+    "path": "D:\\youtube-automation-flows\\youtube-documentary\\assets\\sfx\\map_whoosh.wav",
+    "durationSeconds": 0.95,
+    "sampleRate": 44100,
+    "channels": 2
+  },
+  "bass_riser.wav": {
+    "path": "D:\\youtube-automation-flows\\youtube-documentary\\assets\\sfx\\bass_riser.wav",
+    "durationSeconds": 2.5,
+    "sampleRate": 44100,
+    "channels": 2
+  },
+  "typewriter_click.wav": {
+    "path": "D:\\youtube-automation-flows\\youtube-documentary\\assets\\sfx\\typewriter_click.wav",
+    "durationSeconds": 0.12,
+    "sampleRate": 44100,
+    "channels": 2
+  },
+  "dark_drone.wav": {
+    "path": "D:\\youtube-automation-flows\\youtube-documentary\\assets\\sfx\\dark_drone.wav",
+    "durationSeconds": 48.0,
+    "sampleRate": 44100,
+    "channels": 2
+  }
+}

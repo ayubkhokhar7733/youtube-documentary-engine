@@ -1,0 +1,860 @@
+{
+  "slug": "silk-road-test",
+  "title": "How the Silk Road Connected the Ancient World",
+  "voice": "en-US-ChristopherNeural",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "showCaptions": true,
+  "archivalAssets": [
+    {
+      "name": "silk-road-caravan",
+      "query": "Catalan Atlas caravan Marco Polo Silk Road"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "chapter-opening",
+      "type": "TitleCard",
+      "startFrame": 0,
+      "durationInFrames": 254,
+      "sfx": [
+        {
+          "file": "bass_riser.wav",
+          "offsetSeconds": 0,
+          "volume": 0.45,
+          "offsetFrames": 0,
+          "absoluteFrame": 0,
+          "absoluteSeconds": 0
+        },
+        {
+          "file": "typewriter_click.wav",
+          "offsetSeconds": 0.35,
+          "volume": 0.4,
+          "offsetFrames": 11,
+          "absoluteFrame": 11,
+          "absoluteSeconds": 0.367
+        }
+      ],
+      "props": {
+        "chapterNumber": "CHAPTER I",
+        "eyebrow": "ANCIENT GLOBALIZATION",
+        "title": "How the Silk Road Connected the Ancient World",
+        "subtitle": "Four thousand miles of desert passes, oasis relay cities, and merchant caravans uniting East and West.",
+        "yearLabel": "130 BCE - 1453 CE",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/silk-road-caravan.jpg"
+      },
+      "startSeconds": 0,
+      "endSeconds": 8.467
+    },
+    {
+      "id": "eurasian-trade-map",
+      "type": "MapScene",
+      "anchorPhrase": "Stretching four thousand",
+      "startFrame": 254,
+      "durationInFrames": 247,
+      "lowerThird": {
+        "tag": "TRANSCONTINENTAL CORRIDOR",
+        "title": "Chang'an to Constantinople",
+        "subtitle": "6,400 km overland caravan network across Central Asia"
+      },
+      "sfx": [
+        {
+          "file": "map_whoosh.wav",
+          "offsetSeconds": 0.08,
+          "volume": 0.6,
+          "offsetFrames": 2,
+          "absoluteFrame": 256,
+          "absoluteSeconds": 8.533
+        },
+        {
+          "file": "typewriter_click.wav",
+          "offsetSeconds": 1.1,
+          "volume": 0.35,
+          "offsetFrames": 33,
+          "absoluteFrame": 287,
+          "absoluteSeconds": 9.567
+        }
+      ],
+      "props": {
+        "projection": "naturalEarth",
+        "fromCenter": [
+          96,
+          35
+        ],
+        "toCenter": [
+          60,
+          38
+        ],
+        "fromZoom": 1.5,
+        "toZoom": 2.35,
+        "highlightedCountries": [
+          "China",
+          "Uzbekistan",
+          "Turkmenistan",
+          "Iran",
+          "Iraq",
+          "Turkey"
+        ],
+        "routes": [
+          {
+            "id": "silk-road-main",
+            "label": "Main Caravan Trunk",
+            "color": "#f5b942",
+            "dashed": true,
+            "points": [
+              [
+                108.94,
+                34.34
+              ],
+              [
+                94.66,
+                40.14
+              ],
+              [
+                75.99,
+                39.47
+              ],
+              [
+                66.97,
+                39.65
+              ],
+              [
+                51.39,
+                35.69
+              ],
+              [
+                36.16,
+                36.2
+              ],
+              [
+                28.98,
+                41.01
+              ]
+            ]
+          }
+        ],
+        "pins": [
+          {
+            "coordinates": [
+              108.94,
+              34.34
+            ],
+            "label": "Chang'an",
+            "sublabel": "HAN TERMINUS",
+            "appearAtProgress": 0.05
+          },
+          {
+            "coordinates": [
+              94.66,
+              40.14
+            ],
+            "label": "Dunhuang",
+            "sublabel": "JADE GATE OASIS",
+            "appearAtProgress": 0.24
+          },
+          {
+            "coordinates": [
+              66.97,
+              39.65
+            ],
+            "label": "Samarkand",
+            "sublabel": "SOGDIAN CROSSROADS",
+            "appearAtProgress": 0.48
+          },
+          {
+            "coordinates": [
+              28.98,
+              41.01
+            ],
+            "label": "Constantinople",
+            "sublabel": "WESTERN GATEWAY",
+            "appearAtProgress": 0.72
+          }
+        ]
+      },
+      "startSeconds": 8.467,
+      "endSeconds": 16.7
+    },
+    {
+      "id": "archival-caravan-plate",
+      "type": "KenBurns",
+      "anchorPhrase": "Yet luxury bolts",
+      "startFrame": 501,
+      "durationInFrames": 168,
+      "lowerThird": {
+        "tag": "ARCHIVAL MANUSCRIPT",
+        "title": "The Catalan Atlas Caravan Plate (1375)",
+        "subtitle": "Public Domain Collection // Wikimedia Commons"
+      },
+      "sfx": [
+        {
+          "file": "camera_shutter.wav",
+          "offsetSeconds": 0.05,
+          "volume": 0.52,
+          "offsetFrames": 2,
+          "absoluteFrame": 503,
+          "absoluteSeconds": 16.767
+        }
+      ],
+      "props": {
+        "imageSrc": "archival/silk-road-caravan.jpg",
+        "caption": "Merchant camel caravan traversing the Central Asian Silk Road along the Pamir corridor.",
+        "archiveSource": "BIBLIOTHEQUE NATIONALE // WIKIMEDIA COMMONS",
+        "year": "C. 1375 CE",
+        "startScale": 1.04,
+        "endScale": 1.18,
+        "startX": -16,
+        "endX": 14,
+        "startY": -8,
+        "endY": 10,
+        "tiltDegrees": 2
+      },
+      "startSeconds": 16.7,
+      "endSeconds": 22.3
+    },
+    {
+      "id": "chronicle-document-cutout",
+      "type": "DocumentCutout",
+      "anchorPhrase": "Surviving chronicles reveal",
+      "startFrame": 669,
+      "durationInFrames": 361,
+      "sfx": [
+        {
+          "file": "paper_rustle.wav",
+          "offsetSeconds": 0.05,
+          "volume": 0.58,
+          "offsetFrames": 2,
+          "absoluteFrame": 671,
+          "absoluteSeconds": 22.367
+        },
+        {
+          "file": "marker_highlight.wav",
+          "offsetSeconds": 0.85,
+          "volume": 0.58,
+          "offsetFrames": 26,
+          "absoluteFrame": 695,
+          "absoluteSeconds": 23.167
+        },
+        {
+          "file": "marker_highlight.wav",
+          "offsetSeconds": 3.4,
+          "volume": 0.55,
+          "offsetFrames": 102,
+          "absoluteFrame": 771,
+          "absoluteSeconds": 25.7
+        }
+      ],
+      "props": {
+        "publication": "ARCHIVAL TRANSLATION // EURASIAN EXCHANGE CODEX",
+        "dateLabel": "PRIMARY HISTORICAL RECORD",
+        "stampText": "VERIFIED SOURCE",
+        "headline": "Ideas Outlasted Empires Along the Caravan Relay",
+        "subheadline": "Translated merchant and diplomatic dispatches from Dunhuang and Samarkand.",
+        "archivalImageSrc": "archival/silk-road-caravan.jpg",
+        "bodyLines": [
+          "1. Paper-making, astronomical tables, mathematics, and medicine moved alongside woven silk.",
+          "2. Oasis caravanserais acted as translation hubs uniting Chinese, Persian, Arab, and Roman scholars.",
+          "3. These shared discoveries laid the intellectual foundation that transformed human civilization."
+        ],
+        "highlights": [
+          {
+            "lineIndex": 0,
+            "color": "yellow",
+            "anchorPhrase": "paper astronomy",
+            "triggerFrame": 93
+          },
+          {
+            "lineIndex": 2,
+            "color": "red",
+            "anchorPhrase": "transforming human",
+            "triggerFrame": 250
+          }
+        ]
+      },
+      "startSeconds": 22.3,
+      "endSeconds": 34.333
+    }
+  ],
+  "totalFrames": 1030,
+  "durationSeconds": 34.333,
+  "words": [
+    {
+      "word": "Long",
+      "start": 0,
+      "end": 0.42,
+      "startFrame": 0,
+      "endFrame": 13,
+      "probability": 0.8181
+    },
+    {
+      "word": "before",
+      "start": 0.42,
+      "end": 0.8,
+      "startFrame": 13,
+      "endFrame": 24,
+      "probability": 0.9891
+    },
+    {
+      "word": "modern",
+      "start": 0.8,
+      "end": 1.22,
+      "startFrame": 24,
+      "endFrame": 37,
+      "probability": 0.9934
+    },
+    {
+      "word": "highways",
+      "start": 1.22,
+      "end": 1.68,
+      "startFrame": 37,
+      "endFrame": 50,
+      "probability": 0.9882
+    },
+    {
+      "word": "or",
+      "start": 1.68,
+      "end": 1.98,
+      "startFrame": 50,
+      "endFrame": 59,
+      "probability": 0.9505
+    },
+    {
+      "word": "cargo",
+      "start": 1.98,
+      "end": 2.34,
+      "startFrame": 59,
+      "endFrame": 70,
+      "probability": 0.9991
+    },
+    {
+      "word": "ships,",
+      "start": 2.34,
+      "end": 2.84,
+      "startFrame": 70,
+      "endFrame": 85,
+      "probability": 0.9956
+    },
+    {
+      "word": "an",
+      "start": 3.18,
+      "end": 3.28,
+      "startFrame": 95,
+      "endFrame": 98,
+      "probability": 0.9439
+    },
+    {
+      "word": "ancient",
+      "start": 3.28,
+      "end": 3.62,
+      "startFrame": 98,
+      "endFrame": 109,
+      "probability": 0.9831
+    },
+    {
+      "word": "web",
+      "start": 3.62,
+      "end": 3.92,
+      "startFrame": 109,
+      "endFrame": 118,
+      "probability": 0.9198
+    },
+    {
+      "word": "of",
+      "start": 3.92,
+      "end": 4.14,
+      "startFrame": 118,
+      "endFrame": 124,
+      "probability": 0.9973
+    },
+    {
+      "word": "trails",
+      "start": 4.14,
+      "end": 4.4,
+      "startFrame": 124,
+      "endFrame": 132,
+      "probability": 0.9696
+    },
+    {
+      "word": "united",
+      "start": 4.4,
+      "end": 4.86,
+      "startFrame": 132,
+      "endFrame": 146,
+      "probability": 0.8688
+    },
+    {
+      "word": "Eurasia.",
+      "start": 4.86,
+      "end": 6.3,
+      "startFrame": 146,
+      "endFrame": 189,
+      "probability": 0.8729
+    },
+    {
+      "word": "Stretching",
+      "start": 6.62,
+      "end": 7.12,
+      "startFrame": 199,
+      "endFrame": 214,
+      "probability": 0.9752
+    },
+    {
+      "word": "4",
+      "start": 7.12,
+      "end": 7.48,
+      "startFrame": 214,
+      "endFrame": 224,
+      "probability": 0.7869
+    },
+    {
+      "word": ",000",
+      "start": 7.48,
+      "end": 7.9,
+      "startFrame": 224,
+      "endFrame": 237,
+      "probability": 0.9585
+    },
+    {
+      "word": "miles",
+      "start": 7.9,
+      "end": 8.2,
+      "startFrame": 237,
+      "endFrame": 246,
+      "probability": 0.995
+    },
+    {
+      "word": "from",
+      "start": 8.2,
+      "end": 8.48,
+      "startFrame": 246,
+      "endFrame": 254,
+      "probability": 0.9964
+    },
+    {
+      "word": "Chong",
+      "start": 8.48,
+      "end": 8.7,
+      "startFrame": 254,
+      "endFrame": 261,
+      "probability": 0.2555
+    },
+    {
+      "word": "and",
+      "start": 8.7,
+      "end": 8.9,
+      "startFrame": 261,
+      "endFrame": 267,
+      "probability": 0.569
+    },
+    {
+      "word": "through",
+      "start": 8.9,
+      "end": 9.12,
+      "startFrame": 267,
+      "endFrame": 274,
+      "probability": 0.9412
+    },
+    {
+      "word": "Samurkan",
+      "start": 9.12,
+      "end": 9.7,
+      "startFrame": 274,
+      "endFrame": 291,
+      "probability": 0.5276
+    },
+    {
+      "word": "to",
+      "start": 9.7,
+      "end": 9.92,
+      "startFrame": 291,
+      "endFrame": 298,
+      "probability": 0.9845
+    },
+    {
+      "word": "Constantinople,",
+      "start": 9.92,
+      "end": 10.8,
+      "startFrame": 298,
+      "endFrame": 324,
+      "probability": 0.9885
+    },
+    {
+      "word": "the",
+      "start": 11.28,
+      "end": 11.34,
+      "startFrame": 338,
+      "endFrame": 340,
+      "probability": 0.9905
+    },
+    {
+      "word": "silk",
+      "start": 11.34,
+      "end": 11.58,
+      "startFrame": 340,
+      "endFrame": 347,
+      "probability": 0.2948
+    },
+    {
+      "word": "road",
+      "start": 11.58,
+      "end": 11.94,
+      "startFrame": 347,
+      "endFrame": 358,
+      "probability": 0.9761
+    },
+    {
+      "word": "carried",
+      "start": 11.94,
+      "end": 12.34,
+      "startFrame": 358,
+      "endFrame": 370,
+      "probability": 0.9903
+    },
+    {
+      "word": "merchant",
+      "start": 12.34,
+      "end": 12.68,
+      "startFrame": 370,
+      "endFrame": 380,
+      "probability": 0.9831
+    },
+    {
+      "word": "caravans",
+      "start": 12.68,
+      "end": 13.3,
+      "startFrame": 380,
+      "endFrame": 399,
+      "probability": 0.9771
+    },
+    {
+      "word": "across",
+      "start": 13.3,
+      "end": 13.62,
+      "startFrame": 399,
+      "endFrame": 409,
+      "probability": 0.9979
+    },
+    {
+      "word": "brutal",
+      "start": 13.62,
+      "end": 14.06,
+      "startFrame": 409,
+      "endFrame": 422,
+      "probability": 0.982
+    },
+    {
+      "word": "deserts",
+      "start": 14.06,
+      "end": 14.62,
+      "startFrame": 422,
+      "endFrame": 439,
+      "probability": 0.9921
+    },
+    {
+      "word": "and",
+      "start": 14.62,
+      "end": 14.78,
+      "startFrame": 439,
+      "endFrame": 443,
+      "probability": 0.9907
+    },
+    {
+      "word": "high",
+      "start": 14.78,
+      "end": 14.98,
+      "startFrame": 443,
+      "endFrame": 449,
+      "probability": 0.9847
+    },
+    {
+      "word": "mountain",
+      "start": 14.98,
+      "end": 15.34,
+      "startFrame": 449,
+      "endFrame": 460,
+      "probability": 0.9593
+    },
+    {
+      "word": "passes.",
+      "start": 15.34,
+      "end": 15.72,
+      "startFrame": 460,
+      "endFrame": 472,
+      "probability": 0.9341
+    },
+    {
+      "word": "Yet",
+      "start": 16.82,
+      "end": 17.16,
+      "startFrame": 505,
+      "endFrame": 515,
+      "probability": 0.9962
+    },
+    {
+      "word": "luxury",
+      "start": 17.16,
+      "end": 17.62,
+      "startFrame": 515,
+      "endFrame": 529,
+      "probability": 0.972
+    },
+    {
+      "word": "bolts",
+      "start": 17.62,
+      "end": 17.92,
+      "startFrame": 529,
+      "endFrame": 538,
+      "probability": 0.773
+    },
+    {
+      "word": "of",
+      "start": 17.92,
+      "end": 18.16,
+      "startFrame": 538,
+      "endFrame": 545,
+      "probability": 0.9983
+    },
+    {
+      "word": "Chinese",
+      "start": 18.16,
+      "end": 18.5,
+      "startFrame": 545,
+      "endFrame": 555,
+      "probability": 0.9914
+    },
+    {
+      "word": "silk",
+      "start": 18.5,
+      "end": 19.02,
+      "startFrame": 555,
+      "endFrame": 571,
+      "probability": 0.9871
+    },
+    {
+      "word": "were",
+      "start": 19.02,
+      "end": 19.22,
+      "startFrame": 571,
+      "endFrame": 577,
+      "probability": 0.9936
+    },
+    {
+      "word": "only",
+      "start": 19.22,
+      "end": 19.52,
+      "startFrame": 577,
+      "endFrame": 586,
+      "probability": 0.9945
+    },
+    {
+      "word": "part",
+      "start": 19.52,
+      "end": 19.76,
+      "startFrame": 586,
+      "endFrame": 593,
+      "probability": 0.99
+    },
+    {
+      "word": "of",
+      "start": 19.76,
+      "end": 19.94,
+      "startFrame": 593,
+      "endFrame": 598,
+      "probability": 0.9979
+    },
+    {
+      "word": "the",
+      "start": 19.94,
+      "end": 20.04,
+      "startFrame": 598,
+      "endFrame": 601,
+      "probability": 0.9964
+    },
+    {
+      "word": "cargo",
+      "start": 20.04,
+      "end": 20.38,
+      "startFrame": 601,
+      "endFrame": 611,
+      "probability": 0.998
+    },
+    {
+      "word": "moving",
+      "start": 20.38,
+      "end": 20.76,
+      "startFrame": 611,
+      "endFrame": 623,
+      "probability": 0.9876
+    },
+    {
+      "word": "west",
+      "start": 20.76,
+      "end": 21.08,
+      "startFrame": 623,
+      "endFrame": 632,
+      "probability": 0.9772
+    },
+    {
+      "word": "through",
+      "start": 21.08,
+      "end": 21.38,
+      "startFrame": 632,
+      "endFrame": 641,
+      "probability": 0.9879
+    },
+    {
+      "word": "Oasis",
+      "start": 21.38,
+      "end": 21.82,
+      "startFrame": 641,
+      "endFrame": 655,
+      "probability": 0.8864
+    },
+    {
+      "word": "markets.",
+      "start": 21.82,
+      "end": 22.42,
+      "startFrame": 655,
+      "endFrame": 673,
+      "probability": 0.9499
+    },
+    {
+      "word": "Surviving",
+      "start": 22.42,
+      "end": 24.12,
+      "startFrame": 673,
+      "endFrame": 724,
+      "probability": 0.6344
+    },
+    {
+      "word": "chronicles",
+      "start": 24.12,
+      "end": 24.68,
+      "startFrame": 724,
+      "endFrame": 740,
+      "probability": 0.6392
+    },
+    {
+      "word": "reveal",
+      "start": 24.68,
+      "end": 25.1,
+      "startFrame": 740,
+      "endFrame": 753,
+      "probability": 0.9955
+    },
+    {
+      "word": "how",
+      "start": 25.1,
+      "end": 25.4,
+      "startFrame": 753,
+      "endFrame": 762,
+      "probability": 0.9956
+    },
+    {
+      "word": "paper,",
+      "start": 25.4,
+      "end": 25.82,
+      "startFrame": 762,
+      "endFrame": 775,
+      "probability": 0.9821
+    },
+    {
+      "word": "astronomy,",
+      "start": 26.2,
+      "end": 26.64,
+      "startFrame": 786,
+      "endFrame": 799,
+      "probability": 0.9984
+    },
+    {
+      "word": "mathematics",
+      "start": 27.08,
+      "end": 27.54,
+      "startFrame": 812,
+      "endFrame": 826,
+      "probability": 0.9973
+    },
+    {
+      "word": "and",
+      "start": 27.54,
+      "end": 28.16,
+      "startFrame": 826,
+      "endFrame": 845,
+      "probability": 0.3795
+    },
+    {
+      "word": "medicine",
+      "start": 28.16,
+      "end": 28.52,
+      "startFrame": 845,
+      "endFrame": 856,
+      "probability": 0.9976
+    },
+    {
+      "word": "travel",
+      "start": 28.52,
+      "end": 28.98,
+      "startFrame": 856,
+      "endFrame": 869,
+      "probability": 0.7288
+    },
+    {
+      "word": "these",
+      "start": 28.98,
+      "end": 29.24,
+      "startFrame": 869,
+      "endFrame": 877,
+      "probability": 0.9819
+    },
+    {
+      "word": "same",
+      "start": 29.24,
+      "end": 29.62,
+      "startFrame": 877,
+      "endFrame": 889,
+      "probability": 0.9904
+    },
+    {
+      "word": "roads,",
+      "start": 29.62,
+      "end": 30.06,
+      "startFrame": 889,
+      "endFrame": 902,
+      "probability": 0.9879
+    },
+    {
+      "word": "forever",
+      "start": 30.46,
+      "end": 30.62,
+      "startFrame": 914,
+      "endFrame": 919,
+      "probability": 0.8997
+    },
+    {
+      "word": "transforming",
+      "start": 30.62,
+      "end": 31.44,
+      "startFrame": 919,
+      "endFrame": 943,
+      "probability": 0.9954
+    },
+    {
+      "word": "human",
+      "start": 31.44,
+      "end": 31.82,
+      "startFrame": 943,
+      "endFrame": 955,
+      "probability": 0.9984
+    },
+    {
+      "word": "civilization.",
+      "start": 31.82,
+      "end": 32.6,
+      "startFrame": 955,
+      "endFrame": 978,
+      "probability": 0.9889
+    }
+  ]
+}

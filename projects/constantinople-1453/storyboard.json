@@ -1,0 +1,985 @@
+{
+  "slug": "constantinople-1453",
+  "title": "1453: The Fall of Constantinople",
+  "voice": "en-US-ChristopherNeural",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "showCaptions": true,
+  "archivalAssets": [
+    {
+      "name": "constantinople-1453-siege",
+      "query": "Siege of Constantinople 1453 painting"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "chapter-walls",
+      "type": "TitleCard",
+      "startFrame": 0,
+      "durationInFrames": 216,
+      "sfx": [
+        {
+          "file": "bass_riser.wav",
+          "offsetSeconds": 0,
+          "volume": 0.48,
+          "offsetFrames": 0,
+          "absoluteFrame": 0,
+          "absoluteSeconds": 0
+        },
+        {
+          "file": "typewriter_click.wav",
+          "offsetSeconds": 0.4,
+          "volume": 0.4,
+          "offsetFrames": 12,
+          "absoluteFrame": 12,
+          "absoluteSeconds": 0.4
+        }
+      ],
+      "props": {
+        "chapterNumber": "MAY 29, 1453",
+        "eyebrow": "THE SIEGE THAT ENDED AN AGE",
+        "title": "1453: The Fall of Constantinople",
+        "subtitle": "Fifty-three days of cannon fire, naval encirclement, and the collapse of the thousand-year Byzantine fortress.",
+        "yearLabel": "330 CE - 1453 CE",
+        "accentColor": "#e05a47",
+        "backgroundImage": "archival/constantinople-1453-siege.jpg"
+      },
+      "startSeconds": 0,
+      "endSeconds": 7.2
+    },
+    {
+      "id": "bosphorus-siege-map",
+      "type": "MapScene",
+      "anchorPhrase": "In April 1453",
+      "startFrame": 216,
+      "durationInFrames": 224,
+      "lowerThird": {
+        "tag": "STRATEGIC CHOKEPOINT",
+        "title": "The Bosphorus Encirclement",
+        "subtitle": "Sultan Mehmed II isolates Constantinople from Mediterranean relief"
+      },
+      "sfx": [
+        {
+          "file": "map_whoosh.wav",
+          "offsetSeconds": 0.08,
+          "volume": 0.6,
+          "offsetFrames": 2,
+          "absoluteFrame": 218,
+          "absoluteSeconds": 7.267
+        },
+        {
+          "file": "typewriter_click.wav",
+          "offsetSeconds": 1,
+          "volume": 0.36,
+          "offsetFrames": 30,
+          "absoluteFrame": 246,
+          "absoluteSeconds": 8.2
+        }
+      ],
+      "props": {
+        "projection": "naturalEarth",
+        "fromCenter": [
+          21,
+          41
+        ],
+        "toCenter": [
+          28.98,
+          41.01
+        ],
+        "fromZoom": 2.1,
+        "toZoom": 3.3,
+        "highlightedCountries": [
+          "Turkey",
+          "Greece",
+          "Bulgaria",
+          "Italy"
+        ],
+        "routes": [
+          {
+            "id": "naval-blockade-corridor",
+            "label": "Mediterranean Relief Corridor Cut",
+            "color": "#e05a47",
+            "dashed": true,
+            "points": [
+              [
+                12.32,
+                45.44
+              ],
+              [
+                18.5,
+                40.2
+              ],
+              [
+                23.72,
+                37.98
+              ],
+              [
+                26.4,
+                40.15
+              ],
+              [
+                28.98,
+                41.01
+              ]
+            ]
+          },
+          {
+            "id": "anatolian-muster",
+            "label": "Anatolian Supply Axis",
+            "color": "#f5b942",
+            "dashed": true,
+            "points": [
+              [
+                39.72,
+                41
+              ],
+              [
+                32.85,
+                39.93
+              ],
+              [
+                28.98,
+                41.01
+              ]
+            ]
+          }
+        ],
+        "pins": [
+          {
+            "coordinates": [
+              12.32,
+              45.44
+            ],
+            "label": "Venice",
+            "sublabel": "ALLIED FLEET ORIGIN",
+            "appearAtProgress": 0.08,
+            "color": "#69b7ff"
+          },
+          {
+            "coordinates": [
+              28.98,
+              41.01
+            ],
+            "label": "Constantinople",
+            "sublabel": "THEODOSIAN WALLS",
+            "appearAtProgress": 0.35,
+            "color": "#e05a47"
+          },
+          {
+            "coordinates": [
+              39.72,
+              41
+            ],
+            "label": "Trebizond",
+            "sublabel": "BLACK SEA FRONTIER",
+            "appearAtProgress": 0.65,
+            "color": "#f5b942"
+          }
+        ]
+      },
+      "startSeconds": 7.2,
+      "endSeconds": 14.667
+    },
+    {
+      "id": "siege-force-comparison",
+      "type": "DataChart",
+      "anchorPhrase": "Eighty thousand Ottoman",
+      "startFrame": 440,
+      "durationInFrames": 230,
+      "sfx": [
+        {
+          "file": "typewriter_click.wav",
+          "offsetSeconds": 0.15,
+          "volume": 0.45,
+          "offsetFrames": 5,
+          "absoluteFrame": 445,
+          "absoluteSeconds": 14.833
+        },
+        {
+          "file": "typewriter_click.wav",
+          "offsetSeconds": 0.45,
+          "volume": 0.4,
+          "offsetFrames": 14,
+          "absoluteFrame": 454,
+          "absoluteSeconds": 15.133
+        }
+      ],
+      "props": {
+        "mode": "bar",
+        "title": "Balance of Forces at the Theodosian Walls (1453)",
+        "subtitle": "Estimated combat manpower deployed during the 53-day siege",
+        "unit": " troops",
+        "sourceNote": "NICOLO BARBARO DIARY & MODERN MILITARY ESTIMATES",
+        "data": [
+          {
+            "label": "Ottoman Field Army",
+            "value": 80000,
+            "color": "#e05a47"
+          },
+          {
+            "label": "Elite Janissary Corps",
+            "value": 10000,
+            "color": "#f5b942"
+          },
+          {
+            "label": "Byzantine Garrison",
+            "value": 5000,
+            "color": "#69b7ff"
+          },
+          {
+            "label": "Genoese & Venetian Allies",
+            "value": 2000,
+            "color": "#98c379"
+          }
+        ]
+      },
+      "startSeconds": 14.667,
+      "endSeconds": 22.333
+    },
+    {
+      "id": "golden-horn-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "After Ottoman warships",
+      "startFrame": 670,
+      "durationInFrames": 215,
+      "lowerThird": {
+        "tag": "GOLDEN HORN MANEUVER",
+        "title": "72 Warships Hauled Overland",
+        "subtitle": "Panagiotis Zographos Plate // Wikimedia Commons Public Domain"
+      },
+      "sfx": [
+        {
+          "file": "camera_shutter.wav",
+          "offsetSeconds": 0.05,
+          "volume": 0.52,
+          "offsetFrames": 2,
+          "absoluteFrame": 672,
+          "absoluteSeconds": 22.4
+        }
+      ],
+      "props": {
+        "imageSrc": "archival/constantinople-1453-siege.jpg",
+        "caption": "Historical depiction of the encircled peninsula, Golden Horn harbor, and Bosphorus approaches in 1453.",
+        "archiveSource": "PANAGIOTIS ZOGRAPHOS // WIKIMEDIA PUBLIC DOMAIN",
+        "year": "APRIL - MAY 1453",
+        "startScale": 1.05,
+        "endScale": 1.22,
+        "startX": 14,
+        "endX": -18,
+        "startY": 10,
+        "endY": -10,
+        "tiltDegrees": 2.1
+      },
+      "startSeconds": 22.333,
+      "endSeconds": 29.5
+    },
+    {
+      "id": "may-29-chronicle",
+      "type": "DocumentCutout",
+      "anchorPhrase": "On May twenty",
+      "startFrame": 885,
+      "durationInFrames": 225,
+      "sfx": [
+        {
+          "file": "paper_rustle.wav",
+          "offsetSeconds": 0.05,
+          "volume": 0.58,
+          "offsetFrames": 2,
+          "absoluteFrame": 887,
+          "absoluteSeconds": 29.567
+        },
+        {
+          "file": "marker_highlight.wav",
+          "offsetSeconds": 0.9,
+          "volume": 0.58,
+          "offsetFrames": 27,
+          "absoluteFrame": 912,
+          "absoluteSeconds": 30.4
+        },
+        {
+          "file": "marker_highlight.wav",
+          "offsetSeconds": 2.9,
+          "volume": 0.55,
+          "offsetFrames": 87,
+          "absoluteFrame": 972,
+          "absoluteSeconds": 32.4
+        }
+      ],
+      "props": {
+        "publication": "VENETIAN EYEWITNESS DIARY // NICOLO BARBARO",
+        "dateLabel": "TUESDAY, MAY 29, 1453",
+        "stampText": "TURNING POINT",
+        "headline": "The Imperial Capital Falls Before Dawn",
+        "subheadline": "End of the Eastern Roman Empire reshapes European trade and maritime ambition.",
+        "archivalImageSrc": "archival/constantinople-1453-siege.jpg",
+        "bodyLines": [
+          "1. Before sunrise on May 29, final waves breached the Saint Romanus gate after weeks of bombardment.",
+          "2. Over eleven centuries of Eastern Roman imperial rule ended as Constantinople became the Ottoman capital.",
+          "3. With eastern trade taxes tightened, European navigators turned west across the oceans, sparking global exploration."
+        ],
+        "highlights": [
+          {
+            "lineIndex": 1,
+            "color": "yellow",
+            "anchorPhrase": "ending the Roman",
+            "triggerFrame": 65
+          },
+          {
+            "lineIndex": 2,
+            "color": "red",
+            "anchorPhrase": "global exploration",
+            "triggerFrame": 143
+          }
+        ]
+      },
+      "startSeconds": 29.5,
+      "endSeconds": 37
+    }
+  ],
+  "totalFrames": 1110,
+  "durationSeconds": 37,
+  "words": [
+    {
+      "word": "For",
+      "start": 0,
+      "end": 0.38,
+      "startFrame": 0,
+      "endFrame": 11,
+      "probability": 0.5854
+    },
+    {
+      "word": "over",
+      "start": 0.38,
+      "end": 0.7,
+      "startFrame": 11,
+      "endFrame": 21,
+      "probability": 0.9967
+    },
+    {
+      "word": "a",
+      "start": 0.7,
+      "end": 0.88,
+      "startFrame": 21,
+      "endFrame": 26,
+      "probability": 0.9163
+    },
+    {
+      "word": "thousand",
+      "start": 0.88,
+      "end": 1.24,
+      "startFrame": 26,
+      "endFrame": 37,
+      "probability": 0.9777
+    },
+    {
+      "word": "years,",
+      "start": 1.24,
+      "end": 1.62,
+      "startFrame": 37,
+      "endFrame": 49,
+      "probability": 0.9977
+    },
+    {
+      "word": "the",
+      "start": 2.06,
+      "end": 2.14,
+      "startFrame": 62,
+      "endFrame": 64,
+      "probability": 0.9907
+    },
+    {
+      "word": "massive",
+      "start": 2.14,
+      "end": 2.5,
+      "startFrame": 64,
+      "endFrame": 75,
+      "probability": 0.9953
+    },
+    {
+      "word": "stone",
+      "start": 2.5,
+      "end": 2.94,
+      "startFrame": 75,
+      "endFrame": 88,
+      "probability": 0.9277
+    },
+    {
+      "word": "walls",
+      "start": 2.94,
+      "end": 3.2,
+      "startFrame": 88,
+      "endFrame": 96,
+      "probability": 0.9771
+    },
+    {
+      "word": "of",
+      "start": 3.2,
+      "end": 3.46,
+      "startFrame": 96,
+      "endFrame": 104,
+      "probability": 0.9957
+    },
+    {
+      "word": "Constantinople",
+      "start": 3.46,
+      "end": 4.26,
+      "startFrame": 104,
+      "endFrame": 128,
+      "probability": 0.9892
+    },
+    {
+      "word": "stood",
+      "start": 4.26,
+      "end": 4.62,
+      "startFrame": 128,
+      "endFrame": 139,
+      "probability": 0.9989
+    },
+    {
+      "word": "unbroken",
+      "start": 4.62,
+      "end": 5.22,
+      "startFrame": 139,
+      "endFrame": 157,
+      "probability": 0.9802
+    },
+    {
+      "word": "between",
+      "start": 5.22,
+      "end": 5.62,
+      "startFrame": 157,
+      "endFrame": 169,
+      "probability": 0.9966
+    },
+    {
+      "word": "Europe",
+      "start": 5.62,
+      "end": 6,
+      "startFrame": 169,
+      "endFrame": 180,
+      "probability": 0.9955
+    },
+    {
+      "word": "and",
+      "start": 6,
+      "end": 6.22,
+      "startFrame": 180,
+      "endFrame": 187,
+      "probability": 0.9964
+    },
+    {
+      "word": "Asia.",
+      "start": 6.22,
+      "end": 6.62,
+      "startFrame": 187,
+      "endFrame": 199,
+      "probability": 0.9979
+    },
+    {
+      "word": "In",
+      "start": 7.32,
+      "end": 7.86,
+      "startFrame": 220,
+      "endFrame": 236,
+      "probability": 0.9858
+    },
+    {
+      "word": "April",
+      "start": 7.86,
+      "end": 8.18,
+      "startFrame": 236,
+      "endFrame": 245,
+      "probability": 0.9988
+    },
+    {
+      "word": "1453,",
+      "start": 8.18,
+      "end": 9.48,
+      "startFrame": 245,
+      "endFrame": 284,
+      "probability": 0.9803
+    },
+    {
+      "word": "Sultan",
+      "start": 10.08,
+      "end": 10.28,
+      "startFrame": 302,
+      "endFrame": 308,
+      "probability": 0.8733
+    },
+    {
+      "word": "men",
+      "start": 10.28,
+      "end": 10.58,
+      "startFrame": 308,
+      "endFrame": 317,
+      "probability": 0.5082
+    },
+    {
+      "word": "the",
+      "start": 10.58,
+      "end": 10.78,
+      "startFrame": 317,
+      "endFrame": 323,
+      "probability": 0.4591
+    },
+    {
+      "word": "second",
+      "start": 10.78,
+      "end": 11.12,
+      "startFrame": 323,
+      "endFrame": 334,
+      "probability": 0.5632
+    },
+    {
+      "word": "encircled",
+      "start": 11.12,
+      "end": 11.7,
+      "startFrame": 334,
+      "endFrame": 351,
+      "probability": 0.9542
+    },
+    {
+      "word": "the",
+      "start": 11.7,
+      "end": 11.84,
+      "startFrame": 351,
+      "endFrame": 355,
+      "probability": 0.9918
+    },
+    {
+      "word": "Byzantine",
+      "start": 11.84,
+      "end": 12.24,
+      "startFrame": 355,
+      "endFrame": 367,
+      "probability": 0.9937
+    },
+    {
+      "word": "capital",
+      "start": 12.24,
+      "end": 12.8,
+      "startFrame": 367,
+      "endFrame": 384,
+      "probability": 0.9684
+    },
+    {
+      "word": "along",
+      "start": 12.8,
+      "end": 13.14,
+      "startFrame": 384,
+      "endFrame": 394,
+      "probability": 0.9991
+    },
+    {
+      "word": "the",
+      "start": 13.14,
+      "end": 13.32,
+      "startFrame": 394,
+      "endFrame": 400,
+      "probability": 0.9934
+    },
+    {
+      "word": "Bosphorus",
+      "start": 13.32,
+      "end": 13.78,
+      "startFrame": 400,
+      "endFrame": 413,
+      "probability": 0.7346
+    },
+    {
+      "word": "Strait.",
+      "start": 13.78,
+      "end": 14.56,
+      "startFrame": 413,
+      "endFrame": 437,
+      "probability": 0.4826
+    },
+    {
+      "word": "80",
+      "start": 15.22,
+      "end": 15.5,
+      "startFrame": 457,
+      "endFrame": 465,
+      "probability": 0.8776
+    },
+    {
+      "word": ",000",
+      "start": 15.5,
+      "end": 16,
+      "startFrame": 465,
+      "endFrame": 480,
+      "probability": 0.9787
+    },
+    {
+      "word": "Ottoman",
+      "start": 16,
+      "end": 16.32,
+      "startFrame": 480,
+      "endFrame": 490,
+      "probability": 0.9736
+    },
+    {
+      "word": "troops",
+      "start": 16.32,
+      "end": 16.66,
+      "startFrame": 490,
+      "endFrame": 500,
+      "probability": 0.9955
+    },
+    {
+      "word": "and",
+      "start": 16.66,
+      "end": 16.92,
+      "startFrame": 500,
+      "endFrame": 508,
+      "probability": 0.9445
+    },
+    {
+      "word": "giant",
+      "start": 16.92,
+      "end": 17.26,
+      "startFrame": 508,
+      "endFrame": 518,
+      "probability": 0.983
+    },
+    {
+      "word": "bronze",
+      "start": 17.26,
+      "end": 17.62,
+      "startFrame": 518,
+      "endFrame": 529,
+      "probability": 0.9299
+    },
+    {
+      "word": "bombards",
+      "start": 17.62,
+      "end": 18.32,
+      "startFrame": 529,
+      "endFrame": 550,
+      "probability": 0.6438
+    },
+    {
+      "word": "faced",
+      "start": 18.32,
+      "end": 18.68,
+      "startFrame": 550,
+      "endFrame": 560,
+      "probability": 0.9868
+    },
+    {
+      "word": "barely",
+      "start": 18.68,
+      "end": 19.08,
+      "startFrame": 560,
+      "endFrame": 572,
+      "probability": 0.9869
+    },
+    {
+      "word": "7",
+      "start": 19.08,
+      "end": 19.5,
+      "startFrame": 572,
+      "endFrame": 585,
+      "probability": 0.9811
+    },
+    {
+      "word": ",000",
+      "start": 19.5,
+      "end": 19.96,
+      "startFrame": 585,
+      "endFrame": 599,
+      "probability": 0.9465
+    },
+    {
+      "word": "defenders",
+      "start": 19.96,
+      "end": 20.38,
+      "startFrame": 599,
+      "endFrame": 611,
+      "probability": 0.957
+    },
+    {
+      "word": "behind",
+      "start": 20.38,
+      "end": 20.76,
+      "startFrame": 611,
+      "endFrame": 623,
+      "probability": 0.9984
+    },
+    {
+      "word": "the",
+      "start": 20.76,
+      "end": 21,
+      "startFrame": 623,
+      "endFrame": 630,
+      "probability": 0.9985
+    },
+    {
+      "word": "ancient",
+      "start": 21,
+      "end": 21.28,
+      "startFrame": 630,
+      "endFrame": 638,
+      "probability": 0.9547
+    },
+    {
+      "word": "walls.",
+      "start": 21.28,
+      "end": 21.72,
+      "startFrame": 638,
+      "endFrame": 652,
+      "probability": 0.9969
+    },
+    {
+      "word": "After",
+      "start": 22.46,
+      "end": 23.18,
+      "startFrame": 674,
+      "endFrame": 695,
+      "probability": 0.9932
+    },
+    {
+      "word": "Ottoman",
+      "start": 23.18,
+      "end": 23.62,
+      "startFrame": 695,
+      "endFrame": 709,
+      "probability": 0.9946
+    },
+    {
+      "word": "warships",
+      "start": 23.62,
+      "end": 24.2,
+      "startFrame": 709,
+      "endFrame": 726,
+      "probability": 0.9598
+    },
+    {
+      "word": "were",
+      "start": 24.2,
+      "end": 24.36,
+      "startFrame": 726,
+      "endFrame": 731,
+      "probability": 0.9985
+    },
+    {
+      "word": "hauled",
+      "start": 24.36,
+      "end": 24.66,
+      "startFrame": 731,
+      "endFrame": 740,
+      "probability": 0.9323
+    },
+    {
+      "word": "overland",
+      "start": 24.66,
+      "end": 25.08,
+      "startFrame": 740,
+      "endFrame": 752,
+      "probability": 0.9246
+    },
+    {
+      "word": "into",
+      "start": 25.08,
+      "end": 25.36,
+      "startFrame": 752,
+      "endFrame": 761,
+      "probability": 0.8612
+    },
+    {
+      "word": "the",
+      "start": 25.36,
+      "end": 25.52,
+      "startFrame": 761,
+      "endFrame": 766,
+      "probability": 0.9973
+    },
+    {
+      "word": "Golden",
+      "start": 25.52,
+      "end": 25.74,
+      "startFrame": 766,
+      "endFrame": 772,
+      "probability": 0.901
+    },
+    {
+      "word": "Horn,",
+      "start": 25.74,
+      "end": 26.1,
+      "startFrame": 772,
+      "endFrame": 783,
+      "probability": 0.97
+    },
+    {
+      "word": "the",
+      "start": 26.52,
+      "end": 26.62,
+      "startFrame": 796,
+      "endFrame": 799,
+      "probability": 0.9963
+    },
+    {
+      "word": "harbor",
+      "start": 26.62,
+      "end": 26.88,
+      "startFrame": 799,
+      "endFrame": 806,
+      "probability": 0.2874
+    },
+    {
+      "word": "defense",
+      "start": 26.88,
+      "end": 27.32,
+      "startFrame": 806,
+      "endFrame": 820,
+      "probability": 0.8095
+    },
+    {
+      "word": "collapsed.",
+      "start": 27.32,
+      "end": 28.02,
+      "startFrame": 820,
+      "endFrame": 841,
+      "probability": 0.9982
+    },
+    {
+      "word": "On",
+      "start": 28.78,
+      "end": 29.3,
+      "startFrame": 863,
+      "endFrame": 879,
+      "probability": 0.4432
+    },
+    {
+      "word": "May",
+      "start": 29.3,
+      "end": 29.54,
+      "startFrame": 879,
+      "endFrame": 886,
+      "probability": 0.9229
+    },
+    {
+      "word": "29th,",
+      "start": 29.54,
+      "end": 30.6,
+      "startFrame": 886,
+      "endFrame": 918,
+      "probability": 0.5585
+    },
+    {
+      "word": "the",
+      "start": 30.66,
+      "end": 30.72,
+      "startFrame": 920,
+      "endFrame": 922,
+      "probability": 0.9621
+    },
+    {
+      "word": "city",
+      "start": 30.72,
+      "end": 30.96,
+      "startFrame": 922,
+      "endFrame": 929,
+      "probability": 0.9131
+    },
+    {
+      "word": "fell,",
+      "start": 30.96,
+      "end": 31.3,
+      "startFrame": 929,
+      "endFrame": 939,
+      "probability": 0.9918
+    },
+    {
+      "word": "ending",
+      "start": 31.68,
+      "end": 31.88,
+      "startFrame": 950,
+      "endFrame": 956,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 31.88,
+      "end": 32.08,
+      "startFrame": 956,
+      "endFrame": 962,
+      "probability": 0.995
+    },
+    {
+      "word": "Roman",
+      "start": 32.08,
+      "end": 32.34,
+      "startFrame": 962,
+      "endFrame": 970,
+      "probability": 0.9911
+    },
+    {
+      "word": "Empire",
+      "start": 32.34,
+      "end": 32.9,
+      "startFrame": 970,
+      "endFrame": 987,
+      "probability": 0.9568
+    },
+    {
+      "word": "and",
+      "start": 32.9,
+      "end": 33.16,
+      "startFrame": 987,
+      "endFrame": 995,
+      "probability": 0.9728
+    },
+    {
+      "word": "sparking",
+      "start": 33.16,
+      "end": 33.68,
+      "startFrame": 995,
+      "endFrame": 1010,
+      "probability": 0.9601
+    },
+    {
+      "word": "the",
+      "start": 33.68,
+      "end": 33.82,
+      "startFrame": 1010,
+      "endFrame": 1015,
+      "probability": 0.9962
+    },
+    {
+      "word": "age",
+      "start": 33.82,
+      "end": 34.08,
+      "startFrame": 1015,
+      "endFrame": 1022,
+      "probability": 0.761
+    },
+    {
+      "word": "of",
+      "start": 34.08,
+      "end": 34.26,
+      "startFrame": 1022,
+      "endFrame": 1028,
+      "probability": 0.9987
+    },
+    {
+      "word": "global",
+      "start": 34.26,
+      "end": 34.54,
+      "startFrame": 1028,
+      "endFrame": 1036,
+      "probability": 0.8481
+    },
+    {
+      "word": "exploration.",
+      "start": 34.54,
+      "end": 35.34,
+      "startFrame": 1036,
+      "endFrame": 1060,
+      "probability": 0.9965
+    }
+  ],
+  "audioSrc": "projects/constantinople-1453/mixed_audio.wav"
+}

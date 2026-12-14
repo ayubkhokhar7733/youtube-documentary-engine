@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>QA Contact Sheet - 1453: The Fall of Constantinople</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 36px 48px;
+      background: #0a0e17;
+      color: #f4f1ea;
+      font-family: Inter, "Segoe UI", system-ui, sans-serif;
+    }
+    header {
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+      padding-bottom: 20px;
+      margin-bottom: 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+    h1 { margin: 0 0 6px 0; font-size: 28px; color: #f7f4ec; }
+    .sub { font-family: monospace; color: #f5b942; font-size: 13px; letter-spacing: 0.12em; }
+    .summary { font-family: monospace; font-size: 13px; color: rgba(244,241,234,0.7); text-align: right; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .card {
+      background: #121927;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.45);
+    }
+    .thumb-wrap { position: relative; aspect-ratio: 16 / 9; background: #05070b; }
+    .thumb-wrap img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      padding: 3px 9px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-family: monospace;
+      font-weight: 700;
+      background: rgba(8,12,20,0.88);
+      border: 1px solid #f5b942;
+      color: #f5b942;
+    }
+    .meta { padding: 12px 16px; }
+    .scene-title { font-size: 15px; font-weight: 700; margin-bottom: 4px; display: flex; justify-content: space-between; }
+    .type { color: #69b7ff; font-family: monospace; font-size: 12px; font-weight: 600; }
+    .frame-info { font-size: 12px; color: rgba(244,241,234,0.68); font-family: monospace; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <div class="sub">DOCUMENTARY ENGINE // AUTOMATED QA FRAME INSPECTOR</div>
+      <h1>1453: The Fall of Constantinople</h1>
+    </div>
+    <div class="summary">
+      PROJECT: constantinople-1453<br/>
+      SCENES: 5 &bull; KEYFRAMES: 15 &bull; DURATION: 37s (1110f @ 30fps)
+    </div>
+  </header>
+  <div class="grid">
+    
+      <div class="card">
+        <div class="thumb-wrap">
+          <img src="./scene_01_chapter-walls_start_f14.png" alt="scene_01_chapter-walls_start_f14.png" loading="lazy" />
+          <span class="badge badge-start">START</span>
+        </div>
+        <div class="meta">
+          <div class="scene-title">Scene 1: chapter-walls <span class="type">TitleCard</span></div>
+          <div class="frame-info">Frame <strong>14</strong> &bull; 0.47s &bull; 2794 KB &bull; 1920x1080</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="thumb-wrap">
+          <img src="./scene_01_chapter-walls_mid_f108.png" alt="scene_01_chapter-walls_mid_f108.png" loading="lazy" />
+          <span class="badge badge-mid">MID</span>
+        </div>
+        <div class="meta">
+          <div class="scene-title">Scene 1: chapter-walls <span class="type">TitleCard</span></div>
+          <div class="frame-info">Frame <strong>108</strong> &bull; 3.60s &bull; 2756 KB &bull; 1920x1080</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="thumb-wrap">
+          <img src="./scene_01_chapter-walls_end_f200.png" alt="scene_01_chapter-walls_end_f200.png" loading="lazy" />
+          <span class="badge badge-end">END</span>
+        </div>
+        <div class="meta">
+          <div class="scene-title">Scene 1: chapter-walls <span class="type">TitleCard</span></div>
+          <div class="frame-info">Frame <strong>200</strong> &bull; 6.67s &bull; 2756 KB &bull; 1920x1080</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="thumb-wrap">
+          <img src="./scene_02_bosphorus-siege-map_start_f230.png" alt="scene_02_bosphorus-siege-map_start_f230.png" loading="lazy" />
+          <span class="badge badge-start">START</span>
+        </div>
+        <div class="meta">
+          <div class="scene-title">Scene 2: bosphorus-siege-map <span class="type">MapScene</span></div>
+          <div class="frame-info">Frame <strong>230</strong> &bull; 7.67s &bull; 1928 KB &bull; 1920x1080</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="thumb-wrap">
+          <img src="./scene_02_bosphorus-siege-map_mid_f328.png" alt="scene_02_bosphorus-siege-map_mid_f328.png" loading="lazy" />
+          <span class="badge badge-mid">MID</span>
+        </div>
+        <div class="meta">
+          <div class="scene-title">Scene 2: bosphorus-siege-map <span class="type">MapScene</span></div>
+          <div class="frame-info">Frame <strong>328</strong> &bull; 10.93s &bull; 1830 KB &bull; 1920x1080</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="thumb-wrap">
+          <img src="./scene_02_bosphorus-siege-map_end_f424.png" alt="scene_02_bosphorus-siege-map_end_f424.png" loading="lazy" />
+          <span class="badge badge-end">END</span>
+        </div>
+        <div class="meta">
+          <div class="scene-title">Scene 2: bosphorus-siege-map <span class="type">MapScene</span></div>
+          <div class="frame-info">Frame <strong>424</strong> &bull; 14.13s &bull; 1832 KB &bull; 1920x1080</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="thumb-wrap">
+          <img src="./scene_03_siege-force-comparison_start_f454.png" alt="scene_03_siege-force-comparison_start_f454.png" loading="lazy" />
+          <span class="badge badge-start">START</span>
+        </div>
+        <div class="meta">
+          <div class="scene-title">Scene 3: siege-force-comparison <span class="type">DataChart</span></div>
+          <div class="frame-info">Frame <strong>454</strong> &bull; 15.13s &bull; 1099 KB &bull; 1920x1080</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="thumb-wrap">
+          <img src="./scene_03_siege-force-comparison_mid_f555.png" alt="scene_03_siege-force-comparison_mid_f555.png" loading="lazy" />
+          <span class="badge badge-mid">MID</span>
+        </div>
+        <div class="meta">
+          <div class="scene-title">Scene 3: siege-force-comparison <span class="type">DataChart</span></div>
+          <div class="frame-info">Frame <strong>555</strong> &bull; 18.50s &bull; 1180 KB &bull; 1920x1080</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="thumb-wrap">
+          <img src="./scene_03_siege-force-comparison_end_f654.png" alt="scene_03_siege-force-comparison_end_f654.png" loading="lazy" />
+          <span class="badge badge-end">END</span>
+        </div>
+        <div class="meta">
+          <div class="scene-title">Scene 3: siege-force-comparison <span class="type">DataChart</span></div>
+          <div class="frame-info">Frame <strong>654</strong> &bull; 21.80s &bull; 1151 KB &bull; 1920x1080</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="thumb-wrap">
+          <img src="./scene_04_golden-horn-archival_start_f684.png" alt="scene_04_golden-horn-archival_start_f684.png" loading="lazy" />
+          <span class="badge badge-start">START</span>
+        </div>
+        <div class="meta">
+          <div class="scene-title">Scene 4: golden-horn-archival <span class="type">KenBurns</span></div>
+          <div class="frame-info">Frame <strong>684</strong> &bull; 22.80s &bull; 3448 KB &bull; 1920x1080</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="thumb-wrap">
+          <img src="./scene_04_golden-horn-archival_mid_f777.png" alt="scene_04_golden-horn-archival_mid_f777.png" loading="lazy" />
+          <span class="badge badge-mid">MID</span>
+        </div>
+        <div class="meta">
+          <div class="scene-title">Scene 4: golden-horn-archival <span class="type">KenBurns</span></div>
+          <div class="frame-info">Frame <strong>777</strong> &bull; 25.90s &bull; 3513 KB &bull; 1920x1080</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="thumb-wrap">
+          <img src="./scene_04_golden-horn-archival_end_f869.png" alt="scene_04_golden-horn-archival_end_f869.png" loading="lazy" />
+          <span class="badge badge-end">END</span>
+        </div>
+        <div class="meta">
+          <div class="scene-title">Scene 4: golden-horn-archival <span class="type">KenBurns</span></div>
+          <div class="frame-info">Frame <strong>869</strong> &bull; 28.97s &bull; 3406 KB &bull; 1920x1080</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="thumb-wrap">
+          <img src="./scene_05_may-29-chronicle_start_f899.png" alt="scene_05_may-29-chronicle_start_f899.png" loading="lazy" />
+          <span class="badge badge-start">START</span>
+        </div>
+        <div class="meta">
+          <div class="scene-title">Scene 5: may-29-chronicle <span class="type">DocumentCutout</span></div>
+          <div class="frame-info">Frame <strong>899</strong> &bull; 29.97s &bull; 2270 KB &bull; 1920x1080</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="thumb-wrap">
+          <img src="./scene_05_may-29-chronicle_mid_f997.png" alt="scene_05_may-29-chronicle_mid_f997.png" loading="lazy" />
+          <span class="badge badge-mid">MID</span>
+        </div>
+        <div class="meta">
+          <div class="scene-title">Scene 5: may-29-chronicle <span class="type">DocumentCutout</span></div>
+          <div class="frame-info">Frame <strong>997</strong> &bull; 33.23s &bull; 2259 KB &bull; 1920x1080</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="thumb-wrap">
+          <img src="./scene_05_may-29-chronicle_end_f1094.png" alt="scene_05_may-29-chronicle_end_f1094.png" loading="lazy" />
+          <span class="badge badge-end">END</span>
+        </div>
+        <div class="meta">
+          <div class="scene-title">Scene 5: may-29-chronicle <span class="type">DocumentCutout</span></div>
+          <div class="frame-info">Frame <strong>1094</strong> &bull; 36.47s &bull; 2297 KB &bull; 1920x1080</div>
+        </div>
+      </div>
+  </div>
+</body>
+</html>

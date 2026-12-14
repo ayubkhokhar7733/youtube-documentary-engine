@@ -1,0 +1,15 @@
+{
+  "name": "youtube-documentary-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-first, zero-API-cost 16:9 1080p30 Documentary Video Engine monorepo",
+  "scripts": {
+    "dashboard": "node dashboard/server.mjs",
+    "produce": "node pipeline/produce.mjs",
+    "qa": "node pipeline/qa/inspect_frames.mjs",
+    "studio": "npm --prefix engine run dev",
+    "typecheck": "npm --prefix engine run typecheck",
+    "sfx": "pipeline\\.venv\\Scripts\\python.exe pipeline/sfx/generate_sfx.py"
+  }
+}
