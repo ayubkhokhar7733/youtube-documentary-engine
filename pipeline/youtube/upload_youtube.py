@@ -6,6 +6,7 @@ Supports both local secrets/youtube_token.json and GitHub Actions environment se
 """
 
 import argparse
+from datetime import datetime, timedelta, timezone
 import json
 import os
 from pathlib import Path
@@ -17,7 +18,44 @@ from googleapiclient.http import MediaFileUpload
 SCOPES = [
     "https://www.googleapis.com/auth/youtube.upload",
     "https://www.googleapis.com/auth/youtube",
+    "https://www.googleapis.com/auth/youtube.readonly",
 ]
+
+
+def compute_next_schedule_iso(youtube, target_utc_hour: int = 16, target_utc_minute: int = 0) -> str:
+    """
+    Inspect the channel's recent uploads and scheduled videos, then return
+    the next available day at target_utc_hour:target_utc_minute UTC (16:00 UTC = 9:00 PM PKT).
+    """
+    now_utc = datetime.now(timezone.utc)
+    latest_date = None
+
+    try:
+        ch = youtube.channels().list(part="contentDetails", mine=True).execute()
+        items = ch.get("items") or []
+        if items:
+            uploads_id = items[0]["contentDetails"]["relatedPlaylists"]["uploads"]
+            pl = youtube.playlistItems().list(part="contentDetails", playlistId=uploads_id, maxResults=15).execute()
+            vid_ids = [it["contentDetails"]["videoId"] for it in pl.get("items", [])]
+            if vid_ids:
+                vids = youtube.videos().list(part="status,snippet", id=",".join(vid_ids)).execute()
+                for v in vids.get("items", []):
+                    pub_at = v.get("status", {}).get("publishAt")
+                    if pub_at:
+                        dt = datetime.fromisoformat(pub_at.replace("Z", "+00:00"))
+                        if latest_date is None or dt > latest_date:
+                            latest_date = dt
+    except Exception as exc:
+        print(f"[YouTube] Warning checking existing schedule ({exc}); falling back to next 9 PM PKT slot.")
+
+    if latest_date and latest_date > now_utc:
+        next_day = latest_date.astimezone(timezone.utc) + timedelta(days=1)
+        slot = next_day.replace(hour=target_utc_hour, minute=target_utc_minute, second=0, microsecond=0)
+    else:
+        today_slot = now_utc.replace(hour=target_utc_hour, minute=target_utc_minute, second=0, microsecond=0)
+        slot = today_slot if today_slot > now_utc + timedelta(minutes=20) else today_slot + timedelta(days=1)
+
+    return slot.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
 def load_credentials(token_path: Path) -> Credentials:
@@ -67,6 +105,8 @@ def main():
     parser.add_argument("--thumbnail", default="", help="Optional path to 1280x720 JPG thumbnail")
     parser.add_argument("--tags", default="documentary,history,explainer", help="Comma-separated tags")
     parser.add_argument("--privacy", default="unlisted", choices=["private", "unlisted", "public"], help="Privacy status")
+    parser.add_argument("--auto-schedule", action="store_true", help="Automatically schedule for next available day at 9:00 PM PKT (16:00 UTC)")
+    parser.add_argument("--publish-at", default="", help="Optional explicit ISO-8601 UTC publishAt timestamp")
     parser.add_argument("--category", default="27", help="YouTube category ID (27 = Education)")
     parser.add_argument(
         "--token",
@@ -87,6 +127,18 @@ def main():
         desc_text = Path(args.description_file).read_text(encoding="utf-8").strip()
 
     tag_list = [t.strip() for t in args.tags.split(",") if t.strip()]
+    publish_at = args.publish_at.strip()
+    if args.auto_schedule and not publish_at:
+        publish_at = compute_next_schedule_iso(youtube, target_utc_hour=16, target_utc_minute=0)
+        print(f"[YouTube] Auto-scheduled next daily slot: {publish_at} (9:00 PM PKT)")
+
+    status_block = {
+        "privacyStatus": "private" if publish_at else args.privacy,
+        "selfDeclaredMadeForKids": False,
+    }
+    if publish_at:
+        status_block["publishAt"] = publish_at
+
     body = {
         "snippet": {
             "title": args.title[:100],
@@ -94,10 +146,7 @@ def main():
             "tags": tag_list,
             "categoryId": args.category,
         },
-        "status": {
-            "privacyStatus": args.privacy,
-            "selfDeclaredMadeForKids": False,
-        },
+        "status": status_block,
     }
 
     media = MediaFileUpload(str(video_path), mimetype="video/mp4", chunksize=4 * 1024 * 1024, resumable=True)

@@ -63,14 +63,19 @@ on:
         default: false
         type: boolean
       youtube_privacy:
-        description: "YouTube privacy status when uploading"
+        description: "YouTube privacy status (ignored when auto_schedule is enabled)"
         required: false
-        default: "unlisted"
+        default: "private"
         type: choice
         options:
-          - unlisted
           - private
+          - unlisted
           - public
+      auto_schedule:
+        description: "Auto-schedule for the next available day at 9:00 PM PKT (16:00 UTC)"
+        required: false
+        default: true
+        type: boolean
 
 permissions:
   contents: write
@@ -192,10 +197,14 @@ jobs:
           if [ -f "projects/$SLUG/thumbnail_1280x720.jpg" ]; then
             THUMB_ARG="--thumbnail projects/$SLUG/thumbnail_1280x720.jpg"
           fi
+          SCHED_ARG=""
+          if [ "${{ inputs.auto_schedule }}" = "true" ]; then
+            SCHED_ARG="--auto-schedule"
+          fi
           pipeline/.venv/bin/python pipeline/youtube/upload_youtube.py \
             --video "projects/$SLUG/final.mp4" \
             --title "${{ inputs.title }}" \
             --description "Full documentary exploration on History Reclaimed: ${{ inputs.title }}." \
-            --tags "history,documentary,ww2,pacific war,battle of midway,iwo jima,okinawa,manhattan project,history reclaimed" \
+            --tags "history,documentary,american history,cold war,ww2,history reclaimed" \
             --privacy "${{ inputs.youtube_privacy }}" \
-            $DESC_ARG $THUMB_ARG
+            $SCHED_ARG $DESC_ARG $THUMB_ARG
