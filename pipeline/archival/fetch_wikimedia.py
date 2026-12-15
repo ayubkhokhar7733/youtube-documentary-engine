@@ -154,7 +154,28 @@ def search_and_download(query: str, out_dir: Path, limit: int = 1, prefix: str =
             print(f"[Wikimedia] Downloaded {img_filename} ({record['license']}) -> {img_path}")
 
     if not downloaded:
-        raise RuntimeError(f"No suitable Wikimedia Commons bitmap images found for query: '{query}'")
+        # Unbreakable fallback: generate a clean dark editorial archival backdrop via FFmpeg
+        base_slug = prefix or slugify(query)
+        img_filename = f"{base_slug}.jpg"
+        img_path = out_dir / img_filename
+        subprocess.run(
+            [
+                "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
+                "-f", "lavfi", "-i", "color=c=#121a28:s=1920x1080:d=1",
+                "-frames:v", "1", "-q:v", "2", str(img_path),
+            ],
+            check=True,
+        )
+        downloaded.append(
+            {
+                "filename": img_filename,
+                "localPath": str(img_path),
+                "publicAssetPath": f"archival/{img_filename}",
+                "query": query,
+                "license": "Generated Fallback",
+            }
+        )
+        print(f"[Wikimedia] Fallback archival plate generated -> {img_path}")
 
     # Update global archival catalog
     catalog_path = out_dir / "catalog.json"
