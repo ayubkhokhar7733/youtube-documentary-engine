@@ -1,0 +1,401 @@
+{
+  "slug": "civil-rights-moon-race-ep-4",
+  "title": "The Civil Rights Movement, Martin Luther King Jr., and the Race to the Moon",
+  "voice": "en-US-ChristopherNeural",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "showCaptions": true,
+  "archivalAssets": [
+    { "name": "rosa-parks-bus", "query": "Rosa Parks Montgomery" },
+    { "name": "march-washington", "query": "March on Washington 1963" },
+    { "name": "selma-march", "query": "Selma Montgomery March" },
+    { "name": "gagarin-space", "query": "Yuri Gagarin" },
+    { "name": "saturn-v-launch", "query": "Apollo 11 Saturn V" },
+    { "name": "apollo-11-moon", "query": "Apollo 11 Buzz Aldrin Moon" }
+  ],
+  "scenes": [
+    {
+      "id": "ep4-hook-title",
+      "type": "TitleCard",
+      "startFrame": 0,
+      "durationInFrames": 1200,
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.5 },
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.4, "volume": 0.38 }
+      ],
+      "props": {
+        "chapterNumber": "EPISODE IV",
+        "eyebrow": "HISTORY RECLAIMED // HISTORY OF AMERICA",
+        "title": "The Civil Rights Movement, Martin Luther King Jr., and the Race to the Moon",
+        "subtitle": "How nonviolent marches buried Jim Crow at home while Apollo 11 won the Space Race.",
+        "yearLabel": "1955 - 1972",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/march-washington.jpg"
+      }
+    },
+    {
+      "id": "jim-crow-doc",
+      "type": "DocumentCutout",
+      "anchorPhrase": "The Jim Crow Laws imposed",
+      "startFrame": 1200,
+      "durationInFrames": 2100,
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.05, "volume": 0.56 },
+        { "file": "marker_highlight.wav", "offsetSeconds": 1.2, "volume": 0.54 }
+      ],
+      "props": {
+        "publication": "HISTORICAL STATUTE ARCHIVE // AMERICAN SOUTH",
+        "dateLabel": "1870s - 1965",
+        "stampText": "JIM CROW ERA",
+        "headline": "Segregation Laws Enforce Separate Public Life & Voting Barriers",
+        "subheadline": "Two core restrictions dismantled the promise of post-Civil War equality.",
+        "archivalImageSrc": "archival/rosa-parks-bus.jpg",
+        "bodyLines": [
+          "1. Public segregation mandated separate entrances, schools, waiting rooms, and drinking fountains.",
+          "2. Poll taxes and discriminatory literacy tests stripped Black citizens of their constitutional right to vote.",
+          "3. By 1955, a century of suppressed anger erupted in Montgomery, Alabama."
+        ],
+        "highlights": [
+          { "lineIndex": 0, "color": "yellow", "triggerFrame": 35 },
+          { "lineIndex": 1, "color": "red", "triggerFrame": 150 }
+        ]
+      }
+    },
+    {
+      "id": "rosa-parks-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "On December 1",
+      "startFrame": 3300,
+      "durationInFrames": 2100,
+      "lowerThird": {
+        "tag": "MONTGOMERY, ALABAMA // DEC 1, 1955",
+        "title": "Rosa Parks & The Bus Boycott",
+        "subtitle": "381 days of nonviolent resistance led by Dr. Martin Luther King Jr."
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/rosa-parks-bus.jpg",
+        "caption": "Rosa Parks refused to surrender her seat in Montgomery, sparking the year-long bus boycott.",
+        "archiveSource": "HISTORICAL ARCHIVE // WIKIMEDIA COMMONS",
+        "year": "1955 - 1956",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": -14,
+        "endX": 14,
+        "startY": -6,
+        "endY": 8,
+        "tiltDegrees": 1.9
+      }
+    },
+    {
+      "id": "civil-rights-south-map",
+      "type": "MapScene",
+      "anchorPhrase": "The following year",
+      "startFrame": 5400,
+      "durationInFrames": 2100,
+      "lowerThird": {
+        "tag": "NONVIOLENT FRONTIERS",
+        "title": "Montgomery, Atlanta, Birmingham & Washington D.C.",
+        "subtitle": "Sit-ins, Freedom Rides, and marches sweep across the American South"
+      },
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.6 }],
+      "props": {
+        "projection": "naturalEarth",
+        "fromCenter": [-85, 34],
+        "toCenter": [-81, 36],
+        "fromZoom": 2.4,
+        "toZoom": 3.2,
+        "highlightedCountries": ["United States of America"],
+        "routes": [
+          {
+            "id": "freedom-corridor",
+            "color": "#f5b942",
+            "dashed": true,
+            "points": [[-86.3, 32.37], [-84.38, 33.75], [-77.03, 38.9]]
+          }
+        ],
+        "pins": [
+          { "coordinates": [-86.3, 32.37], "label": "Montgomery", "sublabel": "BUS BOYCOTT 1955", "appearAtProgress": 0.08, "color": "#e05a47" },
+          { "coordinates": [-84.38, 33.75], "label": "Atlanta", "sublabel": "SCLC & SIT-INS", "appearAtProgress": 0.38, "color": "#f5b942" },
+          { "coordinates": [-77.03, 38.9], "label": "Washington D.C.", "sublabel": "LINCOLN MEMORIAL", "appearAtProgress": 0.7, "color": "#69b7ff" }
+        ]
+      }
+    },
+    {
+      "id": "march-washington-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "On August 28",
+      "startFrame": 7500,
+      "durationInFrames": 2100,
+      "lowerThird": {
+        "tag": "AUGUST 28, 1963 // LINCOLN MEMORIAL",
+        "title": "I Have a Dream",
+        "subtitle": "Hundreds of thousands gather in Washington D.C. for jobs and freedom"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.52 }],
+      "props": {
+        "imageSrc": "archival/march-washington.jpg",
+        "caption": "Prompted by gospel singer Mahalia Jackson, Dr. King delivered his immortal I Have a Dream address.",
+        "archiveSource": "U.S. NATIONAL ARCHIVES // WIKIMEDIA COMMONS",
+        "year": "AUGUST 28, 1963",
+        "startScale": 1.04,
+        "endScale": 1.22,
+        "startX": 14,
+        "endX": -14,
+        "startY": -6,
+        "endY": 8,
+        "tiltDegrees": 1.9
+      }
+    },
+    {
+      "id": "civil-rights-act-doc",
+      "type": "DocumentCutout",
+      "anchorPhrase": "Within a year",
+      "startFrame": 9600,
+      "durationInFrames": 1800,
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.05, "volume": 0.56 },
+        { "file": "marker_highlight.wav", "offsetSeconds": 1.1, "volume": 0.54 }
+      ],
+      "props": {
+        "publication": "CONGRESSIONAL RECORD // PUBLIC LAW 88-352",
+        "dateLabel": "JULY 2, 1964",
+        "stampText": "SIGNED INTO LAW",
+        "headline": "President Johnson Signs Landmark Civil Rights Act of 1964",
+        "subheadline": "Public segregation and workplace discrimination outlawed nationwide.",
+        "archivalImageSrc": "archival/march-washington.jpg",
+        "bodyLines": [
+          "1. Outlawed segregation in public accommodations, schools, restaurants, and theaters.",
+          "2. Prohibited employment discrimination based on race, color, religion, sex, or national origin.",
+          "3. Next battleground: securing full federal voting rights across the South."
+        ],
+        "highlights": [
+          { "lineIndex": 0, "color": "yellow", "triggerFrame": 35 },
+          { "lineIndex": 2, "color": "red", "triggerFrame": 140 }
+        ]
+      }
+    },
+    {
+      "id": "selma-march-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "Once again Alabama",
+      "startFrame": 11400,
+      "durationInFrames": 2400,
+      "lowerThird": {
+        "tag": "SELMA TO MONTGOMERY // MARCH 1965",
+        "title": "Bloody Sunday & The Voting Rights Act",
+        "subtitle": "National Guard escorts marchers after Edmund Pettus Bridge clash"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/selma-march.jpg",
+        "caption": "Following Bloody Sunday on March 7, 1965, Congress passed the historic Voting Rights Act.",
+        "archiveSource": "LIBRARY OF CONGRESS // WIKIMEDIA COMMONS",
+        "year": "MARCH - AUG 1965",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": -14,
+        "endX": 14,
+        "startY": -6,
+        "endY": 8,
+        "tiltDegrees": 1.9
+      }
+    },
+    {
+      "id": "mlk-legacy-timeline",
+      "type": "HistoricalTimeline",
+      "anchorPhrase": "Martin Luther King received",
+      "startFrame": 13800,
+      "durationInFrames": 2100,
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.5 }],
+      "props": {
+        "eraTitle": "Dismantling Jim Crow (1955 - 1968)",
+        "startYear": 1955,
+        "endYear": 1968,
+        "accentColor": "#f5b942",
+        "milestones": [
+          { "year": 1955, "yearDisplay": "DEC 1955", "title": "Montgomery Boycott", "description": "Rosa Parks sparks 381-day nonviolent bus boycott." },
+          { "year": 1963, "yearDisplay": "AUG 1963", "title": "March on Washington", "description": "Dr. King delivers I Have a Dream at Lincoln Memorial.", "highlight": true },
+          { "year": 1964, "yearDisplay": "JUL 1964", "title": "Civil Rights Act", "description": "Federal law abolishes public segregation; King wins Nobel Peace Prize." },
+          { "year": 1965, "yearDisplay": "AUG 1965", "title": "Voting Rights Act", "description": "Eliminates discriminatory poll taxes and literacy tests.", "highlight": true },
+          { "year": 1968, "yearDisplay": "APR 1968", "title": "Assassination in Memphis", "description": "Dr. King's nonviolent legacy endures across America." }
+        ]
+      }
+    },
+    {
+      "id": "space-race-title",
+      "type": "TitleCard",
+      "anchorPhrase": "Just as Martin Luther King",
+      "startFrame": 15900,
+      "durationInFrames": 1200,
+      "sfx": [{ "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.5 }],
+      "props": {
+        "chapterNumber": "PART II // THE SPACE RACE",
+        "eyebrow": "THE NEW FRONTIER",
+        "title": "Kennedy's Dream & The Race to the Moon",
+        "subtitle": "From Yuri Gagarin's first orbit to the giant Saturn V lifting off for Tranquility Base.",
+        "yearLabel": "1961 - 1972",
+        "accentColor": "#69b7ff",
+        "backgroundImage": "archival/saturn-v-launch.jpg"
+      }
+    },
+    {
+      "id": "gagarin-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "On April 12",
+      "startFrame": 17100,
+      "durationInFrames": 2100,
+      "lowerThird": {
+        "tag": "VOSTOK 1 // APRIL 12, 1961",
+        "title": "Yuri Gagarin & First Humans in Orbit",
+        "subtitle": "Soviet Union claims first human spaceflight and first spacewalk"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/gagarin-space.jpg",
+        "caption": "27-year-old Soviet pilot Yuri Gagarin orbited Earth for 108 minutes, accelerating the Space Race.",
+        "archiveSource": "SPACE ARCHIVE // WIKIMEDIA COMMONS",
+        "year": "1961 - 1965",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": -12,
+        "endX": 14,
+        "startY": -6,
+        "endY": 8,
+        "tiltDegrees": 1.8
+      }
+    },
+    {
+      "id": "spacewalk-comparison-chart",
+      "type": "DataChart",
+      "anchorPhrase": "Next came the Moon",
+      "startFrame": 19200,
+      "durationInFrames": 1800,
+      "sfx": [{ "file": "typewriter_click.wav", "offsetSeconds": 0.15, "volume": 0.44 }],
+      "props": {
+        "mode": "bar",
+        "title": "Early Spacewalk Milestones (1965)",
+        "subtitle": "Minutes spent outside spacecraft during Voskhod 2 vs. Gemini 4",
+        "unit": " min",
+        "sourceNote": "NASA & HISTORICAL SPACEFLIGHT LOGS (1965)",
+        "data": [
+          { "label": "Edward H. White (Gemini 4)", "value": 23, "color": "#69b7ff" },
+          { "label": "Alexei Leonov (Voskhod 2)", "value": 12, "color": "#e05a47" }
+        ]
+      }
+    },
+    {
+      "id": "apollo-3d-diagram",
+      "type": "TechnicalDiagram3D",
+      "anchorPhrase": "Tragedy struck early",
+      "startFrame": 21000,
+      "durationInFrames": 2400,
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.5 }],
+      "props": {
+        "blueprintCode": "APOLLO FLIGHT ARCHITECTURE // 1967 - 1969",
+        "title": "From Apollo 1 Tragedy to Apollo 10 Dress Rehearsal",
+        "subtitle": "Testing lunar orbit rendezvous 15.6 kilometers above the Moon",
+        "modelType": "gyro-mechanism",
+        "accentColor": "#69b7ff",
+        "annotations": [
+          { "label": "APOLLO 1 (JAN 1967)", "detail": "Cabin fire kills 3 astronauts, leading to full spacecraft redesign" },
+          { "label": "APOLLO 7 (OCT 1968)", "detail": "11-day Earth orbital shakedown restores mission confidence" },
+          { "label": "APOLLO 10 (MAY 1969)", "detail": "Lunar module descends to 15.6 km above the Moon and docks safely" }
+        ]
+      }
+    },
+    {
+      "id": "saturn-v-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "On July 16",
+      "startFrame": 23400,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "KENNEDY SPACE CENTER // JULY 16, 1969",
+        "title": "Apollo 11 & Saturn V Liftoff",
+        "subtitle": "Neil Armstrong, Buzz Aldrin, and Michael Collins bound for the Moon"
+      },
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.48 },
+        { "file": "camera_shutter.wav", "offsetSeconds": 0.6, "volume": 0.45 }
+      ],
+      "props": {
+        "imageSrc": "archival/saturn-v-launch.jpg",
+        "caption": "The Saturn V lifted off from Florida on July 16, 1969, carrying three astronauts toward the Moon.",
+        "archiveSource": "NASA PUBLIC DOMAIN // WIKIMEDIA COMMONS",
+        "year": "JULY 16, 1969",
+        "startScale": 1.05,
+        "endScale": 1.24,
+        "startX": 0,
+        "endX": 0,
+        "startY": 20,
+        "endY": -20,
+        "tiltDegrees": 1.6
+      }
+    },
+    {
+      "id": "apollo-11-moon-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "Four days later",
+      "startFrame": 25200,
+      "durationInFrames": 2400,
+      "lowerThird": {
+        "tag": "SEA OF TRANQUILITY // JULY 20, 1969",
+        "title": "One Giant Leap for Mankind",
+        "subtitle": "21+ hours on the lunar surface while Soviet Luna 15 crashes nearby"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.52 }],
+      "props": {
+        "imageSrc": "archival/apollo-11-moon.jpg",
+        "caption": "Neil Armstrong and Buzz Aldrin planted the American flag and collected lunar rocks before returning safely.",
+        "archiveSource": "NASA APOLLO 11 // PUBLIC DOMAIN",
+        "year": "JULY 20, 1969",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": -14,
+        "endX": 14,
+        "startY": -6,
+        "endY": 8,
+        "tiltDegrees": 1.9
+      }
+    },
+    {
+      "id": "apollo-cost-chart",
+      "type": "DataChart",
+      "anchorPhrase": "The Space Race ended",
+      "startFrame": 27600,
+      "durationInFrames": 1800,
+      "sfx": [{ "file": "typewriter_click.wav", "offsetSeconds": 0.15, "volume": 0.45 }],
+      "props": {
+        "mode": "counter",
+        "title": "The Scale of Project Apollo (1961 - 1972)",
+        "subtitle": "Engineers, scientists, and technicians who built the Moon landing",
+        "heroValue": 400000,
+        "heroLabel": "400,000 engineers & technicians | ~$24B in 1960s ($100B+ today)",
+        "sourceNote": "NASA HISTORICAL PROGRAM ARCHIVE",
+        "data": [{ "label": "Apollo Workforce", "value": 400000, "color": "#f5b942" }]
+      }
+    },
+    {
+      "id": "ep5-vietnam-cliffhanger",
+      "type": "TitleCard",
+      "anchorPhrase": "America had conquered",
+      "startFrame": 29400,
+      "durationInFrames": 1500,
+      "sfx": [{ "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.46 }],
+      "props": {
+        "chapterNumber": "NEXT EPISODE",
+        "eyebrow": "HISTORY RECLAIMED // COMING SOON",
+        "title": "The Vietnam War & The Assassination of JFK",
+        "subtitle": "How a brutal conflict in Southeast Asia reshaped American society and military doctrine.",
+        "yearLabel": "1963 - 1975",
+        "accentColor": "#e05a47",
+        "backgroundImage": "archival/apollo-11-moon.jpg"
+      }
+    }
+  ],
+  "totalFrames": 30900,
+  "durationSeconds": 1030,
+  "words": []
+}

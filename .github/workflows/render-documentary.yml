@@ -83,7 +83,7 @@ permissions:
 jobs:
   render-documentary:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 200
 
     steps:
       - name: Checkout repository
