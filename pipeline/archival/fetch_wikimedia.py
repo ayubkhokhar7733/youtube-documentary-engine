@@ -66,9 +66,9 @@ def search_and_download(query: str, out_dir: Path, limit: int = 1, prefix: str =
             "action": "query",
             "format": "json",
             "generator": "search",
-            "gsrsearch": f"filetype:bitmap {active_query}",
+            "gsrsearch": active_query,
             "gsrnamespace": 6,  # File: namespace
-            "gsrlimit": max(8, limit * 5),
+            "gsrlimit": max(15, limit * 8),
             "prop": "imageinfo",
             "iiprop": "url|size|mime|extmetadata",
             "iiurlwidth": 1920,
