@@ -1,0 +1,532 @@
+{
+  "slug": "cold-war-space-race-ep-3",
+  "title": "How the Cold War, Nuclear Espionage, and the Space Race Nearly Ended the World",
+  "voice": "en-US-ChristopherNeural",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "showCaptions": true,
+  "archivalAssets": [
+    { "name": "berlin-airlift", "query": "Berlin Airlift" },
+    { "name": "korean-war", "query": "Korean War" },
+    { "name": "sputnik-satellite", "query": "Sputnik 1" },
+    { "name": "ivy-mike", "query": "Ivy Mike" },
+    { "name": "cuban-missile", "query": "Cuban Missile Crisis" },
+    { "name": "suburbia-1950s", "query": "Levittown 1950s" }
+  ],
+  "scenes": [
+    {
+      "id": "hook-cold-war",
+      "type": "TitleCard",
+      "startFrame": 0,
+      "durationInFrames": 1200,
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.5 },
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.4, "volume": 0.38 }
+      ],
+      "props": {
+        "chapterNumber": "EPISODE III",
+        "eyebrow": "HISTORY RECLAIMED // THE AMERICAN CENTURY",
+        "title": "How the Cold War, Nuclear Espionage, and the Space Race Nearly Ended the World",
+        "subtitle": "From stolen Los Alamos blueprints and the Korean War to Sputnik and thirteen days on the nuclear brink.",
+        "yearLabel": "1945 - 1965",
+        "accentColor": "#e05a47",
+        "backgroundImage": "archival/ivy-mike.jpg"
+      }
+    },
+    {
+      "id": "ch1-title",
+      "type": "TitleCard",
+      "anchorPhrase": "In the immediate aftermath",
+      "startFrame": 1200,
+      "durationInFrames": 900,
+      "sfx": [{ "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.45 }],
+      "props": {
+        "chapterNumber": "CHAPTER I",
+        "eyebrow": "THE POSTWAR ORDER",
+        "title": "Postwar Superpower & The New Global Order",
+        "subtitle": "America's economic dominance, the United Nations, and the shock of Moscow's 1949 atomic blast.",
+        "yearLabel": "1945 - 1950",
+        "accentColor": "#69b7ff",
+        "backgroundImage": "archival/berlin-airlift.jpg"
+      }
+    },
+    {
+      "id": "gdp-comparison-chart",
+      "type": "DataChart",
+      "anchorPhrase": "By 1950 that economic",
+      "startFrame": 2100,
+      "durationInFrames": 1800,
+      "sfx": [{ "file": "typewriter_click.wav", "offsetSeconds": 0.15, "volume": 0.44 }],
+      "props": {
+        "mode": "bar",
+        "title": "Superpower Economic Gap in 1950 (Estimated GDP)",
+        "subtitle": "Billions of 1950 U.S. dollars as Washington shaped the UN, IMF, and World Bank",
+        "prefix": "$",
+        "unit": "B",
+        "sourceNote": "POSTWAR ECONOMIC ARCHIVES (1950 ESTIMATES)",
+        "data": [
+          { "label": "United States GDP", "value": 300, "color": "#69b7ff" },
+          { "label": "Soviet Union GDP", "value": 132, "color": "#e05a47" }
+        ]
+      }
+    },
+    {
+      "id": "ch2-title",
+      "type": "TitleCard",
+      "anchorPhrase": "During World War II",
+      "startFrame": 3900,
+      "durationInFrames": 900,
+      "sfx": [{ "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.46 }],
+      "props": {
+        "chapterNumber": "CHAPTER II",
+        "eyebrow": "CLASSIFIED INTELLIGENCE",
+        "title": "Atomic Espionage, The Rosenbergs & McCarthyism",
+        "subtitle": "Decrypted Venona cables, the Los Alamos spy ring, and America's Red Scare.",
+        "yearLabel": "1949 - 1954",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/ivy-mike.jpg"
+      }
+    },
+    {
+      "id": "venona-espionage-doc",
+      "type": "DocumentCutout",
+      "anchorPhrase": "Following the Soviet nuclear",
+      "startFrame": 4800,
+      "durationInFrames": 2400,
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.05, "volume": 0.56 },
+        { "file": "marker_highlight.wav", "offsetSeconds": 1.2, "volume": 0.54 }
+      ],
+      "props": {
+        "publication": "VENONA DECRYPTION FILE // FEDERAL ESPIONAGE CASE",
+        "dateLabel": "JUNE 19, 1953",
+        "stampText": "TOP SECRET",
+        "headline": "Los Alamos Spy Ring Uncovered; Rosenbergs Executed at Sing Sing",
+        "subheadline": "Only American civilians executed for espionage during the Cold War.",
+        "archivalImageSrc": "archival/ivy-mike.jpg",
+        "bodyLines": [
+          "1. Decrypted Venona cables traced stolen implosion-bomb sketches directly back to Los Alamos machinist David Greenglass.",
+          "2. Julius and Ethel Rosenberg were convicted of conspiracy to commit espionage and executed on June 19, 1953.",
+          "3. At home, Senator Joseph McCarthy's investigations triggered four years of blacklists across government and Hollywood."
+        ],
+        "highlights": [
+          { "lineIndex": 0, "color": "yellow", "triggerFrame": 40 },
+          { "lineIndex": 1, "color": "red", "triggerFrame": 180 }
+        ]
+      }
+    },
+    {
+      "id": "ch3-title",
+      "type": "TitleCard",
+      "anchorPhrase": "While Washington hunted spies",
+      "startFrame": 7200,
+      "durationInFrames": 900,
+      "sfx": [{ "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.45 }],
+      "props": {
+        "chapterNumber": "CHAPTER III",
+        "eyebrow": "THE IRON CURTAIN",
+        "title": "The Berlin Airlift, NATO & The Division of Europe",
+        "subtitle": "Stalin's blockade of West Berlin and the birth of rival nuclear alliances.",
+        "yearLabel": "1948 - 1961",
+        "accentColor": "#69b7ff",
+        "backgroundImage": "archival/berlin-airlift.jpg"
+      }
+    },
+    {
+      "id": "europe-divided-map",
+      "type": "MapScene",
+      "anchorPhrase": "Months later an even",
+      "startFrame": 8100,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "DIVIDED EUROPE // 1948 - 1955",
+        "title": "NATO vs. The Warsaw Pact",
+        "subtitle": "West Berlin sits 100 miles deep inside Soviet-occupied East Germany"
+      },
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.6 }],
+      "props": {
+        "projection": "naturalEarth",
+        "fromCenter": [10, 50],
+        "toCenter": [16, 52],
+        "fromZoom": 2.2,
+        "toZoom": 3.0,
+        "highlightedCountries": ["Germany", "Poland", "France", "United Kingdom", "Russia"],
+        "routes": [
+          {
+            "id": "berlin-airlift-corridor",
+            "color": "#69b7ff",
+            "dashed": true,
+            "points": [[8.68, 50.11], [13.4, 52.52]]
+          },
+          {
+            "id": "moscow-berlin",
+            "color": "#e05a47",
+            "dashed": true,
+            "points": [[37.61, 55.75], [21.01, 52.23], [13.4, 52.52]]
+          }
+        ],
+        "pins": [
+          { "coordinates": [2.35, 48.85], "label": "Paris", "sublabel": "NATO ALLIANCE", "appearAtProgress": 0.08, "color": "#69b7ff" },
+          { "coordinates": [13.4, 52.52], "label": "Berlin", "sublabel": "AIRLIFT FLASHPOINT", "appearAtProgress": 0.38, "color": "#f5b942" },
+          { "coordinates": [37.61, 55.75], "label": "Moscow", "sublabel": "WARSAW PACT HQ", "appearAtProgress": 0.68, "color": "#e05a47" }
+        ]
+      }
+    },
+    {
+      "id": "berlin-airlift-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "President Harry S",
+      "startFrame": 9900,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "1948 - 1949 // 11 MONTHS",
+        "title": "The Berlin Airlift",
+        "subtitle": "Over 2 million tons of food and fuel flown into West Berlin"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/berlin-airlift.jpg",
+        "caption": "Allied cargo planes landed in West Berlin around the clock until Stalin lifted the blockade in May 1949.",
+        "archiveSource": "U.S. AIR FORCE ARCHIVE // WIKIMEDIA COMMONS",
+        "year": "1948 - 1949",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": -14,
+        "endX": 14,
+        "startY": -6,
+        "endY": 8,
+        "tiltDegrees": 1.9
+      }
+    },
+    {
+      "id": "ch4-title",
+      "type": "TitleCard",
+      "anchorPhrase": "While the Cold War remained",
+      "startFrame": 11700,
+      "durationInFrames": 900,
+      "sfx": [{ "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.48 }],
+      "props": {
+        "chapterNumber": "CHAPTER IV",
+        "eyebrow": "THE HOT WAR IN ASIA",
+        "title": "The Korean War & America's Clash with China",
+        "subtitle": "From the surprise invasion across the 38th Parallel to Inchon and the Yalu River.",
+        "yearLabel": "1950 - 1953",
+        "accentColor": "#e05a47",
+        "backgroundImage": "archival/korean-war.jpg"
+      }
+    },
+    {
+      "id": "korea-peninsula-map",
+      "type": "MapScene",
+      "anchorPhrase": "On June 25",
+      "startFrame": 12600,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "38TH PARALLEL // JUNE 1950",
+        "title": "The Korean Peninsula Flashpoint",
+        "subtitle": "Inchon landing, Pyongyang advance, and Chinese intervention"
+      },
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.6 }],
+      "props": {
+        "projection": "naturalEarth",
+        "fromCenter": [126, 36],
+        "toCenter": [127, 38],
+        "fromZoom": 2.4,
+        "toZoom": 3.4,
+        "highlightedCountries": ["North Korea", "South Korea", "China"],
+        "routes": [
+          {
+            "id": "inchon-to-yalu",
+            "color": "#69b7ff",
+            "dashed": true,
+            "points": [[129.07, 35.18], [126.7, 37.45], [125.76, 39.03], [124.4, 40.1]]
+          }
+        ],
+        "pins": [
+          { "coordinates": [129.07, 35.18], "label": "Pusan", "sublabel": "UN PERIMETER", "appearAtProgress": 0.08, "color": "#69b7ff" },
+          { "coordinates": [126.97, 37.56], "label": "Seoul", "sublabel": "38TH PARALLEL", "appearAtProgress": 0.38, "color": "#f5b942" },
+          { "coordinates": [124.4, 40.1], "label": "Yalu River", "sublabel": "CHINESE BORDER", "appearAtProgress": 0.7, "color": "#e05a47" }
+        ]
+      }
+    },
+    {
+      "id": "korean-war-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "Just one year earlier",
+      "startFrame": 14400,
+      "durationInFrames": 2100,
+      "lowerThird": {
+        "tag": "1950 - 1953 // ARMISTICE",
+        "title": "Three Years of Winter Combat",
+        "subtitle": "36,000+ Americans and millions of Koreans lost before the DMZ stalemate"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/korean-war.jpg",
+        "caption": "After Chinese counterattacks and Operation Ripper, the 1953 armistice froze Korea at the 38th Parallel.",
+        "archiveSource": "U.S. NATIONAL ARCHIVES // WIKIMEDIA COMMONS",
+        "year": "1950 - 1953",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": 14,
+        "endX": -14,
+        "startY": -6,
+        "endY": 8,
+        "tiltDegrees": 1.9
+      }
+    },
+    {
+      "id": "ch5-title",
+      "type": "TitleCard",
+      "anchorPhrase": "Even as the guns",
+      "startFrame": 16500,
+      "durationInFrames": 900,
+      "sfx": [{ "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.5 }],
+      "props": {
+        "chapterNumber": "CHAPTER V",
+        "eyebrow": "THERMONUCLEAR & ORBITAL RACE",
+        "title": "The Hydrogen Bomb, ICBM Race & Sputnik",
+        "subtitle": "700x Hiroshima yields, 5,500-mile missiles, and the metal sphere that shocked America.",
+        "yearLabel": "1952 - 1961",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/sputnik-satellite.jpg"
+      }
+    },
+    {
+      "id": "ivy-mike-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "In the arms race",
+      "startFrame": 17400,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "ENEWETAK ATOLL // NOV 1, 1952",
+        "title": "Ivy Mike: First Hydrogen Bomb",
+        "subtitle": "120,000-foot mushroom cloud, 700 times the yield of Hiroshima"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.05, "volume": 0.52 }],
+      "props": {
+        "imageSrc": "archival/ivy-mike.jpg",
+        "caption": "The 1952 Ivy Mike thermonuclear test ushered in the hydrogen bomb and nuclear submarine era.",
+        "archiveSource": "U.S. DEPT OF ENERGY // PUBLIC DOMAIN",
+        "year": "NOVEMBER 1952",
+        "startScale": 1.04,
+        "endScale": 1.22,
+        "startX": -12,
+        "endX": 12,
+        "startY": 8,
+        "endY": -8,
+        "tiltDegrees": 1.8
+      }
+    },
+    {
+      "id": "sputnik-3d-diagram",
+      "type": "TechnicalDiagram3D",
+      "anchorPhrase": "In rocketry however",
+      "startFrame": 19200,
+      "durationInFrames": 1800,
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.5 }],
+      "props": {
+        "blueprintCode": "ORBITAL TELEMETRY // OCT 1957",
+        "title": "ICBM Reach & Sputnik 1 Orbit",
+        "subtitle": "Moscow claims the first intercontinental missile and artificial Earth satellite",
+        "modelType": "globe-grid",
+        "accentColor": "#f5b942",
+        "annotations": [
+          { "label": "R-7 SEMYORKA ICBM", "detail": "5,500-mile nuclear delivery range tested August 1957" },
+          { "label": "SPUTNIK 1 (OCT 4, 1957)", "detail": "Orbited Earth every 96 minutes broadcasting radio pulses" },
+          { "label": "NEW FRONTIER RESPONSE", "detail": "Explorer 1 (1958), Atlas ICBM (1959), and JFK's Moon pledge" }
+        ]
+      }
+    },
+    {
+      "id": "sputnik-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "Yet the biggest psychological",
+      "startFrame": 21000,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "OCTOBER 4, 1957",
+        "title": "Sputnik 1 & Civil Defense America",
+        "subtitle": "From Duck-and-Cover drills to underground government bunkers"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/sputnik-satellite.jpg",
+        "caption": "Sputnik's 96-minute radio signal reshaped U.S. defense, fallout shelters, and the 1960 election.",
+        "archiveSource": "NASA / PUBLIC DOMAIN ARCHIVE",
+        "year": "1957 - 1961",
+        "startScale": 1.04,
+        "endScale": 1.18,
+        "startX": 12,
+        "endX": -12,
+        "startY": -6,
+        "endY": 6,
+        "tiltDegrees": 1.9
+      }
+    },
+    {
+      "id": "ch6-title",
+      "type": "TitleCard",
+      "anchorPhrase": "For years military strategists",
+      "startFrame": 22800,
+      "durationInFrames": 900,
+      "sfx": [{ "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.52 }],
+      "props": {
+        "chapterNumber": "CHAPTER VI",
+        "eyebrow": "OCTOBER 1962 // BLACK SATURDAY",
+        "title": "Thirteen Days on the Brink: The Cuban Missile Crisis",
+        "subtitle": "Soviet nuclear missiles 90 miles from Florida push humanity within minutes of extinction.",
+        "yearLabel": "OCTOBER 14 - 28, 1962",
+        "accentColor": "#e05a47",
+        "backgroundImage": "archival/cuban-missile.jpg"
+      }
+    },
+    {
+      "id": "cuba-missile-map",
+      "type": "MapScene",
+      "anchorPhrase": "Following the 1959 Cuban",
+      "startFrame": 23700,
+      "durationInFrames": 2100,
+      "lowerThird": {
+        "tag": "90 MILES FROM FLORIDA",
+        "title": "Soviet SS-4 & SS-5 Missile Sites in Cuba",
+        "subtitle": "2,500-mile strike radius covering Washington D.C. and New York"
+      },
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.62 }],
+      "props": {
+        "projection": "naturalEarth",
+        "fromCenter": [-80, 26],
+        "toCenter": [-79, 31],
+        "fromZoom": 2.3,
+        "toZoom": 3.0,
+        "highlightedCountries": ["Cuba", "United States of America"],
+        "routes": [
+          {
+            "id": "cuba-to-dc",
+            "color": "#e05a47",
+            "dashed": true,
+            "points": [[-82.36, 23.11], [-80.19, 25.76], [-77.03, 38.9]]
+          },
+          {
+            "id": "cuba-to-nyc",
+            "color": "#f5b942",
+            "dashed": true,
+            "points": [[-82.36, 23.11], [-74.0, 40.71]]
+          }
+        ],
+        "pins": [
+          { "coordinates": [-82.36, 23.11], "label": "Havana", "sublabel": "SS-4 LAUNCH SITES", "appearAtProgress": 0.06, "color": "#e05a47" },
+          { "coordinates": [-77.03, 38.9], "label": "Washington D.C.", "sublabel": "WHITE HOUSE EXCOMM", "appearAtProgress": 0.4, "color": "#69b7ff" },
+          { "coordinates": [-74.0, 40.71], "label": "New York", "sublabel": "WITHIN STRIKE RANGE", "appearAtProgress": 0.72, "color": "#f5b942" }
+        ]
+      }
+    },
+    {
+      "id": "black-saturday-doc",
+      "type": "DocumentCutout",
+      "anchorPhrase": "The U.S. Navy formed",
+      "startFrame": 25800,
+      "durationInFrames": 2100,
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.05, "volume": 0.56 },
+        { "file": "marker_highlight.wav", "offsetSeconds": 1.1, "volume": 0.55 }
+      ],
+      "props": {
+        "publication": "DECLASSIFIED CRISIS BRIEF // OCTOBER 27, 1962",
+        "dateLabel": "BLACK SATURDAY",
+        "stampText": "DEFCON 2",
+        "headline": "One Soviet Officer Stops Nuclear Torpedo Launch Beneath the Atlantic",
+        "subheadline": "Vasili Arkhipov refuses authorization aboard submarine B-59 as U-2 spy plane is downed.",
+        "archivalImageSrc": "archival/cuban-missile.jpg",
+        "bodyLines": [
+          "1. On October 27, Cuban air defenses shot down Major Rudolf Anderson's U-2 spy plane as invasion forces mobilized.",
+          "2. Underwater, Soviet submarine B-59 prepared to fire a nuclear torpedo until Vasili Arkhipov withheld approval.",
+          "3. On October 28, backchannel diplomacy between Kennedy and Khrushchev ended the standoff."
+        ],
+        "highlights": [
+          { "lineIndex": 1, "color": "red", "triggerFrame": 45 },
+          { "lineIndex": 2, "color": "yellow", "triggerFrame": 180 }
+        ]
+      }
+    },
+    {
+      "id": "ch7-title",
+      "type": "TitleCard",
+      "anchorPhrase": "Remarkably while Cold War",
+      "startFrame": 27900,
+      "durationInFrames": 900,
+      "sfx": [{ "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.45 }],
+      "props": {
+        "chapterNumber": "CHAPTER VII",
+        "eyebrow": "PROSPERITY & CONTRADICTION",
+        "title": "The 1950s Boom, Baby Boomers & The Civil Rights Frontier",
+        "subtitle": "Suburban expansion, industrial dominance, and the struggle for constitutional equality.",
+        "yearLabel": "1946 - 1965",
+        "accentColor": "#6bc481",
+        "backgroundImage": "archival/suburbia-1950s.jpg"
+      }
+    },
+    {
+      "id": "boom-stats-chart",
+      "type": "DataChart",
+      "anchorPhrase": "Backed by the GI Bill",
+      "startFrame": 28800,
+      "durationInFrames": 1800,
+      "sfx": [{ "file": "typewriter_click.wav", "offsetSeconds": 0.15, "volume": 0.44 }],
+      "props": {
+        "mode": "bar",
+        "title": "America's Postwar Domestic Boom (1946 - 1965)",
+        "subtitle": "Millions of Baby Boomers, new suburban homes, and annual vehicle output",
+        "unit": "M",
+        "sourceNote": "U.S. CENSUS BUREAU & HISTORICAL MANUFACTURING DATA",
+        "data": [
+          { "label": "Baby Boomers Born (1946-64)", "value": 76, "color": "#6bc481" },
+          { "label": "New 1950s Suburban Homes", "value": 13, "color": "#f5b942" },
+          { "label": "Vehicles Built in 1965", "value": 11, "color": "#69b7ff" }
+        ]
+      }
+    },
+    {
+      "id": "cold-war-timeline",
+      "type": "HistoricalTimeline",
+      "anchorPhrase": "Yet beneath the gleaming",
+      "startFrame": 30600,
+      "durationInFrames": 1800,
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.5 }],
+      "props": {
+        "eraTitle": "Two Decades on the Nuclear Edge (1945 - 1964)",
+        "startYear": 1945,
+        "endYear": 1965,
+        "accentColor": "#f5b942",
+        "milestones": [
+          { "year": 1948, "yearDisplay": "1948-49", "title": "Berlin Airlift & NATO", "description": "Western Allies break Stalin's blockade and form NATO." },
+          { "year": 1950, "yearDisplay": "1950-53", "title": "Korean War", "description": "UN and Chinese armies clash across the 38th Parallel." },
+          { "year": 1957, "yearDisplay": "OCT 1957", "title": "Sputnik 1 Launched", "description": "Space Race and ICBM era shock the United States.", "highlight": true },
+          { "year": 1962, "yearDisplay": "OCT 1962", "title": "Cuban Missile Crisis", "description": "Thirteen days bring the world to the brink of nuclear war.", "highlight": true },
+          { "year": 1964, "yearDisplay": "1960s", "title": "Civil Rights & Apollo", "description": "Movement for equality rises alongside the race to the Moon." }
+        ]
+      }
+    },
+    {
+      "id": "ep4-cliffhanger",
+      "type": "TitleCard",
+      "anchorPhrase": "How did the Civil Rights",
+      "startFrame": 32400,
+      "durationInFrames": 1500,
+      "sfx": [{ "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.45 }],
+      "props": {
+        "chapterNumber": "NEXT EPISODE",
+        "eyebrow": "HISTORY RECLAIMED // COMING SOON",
+        "title": "The Civil Rights Revolution & Landing on the Moon",
+        "subtitle": "How grassroots courage dismantled legal segregation and Apollo 11 won the Space Race.",
+        "yearLabel": "1963 - 1969",
+        "accentColor": "#69b7ff",
+        "backgroundImage": "archival/sputnik-satellite.jpg"
+      }
+    }
+  ],
+  "totalFrames": 33900,
+  "durationSeconds": 1130,
+  "words": []
+}
