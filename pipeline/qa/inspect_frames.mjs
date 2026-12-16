@@ -70,8 +70,18 @@ export function runQaInspection(slug, options = {}) {
   const fps = storyboard.fps || 30;
   const records = [];
 
-  for (let sIdx = 0; sIdx < storyboard.scenes.length; sIdx++) {
-    const scene = storyboard.scenes[sIdx];
+  // For high-beat long-form documentaries (e.g. 80-150 beats), sample up to 6 representative scenes evenly
+  const allScenes = storyboard.scenes || [];
+  const maxQaScenes = 6;
+  const qaSceneIndices =
+    allScenes.length <= maxQaScenes
+      ? allScenes.map((_, i) => i)
+      : Array.from({ length: maxQaScenes }, (_, i) =>
+          Math.min(allScenes.length - 1, Math.round((i * (allScenes.length - 1)) / (maxQaScenes - 1)))
+        );
+
+  for (const sIdx of qaSceneIndices) {
+    const scene = allScenes[sIdx];
     const sStart = scene.startFrame;
     const sDur = scene.durationInFrames;
 

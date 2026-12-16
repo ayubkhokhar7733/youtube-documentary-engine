@@ -5,6 +5,7 @@ import {
   DocumentCutoutProps,
   HistoricalTimelineProps,
   KenBurnsProps,
+  KineticBeatProps,
   MapSceneProps,
   StoryboardData,
   StoryboardScene,
@@ -12,6 +13,7 @@ import {
   TitleCardProps,
 } from './types/storyboard';
 import {ChapterTitleCard} from './components/typography/ChapterTitleCard';
+import {KineticBeat} from './components/typography/KineticBeat';
 import {LowerThird} from './components/typography/LowerThird';
 import {WordSyncedCaptions} from './components/typography/WordSyncedCaptions';
 import {AnimatedMap} from './components/maps/AnimatedMap';
@@ -45,6 +47,8 @@ const SceneRenderer: React.FC<{scene: StoryboardScene}> = ({scene}) => {
       return (
         <TechnicalDiagram3D {...(scene.props as TechnicalDiagram3DProps)} />
       );
+    case 'KineticBeat':
+      return <KineticBeat {...(scene.props as KineticBeatProps)} />;
     default:
       return (
         <ChapterTitleCard

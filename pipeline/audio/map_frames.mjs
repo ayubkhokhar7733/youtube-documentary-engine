@@ -60,6 +60,216 @@ function findAnchorSecond(words, anchorPhrase, minSecond = 0) {
   return null;
 }
 
+function extractHighlightToken(text) {
+  // Prefer bold dollar figures, percentages, large numbers, or 4-digit years
+  const match = text.match(/(\$?\d+(?:,\d{3})*(?:\.\d+)?\s?(?:million|billion|thousand|%|M|B)?|\b1[7-9]\d{2}\b|\b20[0-2]\d\b)/i);
+  return match ? match[0].trim() : undefined;
+}
+
+function collectArchivalPool(storyboardData, scenes) {
+  const pool = new Set();
+  for (const a of storyboardData.archivalAssets || []) {
+    if (a?.name) pool.add(`archival/${a.name}.jpg`);
+  }
+  for (const s of scenes) {
+    if (s.props?.imageSrc) pool.add(s.props.imageSrc);
+    if (s.props?.backgroundImage) pool.add(s.props.backgroundImage);
+    if (s.props?.archivalImageSrc) pool.add(s.props.archivalImageSrc);
+  }
+  return [...pool];
+}
+
+/**
+ * Automatically splits any scene longer than maxBeatSeconds (~9s) into
+ * dynamic sentence-synced visual beats (every ~6 to 9 seconds) so no single
+ * screen ever stays static for a long stretch.
+ */
+function subdivideLongScenesToVisualBeats(mappedScenes, words, storyboardData, fps) {
+  const maxBeatFrames = Math.round(9.5 * fps);
+  const targetBeatFrames = Math.round(7.5 * fps);
+  const minBeatFrames = Math.round(4.5 * fps);
+  const archivalPool = collectArchivalPool(storyboardData, mappedScenes);
+  const accentPalette = ["#f5b942", "#e05a47", "#69b7ff", "#6bc481"];
+
+  const expanded = [];
+  let beatCounter = 0;
+
+  for (const scene of mappedScenes) {
+    if (scene.durationInFrames <= maxBeatFrames || words.length === 0) {
+      expanded.push(scene);
+      continue;
+    }
+
+    const sceneStart = scene.startFrame;
+    const sceneEnd = scene.startFrame + scene.durationInFrames;
+
+    // Collect spoken words inside this scene window
+    const sceneWords = words.filter(
+      (w) => w.startFrame >= sceneStart - 3 && w.startFrame < sceneEnd
+    );
+
+    // Build natural cut points along sentence endings or ~7.5s intervals
+    const cutFrames = [sceneStart];
+    let lastCut = sceneStart;
+
+    for (let i = 0; i < sceneWords.length; i++) {
+      const w = sceneWords[i];
+      const elapsed = w.endFrame - lastCut;
+      const endsSentence = /[.!?;:]$/.test(w.word);
+      const nextWord = sceneWords[i + 1];
+      const remaining = sceneEnd - w.endFrame;
+
+      if (remaining < minBeatFrames) break;
+
+      if ((endsSentence && elapsed >= minBeatFrames) || elapsed >= targetBeatFrames) {
+        const cutFrame = nextWord ? nextWord.startFrame : w.endFrame;
+        if (cutFrame - lastCut >= minBeatFrames && sceneEnd - cutFrame >= minBeatFrames) {
+          cutFrames.push(cutFrame);
+          lastCut = cutFrame;
+        }
+      }
+    }
+    cutFrames.push(sceneEnd);
+
+    // If no valid split found, keep original
+    if (cutFrames.length <= 2) {
+      expanded.push(scene);
+      continue;
+    }
+
+    for (let bIdx = 0; bIdx < cutFrames.length - 1; bIdx++) {
+      const bStart = cutFrames[bIdx];
+      const bEnd = cutFrames[bIdx + 1];
+      const bDur = Math.max(fps, bEnd - bStart);
+
+      // Keep the original hero visual for Beat 0
+      if (bIdx === 0) {
+        expanded.push({
+          ...scene,
+          startFrame: bStart,
+          durationInFrames: bDur,
+          startSeconds: Number((bStart / fps).toFixed(3)),
+          endSeconds: Number((bEnd / fps).toFixed(3)),
+        });
+        continue;
+      }
+
+      // Extract exact spoken line for this beat
+      const beatWords = sceneWords.filter(
+        (w) => w.startFrame >= bStart - 2 && w.startFrame < bEnd
+      );
+      const spokenLine = beatWords.map((w) => w.word).join(" ").trim();
+      const shortHeadline =
+        spokenLine.length > 96 ? `${spokenLine.slice(0, 93).trim()}...` : spokenLine || storyboardData.title;
+      const highlightToken = extractHighlightToken(spokenLine);
+      const bgImg =
+        archivalPool.length > 0
+          ? archivalPool[(beatCounter + bIdx) % archivalPool.length]
+          : undefined;
+      const accent = accentPalette[(beatCounter + bIdx) % accentPalette.length];
+
+      // Rotate cleanly across KineticBeat, KenBurns angle, and DocumentCutout quote
+      const mode = bIdx % 3;
+      beatCounter++;
+
+      if (mode === 1 || !bgImg) {
+        expanded.push({
+          id: `${scene.id}-b${bIdx}`,
+          type: "KineticBeat",
+          startFrame: bStart,
+          durationInFrames: bDur,
+          startSeconds: Number((bStart / fps).toFixed(3)),
+          endSeconds: Number((bEnd / fps).toFixed(3)),
+          sfx: [
+            {
+              file: "typewriter_click.wav",
+              offsetFrames: 2,
+              absoluteFrame: bStart + 2,
+              absoluteSeconds: Number(((bStart + 2) / fps).toFixed(3)),
+              volume: 0.28,
+            },
+          ],
+          props: {
+            eyebrow: highlightToken ? "KEY FIGURE // ARCHIVE" : "DOCUMENTARY BEAT",
+            highlightWord: highlightToken,
+            headline: shortHeadline,
+            accentColor: accent,
+            backgroundImage: bgImg,
+            variant: bIdx % 2 === 0 ? "editorial" : "left-focus",
+          },
+        });
+      } else if (mode === 2) {
+        expanded.push({
+          id: `${scene.id}-b${bIdx}`,
+          type: "KenBurns",
+          startFrame: bStart,
+          durationInFrames: bDur,
+          startSeconds: Number((bStart / fps).toFixed(3)),
+          endSeconds: Number((bEnd / fps).toFixed(3)),
+          sfx: [
+            {
+              file: "camera_shutter.wav",
+              offsetFrames: 2,
+              absoluteFrame: bStart + 2,
+              absoluteSeconds: Number(((bStart + 2) / fps).toFixed(3)),
+              volume: 0.34,
+            },
+          ],
+          props: {
+            imageSrc: bgImg,
+            caption: shortHeadline,
+            archiveSource: "HISTORICAL ARCHIVE // VISUAL BEAT",
+            year: highlightToken || "",
+            startScale: 1.06 + (bIdx % 3) * 0.03,
+            endScale: 1.2 + (bIdx % 2) * 0.04,
+            startX: bIdx % 2 === 0 ? -20 : 20,
+            endX: bIdx % 2 === 0 ? 18 : -18,
+            startY: bIdx % 2 === 0 ? -10 : 10,
+            endY: bIdx % 2 === 0 ? 10 : -10,
+            tiltDegrees: bIdx % 2 === 0 ? 2.2 : -2.2,
+          },
+        });
+      } else {
+        expanded.push({
+          id: `${scene.id}-b${bIdx}`,
+          type: "DocumentCutout",
+          startFrame: bStart,
+          durationInFrames: bDur,
+          startSeconds: Number((bStart / fps).toFixed(3)),
+          endSeconds: Number((bEnd / fps).toFixed(3)),
+          sfx: [
+            {
+              file: "paper_rustle.wav",
+              offsetFrames: 2,
+              absoluteFrame: bStart + 2,
+              absoluteSeconds: Number(((bStart + 2) / fps).toFixed(3)),
+              volume: 0.36,
+            },
+            {
+              file: "marker_highlight.wav",
+              offsetFrames: 18,
+              absoluteFrame: bStart + 18,
+              absoluteSeconds: Number(((bStart + 18) / fps).toFixed(3)),
+              volume: 0.38,
+            },
+          ],
+          props: {
+            publication: "HISTORICAL RECORD // ARCHIVAL EXCERPT",
+            dateLabel: highlightToken || "PRIMARY SOURCE",
+            stampText: "KEY QUOTE",
+            headline: storyboardData.title,
+            archivalImageSrc: bgImg,
+            bodyLines: [spokenLine || shortHeadline],
+            highlights: [{ lineIndex: 0, color: bIdx % 2 === 0 ? "yellow" : "red", triggerFrame: 18 }],
+          },
+        });
+      }
+    }
+  }
+
+  return expanded;
+}
+
 export function mapTimestampsToStoryboard(timestampsData, storyboardData) {
   const fps = storyboardData.fps || timestampsData.fps || 30;
   const words = (timestampsData.words || []).map((w) => ({
@@ -160,6 +370,11 @@ export function mapTimestampsToStoryboard(timestampsData, storyboardData) {
     };
   });
 
+  const pacedScenes =
+    storyboardData.disableAutoPacing === true
+      ? mappedScenes
+      : subdivideLongScenesToVisualBeats(mappedScenes, words, storyboardData, fps);
+
   return {
     mappedTimestamps: {
       ...timestampsData,
@@ -174,7 +389,7 @@ export function mapTimestampsToStoryboard(timestampsData, storyboardData) {
       height: storyboardData.height || 1080,
       totalFrames: totalAudioFrames,
       durationSeconds: Number((totalAudioFrames / fps).toFixed(3)),
-      scenes: mappedScenes,
+      scenes: pacedScenes,
       words,
     },
   };

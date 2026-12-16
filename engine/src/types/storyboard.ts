@@ -148,6 +148,16 @@ export interface TechnicalDiagram3DProps {
   accentColor?: string;
 }
 
+export interface KineticBeatProps {
+  eyebrow?: string;
+  headline: string;
+  highlightWord?: string;
+  subtext?: string;
+  accentColor?: string;
+  backgroundImage?: string;
+  variant?: 'editorial' | 'left-focus';
+}
+
 export type SceneComponentType =
   | 'TitleCard'
   | 'MapScene'
@@ -155,7 +165,8 @@ export type SceneComponentType =
   | 'DocumentCutout'
   | 'DataChart'
   | 'HistoricalTimeline'
-  | 'TechnicalDiagram3D';
+  | 'TechnicalDiagram3D'
+  | 'KineticBeat';
 
 export interface StoryboardScene {
   id: string;
