@@ -1,0 +1,170 @@
+{
+  "slug": "panama-canal-test",
+  "title": "How the Panama Canal Split a Continent in Two",
+  "voice": "en-US-ChristopherNeural",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "showCaptions": true,
+  "archivalAssets": [
+    { "name": "panama-construction", "query": "Panama Canal construction" },
+    { "name": "panama-locks", "query": "Panama Canal locks" }
+  ],
+  "scenes": [
+    {
+      "id": "panama-hook-title",
+      "type": "TitleCard",
+      "startFrame": 0,
+      "durationInFrames": 360,
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.48 },
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.35, "volume": 0.38 }
+      ],
+      "props": {
+        "chapterNumber": "ENGINEERING MARVEL",
+        "eyebrow": "HISTORY RECLAIMED // FAST-CUT ENGINE TEST",
+        "title": "How the Panama Canal Split a Continent in Two",
+        "subtitle": "How a 50-mile strip of jungle cut 8,000 miles off global shipping and rewired world trade.",
+        "yearLabel": "1881 - 1914",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/panama-construction.jpg"
+      }
+    },
+    {
+      "id": "cape-horn-vs-panama-map",
+      "type": "MapScene",
+      "anchorPhrase": "Ships battled freezing",
+      "startFrame": 360,
+      "durationInFrames": 600,
+      "lowerThird": {
+        "tag": "GLOBAL MARITIME CHOKEPOINT",
+        "title": "13,000-Mile Cape Horn Detour vs. 50-Mile Shortcut",
+        "subtitle": "Connecting the Atlantic and Pacific across Central America"
+      },
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.6 }],
+      "props": {
+        "projection": "naturalEarth",
+        "fromCenter": [-72, -8],
+        "toCenter": [-80, 12],
+        "fromZoom": 1.35,
+        "toZoom": 2.35,
+        "highlightedCountries": ["Panama", "United States of America", "Colombia"],
+        "routes": [
+          {
+            "id": "cape-horn-detour",
+            "color": "#e05a47",
+            "dashed": true,
+            "points": [[-74.0, 40.71], [-45.0, -20.0], [-67.27, -55.98], [-85.0, -10.0], [-122.41, 37.77]]
+          },
+          {
+            "id": "panama-shortcut",
+            "color": "#f5b942",
+            "dashed": true,
+            "points": [[-74.0, 40.71], [-79.9, 9.1], [-122.41, 37.77]]
+          }
+        ],
+        "pins": [
+          { "coordinates": [-74.0, 40.71], "label": "New York", "sublabel": "ATLANTIC PORT", "appearAtProgress": 0.08, "color": "#69b7ff" },
+          { "coordinates": [-79.9, 9.1], "label": "Panama Canal", "sublabel": "50-MILE SHORTCUT", "appearAtProgress": 0.4, "color": "#f5b942" },
+          { "coordinates": [-67.27, -55.98], "label": "Cape Horn", "sublabel": "13,000-MILE DETOUR", "appearAtProgress": 0.7, "color": "#e05a47" }
+        ]
+      }
+    },
+    {
+      "id": "french-disaster-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "In 1881 France",
+      "startFrame": 960,
+      "durationInFrames": 750,
+      "lowerThird": {
+        "tag": "1881 - 1889 // FRENCH ATTEMPT",
+        "title": "Ferdinand de Lesseps's Jungle Collapse",
+        "subtitle": "22,000 workers lost to mudslides, malaria, and yellow fever"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.52 }],
+      "props": {
+        "imageSrc": "archival/panama-construction.jpg",
+        "caption": "Relentless tropical landslides and mosquito-borne disease bankrupted the French sea-level dig.",
+        "archiveSource": "LIBRARY OF CONGRESS // WIKIMEDIA COMMONS",
+        "year": "1881 - 1889",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": -16,
+        "endX": 16,
+        "startY": -6,
+        "endY": 8,
+        "tiltDegrees": 2.0
+      }
+    },
+    {
+      "id": "gatun-locks-3d",
+      "type": "TechnicalDiagram3D",
+      "anchorPhrase": "In 1904 the United",
+      "startFrame": 1710,
+      "durationInFrames": 900,
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.5 }],
+      "props": {
+        "blueprintCode": "HYDRAULIC ENGINEERING // 1904 - 1914",
+        "title": "Gatun Lake & The Liquid Elevator Lock System",
+        "subtitle": "Gravity-fed concrete locks lift 100,000-ton ships 85 feet over the Continental Divide",
+        "modelType": "gyro-mechanism",
+        "accentColor": "#69b7ff",
+        "annotations": [
+          { "label": "MOSQUITO ERADICATION", "detail": "Sanitation crews cleared yellow fever and malaria from the canal zone" },
+          { "label": "GATUN LAKE (85 FT)", "detail": "Damming the Chagres River created a massive high-altitude freshwater lake" },
+          { "label": "GRAVITY WATER LOCKS", "detail": "Three-stage chambers raise and lower vessels without giant pumps" }
+        ]
+      }
+    },
+    {
+      "id": "panama-scale-chart",
+      "type": "DataChart",
+      "anchorPhrase": "Over ten years",
+      "startFrame": 2610,
+      "durationInFrames": 750,
+      "sfx": [{ "file": "typewriter_click.wav", "offsetSeconds": 0.15, "volume": 0.45 }],
+      "props": {
+        "mode": "bar",
+        "title": "The Panama Canal By The Numbers",
+        "subtitle": "Excavation volume, total U.S. cost, and modern annual ship traffic",
+        "sourceNote": "PANAMA CANAL AUTHORITY & U.S. ARCHIVES",
+        "data": [
+          { "label": "Project Cost (Millions USD)", "value": 375, "color": "#f5b942", "suffix": "M" },
+          { "label": "Earth Excavated (Million yd3)", "value": 268, "color": "#69b7ff", "suffix": "M" },
+          { "label": "Miles Saved Per Voyage (x100)", "value": 80, "color": "#6bc481", "suffix": "00 mi" }
+        ]
+      }
+    },
+    {
+      "id": "panama-opening-doc",
+      "type": "DocumentCutout",
+      "anchorPhrase": "On August 15",
+      "startFrame": 3360,
+      "durationInFrames": 900,
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.05, "volume": 0.56 },
+        { "file": "marker_highlight.wav", "offsetSeconds": 1.0, "volume": 0.54 }
+      ],
+      "props": {
+        "publication": "MARITIME ARCHIVE // OPENING DISPATCH",
+        "dateLabel": "AUGUST 15, 1914",
+        "stampText": "CANAL OPENED",
+        "headline": "Atlantic and Pacific Linked; 14,000 Ships Cross Annually",
+        "subheadline": "A 50-mile engineering gamble permanently rewires global trade.",
+        "archivalImageSrc": "archival/panama-locks.jpg",
+        "bodyLines": [
+          "1. Opening on August 15, 1914, the canal slashed 8,000 miles off interoceanic shipping routes.",
+          "2. Roughly 14,000 ships traverse the locks every year carrying billions in global commerce.",
+          "3. The shortcut transformed the United States into a two-ocean economic and naval superpower."
+        ],
+        "highlights": [
+          { "lineIndex": 0, "color": "yellow", "triggerFrame": 30 },
+          { "lineIndex": 2, "color": "red", "triggerFrame": 120 }
+        ]
+      }
+    }
+  ],
+  "totalFrames": 4260,
+  "durationSeconds": 142,
+  "words": []
+}
