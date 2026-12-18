@@ -28,6 +28,18 @@ on:
           - en-US-GuyNeural
           - en-GB-RyanNeural
           - en-US-AriaNeural
+          - es-ES-AlvaroNeural
+          - es-MX-JorgeNeural
+          - es-US-AlonsoNeural
+          - es-MX-DaliaNeural
+      target_channel:
+        description: "YouTube channel target ('en' uses YOUTUBE_REFRESH_TOKEN, 'es' uses YOUTUBE_REFRESH_TOKEN_ES)"
+        required: false
+        default: "en"
+        type: choice
+        options:
+          - en
+          - es
       whisper_model:
         description: "faster-whisper alignment model"
         required: false
@@ -143,6 +155,10 @@ jobs:
           fi
 
       - name: Run full 1080p30 documentary production pipeline
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
         run: |
           node pipeline/produce.mjs \
             --project "${{ steps.prep.outputs.slug }}" \
@@ -186,8 +202,21 @@ jobs:
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
-          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_REFRESH_TOKEN_EN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_REFRESH_TOKEN_ES: ${{ secrets.YOUTUBE_REFRESH_TOKEN_ES }}
+          TARGET_CHANNEL: ${{ inputs.target_channel }}
         run: |
+          if [ "$TARGET_CHANNEL" = "es" ]; then
+            export YOUTUBE_REFRESH_TOKEN="$YOUTUBE_REFRESH_TOKEN_ES"
+            DEFAULT_TAGS="historia,documental,geopolitica,historia mundial"
+          else
+            export YOUTUBE_REFRESH_TOKEN="$YOUTUBE_REFRESH_TOKEN_EN"
+            DEFAULT_TAGS="history,documentary,american history,cold war,ww2"
+          fi
+          if [ -z "$YOUTUBE_REFRESH_TOKEN" ]; then
+            echo "::error::Missing refresh token secret for target channel '$TARGET_CHANNEL'"
+            exit 1
+          fi
           SLUG="${{ steps.prep.outputs.slug }}"
           DESC_ARG=""
           THUMB_ARG=""
@@ -204,7 +233,7 @@ jobs:
           pipeline/.venv/bin/python pipeline/youtube/upload_youtube.py \
             --video "projects/$SLUG/final.mp4" \
             --title "${{ inputs.title }}" \
-            --description "Full documentary exploration on History Reclaimed: ${{ inputs.title }}." \
-            --tags "history,documentary,american history,cold war,ww2,history reclaimed" \
+            --description "${{ inputs.title }}" \
+            --tags "$DEFAULT_TAGS" \
             --privacy "${{ inputs.youtube_privacy }}" \
             $SCHED_ARG $DESC_ARG $THUMB_ARG

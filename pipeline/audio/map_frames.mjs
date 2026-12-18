@@ -22,6 +22,8 @@ function parseArgs(argv) {
 
 function normalizeWord(w) {
   return String(w || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase()
     .replace(/[^a-z0-9]/g, "");
 }
@@ -61,8 +63,8 @@ function findAnchorSecond(words, anchorPhrase, minSecond = 0) {
 }
 
 function extractHighlightToken(text) {
-  // Prefer bold dollar figures, percentages, large numbers, or 4-digit years
-  const match = text.match(/(\$?\d+(?:,\d{3})*(?:\.\d+)?\s?(?:million|billion|thousand|%|M|B)?|\b1[7-9]\d{2}\b|\b20[0-2]\d\b)/i);
+  // Prefer bold dollar figures, percentages, large numbers (EN/ES), or 4-digit years
+  const match = text.match(/(\$?\d+(?:[.,]\d{3})*(?:\.\d+)?\s?(?:million|billion|thousand|mill[oó]n|millones|mil\s+millones|mil|%|M|B)?|\b1[7-9]\d{2}\b|\b20[0-2]\d\b)/i);
   return match ? match[0].trim() : undefined;
 }
 
@@ -90,6 +92,24 @@ function subdivideLongScenesToVisualBeats(mappedScenes, words, storyboardData, f
   const minBeatFrames = Math.round(4.5 * fps);
   const archivalPool = collectArchivalPool(storyboardData, mappedScenes);
   const accentPalette = ["#f5b942", "#e05a47", "#69b7ff", "#6bc481"];
+  const isSpanish = String(storyboardData.language || "").toLowerCase().startsWith("es");
+  const labels = isSpanish
+    ? {
+        keyFigure: "DATO CLAVE // ARCHIVO",
+        beat: "MOMENTO CLAVE",
+        archiveSource: "ARCHIVO HISTÓRICO // VISUAL",
+        docPub: "REGISTRO HISTÓRICO // EXTRACTO",
+        primarySource: "FUENTE PRIMARIA",
+        keyQuote: "CITA CLAVE",
+      }
+    : {
+        keyFigure: "KEY FIGURE // ARCHIVE",
+        beat: "DOCUMENTARY BEAT",
+        archiveSource: "HISTORICAL ARCHIVE // VISUAL BEAT",
+        docPub: "HISTORICAL RECORD // ARCHIVAL EXCERPT",
+        primarySource: "PRIMARY SOURCE",
+        keyQuote: "KEY QUOTE",
+      };
 
   const expanded = [];
   let beatCounter = 0;
@@ -190,7 +210,7 @@ function subdivideLongScenesToVisualBeats(mappedScenes, words, storyboardData, f
             },
           ],
           props: {
-            eyebrow: highlightToken ? "KEY FIGURE // ARCHIVE" : "DOCUMENTARY BEAT",
+            eyebrow: highlightToken ? labels.keyFigure : labels.beat,
             highlightWord: highlightToken,
             headline: shortHeadline,
             accentColor: accent,
@@ -218,7 +238,7 @@ function subdivideLongScenesToVisualBeats(mappedScenes, words, storyboardData, f
           props: {
             imageSrc: bgImg,
             caption: shortHeadline,
-            archiveSource: "HISTORICAL ARCHIVE // VISUAL BEAT",
+            archiveSource: labels.archiveSource,
             year: highlightToken || "",
             startScale: 1.06 + (bIdx % 3) * 0.03,
             endScale: 1.2 + (bIdx % 2) * 0.04,
@@ -254,9 +274,9 @@ function subdivideLongScenesToVisualBeats(mappedScenes, words, storyboardData, f
             },
           ],
           props: {
-            publication: "HISTORICAL RECORD // ARCHIVAL EXCERPT",
-            dateLabel: highlightToken || "PRIMARY SOURCE",
-            stampText: "KEY QUOTE",
+            publication: labels.docPub,
+            dateLabel: highlightToken || labels.primarySource,
+            stampText: labels.keyQuote,
             headline: storyboardData.title,
             archivalImageSrc: bgImg,
             bodyLines: [spokenLine || shortHeadline],

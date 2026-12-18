@@ -177,15 +177,38 @@ function main() {
     console.log(`[SFX] Using existing procedural SFX library in ${sfxDir}`);
   }
 
-  console.log(`\n=== [2/7] Checking Wikimedia Archival Media ===`);
+  console.log(`\n=== [2/7] Fetching & Verifying Archival Media (Zero Blank Frames) ===`);
   const sbInitial = JSON.parse(fs.readFileSync(storyboardPath, "utf8"));
+  const fetcherScript = path.join(ROOT_DIR, "pipeline", "archival", "fetch_wikimedia.py");
+  const verifyImageOk = (filePath) => {
+    if (!fs.existsSync(filePath)) return false;
+    try {
+      execFileSync(py, [fetcherScript, "--verify", filePath], { cwd: ROOT_DIR, stdio: "ignore" });
+      return true;
+    } catch {
+      return false;
+    }
+  };
+
   if (Array.isArray(sbInitial.archivalAssets)) {
     for (const asset of sbInitial.archivalAssets) {
-      const targetCheck = path.join(ROOT_DIR, "assets", "archival", `${asset.name}.jpg`);
-      const targetCheckPng = path.join(ROOT_DIR, "assets", "archival", `${asset.name}.png`);
-      if (!fs.existsSync(targetCheck) && !fs.existsSync(targetCheckPng)) {
+      const targetJpg = path.join(ROOT_DIR, "assets", "archival", `${asset.name}.jpg`);
+      const metaPath = path.join(ROOT_DIR, "assets", "archival", `${asset.name}.meta.json`);
+      let isFallbackMeta = false;
+      if (fs.existsSync(metaPath)) {
+        try {
+          const meta = JSON.parse(fs.readFileSync(metaPath, "utf8"));
+          isFallbackMeta = String(meta.source || "").toLowerCase() === "fallback";
+        } catch {
+          isFallbackMeta = false;
+        }
+      }
+      if (isFallbackMeta || !verifyImageOk(targetJpg)) {
+        if (fs.existsSync(targetJpg)) {
+          fs.unlinkSync(targetJpg);
+        }
         runCmd(py, [
-          path.join(ROOT_DIR, "pipeline", "archival", "fetch_wikimedia.py"),
+          fetcherScript,
           "--query",
           asset.query,
           "--name",
@@ -193,6 +216,8 @@ function main() {
           "--limit",
           "1",
         ]);
+      } else {
+        console.log(`[Archival] Verified cached image: assets/archival/${asset.name}.jpg`);
       }
     }
   }
@@ -243,9 +268,34 @@ function main() {
     mixedWavPath,
   ]);
 
+  // Strict Pre-Render Media Gate: block render/upload if any scene references a missing or blank image
+  const sbSynced = JSON.parse(fs.readFileSync(storyboardPath, "utf8"));
+  const referencedImages = new Set();
+  for (const scene of sbSynced.scenes || []) {
+    const p = scene.props || {};
+    for (const key of ["imageSrc", "backgroundImage", "archivalImageSrc"]) {
+      const val = p[key];
+      if (typeof val === "string" && val.trim() && !val.startsWith("http")) {
+        referencedImages.add(val.trim());
+      }
+    }
+  }
+  const missingOrBlank = [];
+  for (const relPath of referencedImages) {
+    const absPath = path.join(ROOT_DIR, "assets", relPath);
+    if (!verifyImageOk(absPath)) {
+      missingOrBlank.push(relPath);
+    }
+  }
+  if (missingOrBlank.length > 0) {
+    throw new Error(
+      `[MediaGate] Refusing to render/upload. Missing or blank image(s): ${missingOrBlank.join(", ")}`
+    );
+  }
+  console.log(`[MediaGate] Verified ${referencedImages.size} referenced image(s) are real and non-blank.`);
+
   // Attach staged audioSrc to storyboard so Remotion Studio also plays ducked master audio
   const { stagedAudioRel } = stageAssetsForProject(slug);
-  const sbSynced = JSON.parse(fs.readFileSync(storyboardPath, "utf8"));
   if (stagedAudioRel) {
     sbSynced.audioSrc = stagedAudioRel;
     fs.writeFileSync(storyboardPath, JSON.stringify(sbSynced, null, 2), "utf8");

@@ -34,13 +34,20 @@ def main():
     )
     parser.add_argument(
         "--out-token",
-        default=str(Path(__file__).resolve().parents[2] / "secrets" / "youtube_token.json"),
-        help="Output path for saved OAuth token JSON",
+        default="",
+        help="Output path for saved OAuth token JSON (defaults based on --channel)",
+    )
+    parser.add_argument(
+        "--channel",
+        default="en",
+        choices=["en", "es"],
+        help="Channel slot: 'en' -> secrets/youtube_token.json, 'es' -> secrets/youtube_token_es.json",
     )
     args = parser.parse_args()
 
+    default_token_name = "youtube_token_es.json" if args.channel == "es" else "youtube_token.json"
     client_secret_path = Path(args.client_secret).resolve()
-    token_path = Path(args.out_token).resolve()
+    token_path = Path(args.out_token or (Path(__file__).resolve().parents[2] / "secrets" / default_token_name)).resolve()
     token_path.parent.mkdir(parents=True, exist_ok=True)
 
     flow = InstalledAppFlow.from_client_secrets_file(str(client_secret_path), SCOPES)
