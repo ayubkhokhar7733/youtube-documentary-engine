@@ -40,12 +40,17 @@ def main():
     parser.add_argument(
         "--channel",
         default="en",
-        choices=["en", "es"],
-        help="Channel slot: 'en' -> secrets/youtube_token.json, 'es' -> secrets/youtube_token_es.json",
+        choices=["en", "es", "fr"],
+        help="Channel slot: 'en' -> youtube_token.json, 'es' -> youtube_token_es.json, 'fr' -> youtube_token_fr.json",
     )
     args = parser.parse_args()
 
-    default_token_name = "youtube_token_es.json" if args.channel == "es" else "youtube_token.json"
+    token_names = {
+        "en": "youtube_token.json",
+        "es": "youtube_token_es.json",
+        "fr": "youtube_token_fr.json",
+    }
+    default_token_name = token_names[args.channel]
     client_secret_path = Path(args.client_secret).resolve()
     token_path = Path(args.out_token or (Path(__file__).resolve().parents[2] / "secrets" / default_token_name)).resolve()
     token_path.parent.mkdir(parents=True, exist_ok=True)

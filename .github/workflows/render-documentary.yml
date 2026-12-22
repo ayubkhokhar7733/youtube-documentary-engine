@@ -32,12 +32,16 @@ on:
           - es-MX-JorgeNeural
           - es-US-AlonsoNeural
           - es-MX-DaliaNeural
+          - fr-FR-HenriNeural
+          - fr-FR-RemyMultilingualNeural
+          - fr-FR-DeniseNeural
       target_channel:
-        description: "YouTube channel target ('en' uses YOUTUBE_REFRESH_TOKEN, 'es' uses YOUTUBE_REFRESH_TOKEN_ES)"
+        description: "YouTube channel target ('en', 'es', or 'fr')"
         required: false
-        default: "en"
+        default: "fr"
         type: choice
         options:
+          - fr
           - en
           - es
       whisper_model:
@@ -204,9 +208,13 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN_EN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           YOUTUBE_REFRESH_TOKEN_ES: ${{ secrets.YOUTUBE_REFRESH_TOKEN_ES }}
+          YOUTUBE_REFRESH_TOKEN_FR: ${{ secrets.YOUTUBE_REFRESH_TOKEN_FR }}
           TARGET_CHANNEL: ${{ inputs.target_channel }}
         run: |
-          if [ "$TARGET_CHANNEL" = "es" ]; then
+          if [ "$TARGET_CHANNEL" = "fr" ]; then
+            export YOUTUBE_REFRESH_TOKEN="$YOUTUBE_REFRESH_TOKEN_FR"
+            DEFAULT_TAGS="histoire,documentaire,révolution française,géopolitique,cartes animées"
+          elif [ "$TARGET_CHANNEL" = "es" ]; then
             export YOUTUBE_REFRESH_TOKEN="$YOUTUBE_REFRESH_TOKEN_ES"
             DEFAULT_TAGS="historia,documental,geopolitica,historia mundial"
           else

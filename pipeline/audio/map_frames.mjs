@@ -63,8 +63,8 @@ function findAnchorSecond(words, anchorPhrase, minSecond = 0) {
 }
 
 function extractHighlightToken(text) {
-  // Prefer bold dollar figures, percentages, large numbers (EN/ES), or 4-digit years
-  const match = text.match(/(\$?\d+(?:[.,]\d{3})*(?:\.\d+)?\s?(?:million|billion|thousand|mill[oó]n|millones|mil\s+millones|mil|%|M|B)?|\b1[7-9]\d{2}\b|\b20[0-2]\d\b)/i);
+  // Prefer bold dollar/euro figures, percentages, large numbers (EN/ES/FR), or 4-digit years
+  const match = text.match(/([€$£]?\d+(?:[.,\s]\d{3})*(?:[.,]\d+)?\s?(?:million|billion|thousand|mill[oó]n|millones|milliard|milliards|millions|mille|mil\s+millones|mil|%|€|M|B)?|\b1[7-9]\d{2}\b|\b20[0-2]\d\b)/i);
   return match ? match[0].trim() : undefined;
 }
 
@@ -92,24 +92,33 @@ function subdivideLongScenesToVisualBeats(mappedScenes, words, storyboardData, f
   const minBeatFrames = Math.round(4.5 * fps);
   const archivalPool = collectArchivalPool(storyboardData, mappedScenes);
   const accentPalette = ["#f5b942", "#e05a47", "#69b7ff", "#6bc481"];
-  const isSpanish = String(storyboardData.language || "").toLowerCase().startsWith("es");
-  const labels = isSpanish
+  const lang = String(storyboardData.language || "").toLowerCase();
+  const labels = lang.startsWith("fr")
     ? {
-        keyFigure: "DATO CLAVE // ARCHIVO",
-        beat: "MOMENTO CLAVE",
-        archiveSource: "ARCHIVO HISTÓRICO // VISUAL",
-        docPub: "REGISTRO HISTÓRICO // EXTRACTO",
-        primarySource: "FUENTE PRIMARIA",
-        keyQuote: "CITA CLAVE",
+        keyFigure: "DONNÉE CLÉ // ARCHIVE",
+        beat: "SÉQUENCE CLÉ",
+        archiveSource: "ARCHIVE HISTORIQUE // VISUEL",
+        docPub: "REGISTRE HISTORIQUE // EXTRAIT",
+        primarySource: "SOURCE PRIMAIRE",
+        keyQuote: "CITATION CLÉ",
       }
-    : {
-        keyFigure: "KEY FIGURE // ARCHIVE",
-        beat: "DOCUMENTARY BEAT",
-        archiveSource: "HISTORICAL ARCHIVE // VISUAL BEAT",
-        docPub: "HISTORICAL RECORD // ARCHIVAL EXCERPT",
-        primarySource: "PRIMARY SOURCE",
-        keyQuote: "KEY QUOTE",
-      };
+    : lang.startsWith("es")
+      ? {
+          keyFigure: "DATO CLAVE // ARCHIVO",
+          beat: "MOMENTO CLAVE",
+          archiveSource: "ARCHIVO HISTÓRICO // VISUAL",
+          docPub: "REGISTRO HISTÓRICO // EXTRACTO",
+          primarySource: "FUENTE PRIMARIA",
+          keyQuote: "CITA CLAVE",
+        }
+      : {
+          keyFigure: "KEY FIGURE // ARCHIVE",
+          beat: "DOCUMENTARY BEAT",
+          archiveSource: "HISTORICAL ARCHIVE // VISUAL BEAT",
+          docPub: "HISTORICAL RECORD // ARCHIVAL EXCERPT",
+          primarySource: "PRIMARY SOURCE",
+          keyQuote: "KEY QUOTE",
+        };
 
   const expanded = [];
   let beatCounter = 0;
