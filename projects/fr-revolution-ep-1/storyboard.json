@@ -16,16 +16,22 @@
     { "name": "marie-antoinette-portrait", "query": "Marie Antoinette" },
     { "name": "voltaire-portrait", "query": "Voltaire" },
     { "name": "bastille-paris", "query": "Bastille" },
-    { "name": "seven-years-war", "query": "Seven Years War" }
+    { "name": "seven-years-war", "query": "Seven Years War" },
+    { "name": "peter-the-great", "query": "Peter the Great" },
+    { "name": "taj-mahal", "query": "Taj Mahal" },
+    { "name": "battle-of-plassey", "query": "Battle of Plassey" },
+    { "name": "montesquieu-portrait", "query": "Montesquieu" },
+    { "name": "rousseau-portrait", "query": "Jean-Jacques Rousseau" },
+    { "name": "robespierre-portrait", "query": "Maximilien Robespierre" }
   ],
   "scenes": [
     {
       "id": "versailles-hook-title",
       "type": "TitleCard",
       "startFrame": 0,
-      "durationInFrames": 900,
+      "durationInFrames": 1200,
       "sfx": [
-        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.48 },
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.5 },
         { "file": "typewriter_click.wav", "offsetSeconds": 0.4, "volume": 0.36 }
       ],
       "props": {
@@ -41,29 +47,24 @@
     {
       "id": "paris-versailles-map",
       "type": "MapScene",
-      "anchorPhrase": "Pour comprendre comment",
-      "startFrame": 900,
-      "durationInFrames": 1200,
+      "anchorPhrase": "Au début du XVIIe",
+      "startFrame": 1200,
+      "durationInFrames": 1800,
       "lowerThird": {
         "tag": "ÎLE-DE-FRANCE // XVIIe SIÈCLE",
         "title": "Paris et le domaine de Versailles",
-        "subtitle": "19 kilomètres séparent la capitale agitée du siège du pouvoir absolu"
+        "subtitle": "19 kilomètres entre une capitale de 500 000 habitants et la cour royale"
       },
       "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.58 }],
       "props": {
         "projection": "naturalEarth",
-        "fromCenter": [3.0, 46.5],
+        "fromCenter": [3.5, 46.5],
         "toCenter": [2.25, 48.8],
-        "fromZoom": 2.3,
+        "fromZoom": 2.2,
         "toZoom": 3.5,
         "highlightedCountries": ["France"],
         "routes": [
-          {
-            "id": "paris-versailles-route",
-            "color": "#f5b942",
-            "dashed": true,
-            "points": [[2.35, 48.86], [2.12, 48.8]]
-          }
+          { "id": "paris-versailles", "color": "#f5b942", "dashed": true, "points": [[2.35, 48.86], [2.12, 48.8]] }
         ],
         "pins": [
           { "coordinates": [2.35, 48.86], "label": "Paris", "sublabel": "500 000 HABITANTS", "appearAtProgress": 0.1, "color": "#69b7ff" },
@@ -74,20 +75,20 @@
     {
       "id": "louis-xiv-archival",
       "type": "KenBurns",
-      "anchorPhrase": "En 1661 Louis",
-      "startFrame": 2100,
-      "durationInFrames": 1500,
+      "anchorPhrase": "En 1661 lorsqu'il",
+      "startFrame": 3000,
+      "durationInFrames": 1800,
       "lowerThird": {
         "tag": "1661 // LE ROI-SOLEIL",
-        "title": "Louis XIV et l'ambition de Versailles",
-        "subtitle": "Plus de 700 pièces et près de 2 000 fontaines pour dominer l'Europe"
+        "title": "Louis XIV et le souvenir de la Fronde",
+        "subtitle": "Deux ambitions : éblouir l'Europe et domestiquer la noblesse"
       },
       "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
       "props": {
         "imageSrc": "archival/louis-xiv-portrait.jpg",
-        "caption": "Louis XIV transforme un pavillon de chasse en vitrine absolue de la monarchie française.",
+        "caption": "Traumatisé par la Fronde, Louis XIV transforme un relais de chasse en palais absolu.",
         "archiveSource": "PORTRAIT OFFICIEL // ARCHIVE PUBLIQUE",
-        "year": "1661 - 1682",
+        "year": "1661",
         "startScale": 1.04,
         "endScale": 1.2,
         "startX": -14,
@@ -98,121 +99,204 @@
       }
     },
     {
-      "id": "hall-of-mirrors-archival",
+      "id": "taj-mahal-comparison",
       "type": "KenBurns",
-      "anchorPhrase": "En 1682 la cour",
-      "startFrame": 3600,
+      "anchorPhrase": "À terme le palais",
+      "startFrame": 4800,
       "durationInFrames": 1500,
       "lowerThird": {
-        "tag": "1682 // LE PIÈGE DORÉ",
-        "title": "La Galerie des Glaces",
-        "subtitle": "Une cour de nobles maintenus sous surveillance directe"
+        "tag": "ÉCHELLE MONDIALE // XVIIe SIÈCLE",
+        "title": "Versailles et le Taj Mahal",
+        "subtitle": "Deux chefs-d'œuvre monumentaux séparés par seulement trente ans"
       },
       "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
       "props": {
-        "imageSrc": "archival/hall-of-mirrors.jpg",
-        "caption": "En installant la cour à Versailles, Louis XIV neutralise l'indépendance des grands seigneurs.",
-        "archiveSource": "CHÂTEAU DE VERSAILLES // ARCHIVE",
-        "year": "1682",
-        "startScale": 1.05,
-        "endScale": 1.22,
-        "startX": 14,
-        "endX": -14,
-        "startY": -6,
-        "endY": 8,
-        "tiltDegrees": 1.8
-      }
-    },
-    {
-      "id": "versailles-scale-chart",
-      "type": "DataChart",
-      "anchorPhrase": "La manoeuvre reussit",
-      "startFrame": 5100,
-      "durationInFrames": 1500,
-      "sfx": [{ "file": "typewriter_click.wav", "offsetSeconds": 0.15, "volume": 0.44 }],
-      "props": {
-        "mode": "bar",
-        "title": "La démesure de Versailles en chiffres",
-        "subtitle": "Un palais conçu comme instrument de prestige et de contrôle politique",
-        "unit": "",
-        "sourceNote": "ARCHIVES HISTORIQUES // CHÂTEAU DE VERSAILLES",
-        "data": [
-          { "label": "Fontaines du domaine", "value": 2000, "color": "#69b7ff" },
-          { "label": "Pièces du palais", "value": 700, "color": "#f5b942" },
-          { "label": "Années de règne (Louis XIV)", "value": 72, "color": "#e05a47" }
-        ]
-      }
-    },
-    {
-      "id": "louis-xv-archival",
-      "type": "KenBurns",
-      "anchorPhrase": "En 1715 Louis",
-      "startFrame": 6600,
-      "durationInFrames": 1500,
-      "lowerThird": {
-        "tag": "1715 // NOUVEAU RÈGNE",
-        "title": "Louis XV, roi à cinq ans",
-        "subtitle": "Il hérite d'un royaume prestigieux mais lourdement endetté"
-      },
-      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
-      "props": {
-        "imageSrc": "archival/louis-xv-portrait.jpg",
-        "caption": "Après 72 ans de règne de Louis XIV, la couronne passe à son arrière-petit-fils de cinq ans.",
-        "archiveSource": "ARCHIVE ROYALE // DOMAINE PUBLIC",
-        "year": "1715",
+        "imageSrc": "archival/taj-mahal.jpg",
+        "caption": "Achevé trente ans avant Versailles, le Taj Mahal partage la même ambition monumentale.",
+        "archiveSource": "ARCHIVE MONDIALE // WIKIPEDIA",
+        "year": "VERS 1653",
         "startScale": 1.04,
         "endScale": 1.18,
-        "startX": -12,
-        "endX": 14,
+        "startX": 14,
+        "endX": -14,
         "startY": -6,
         "endY": 6,
         "tiltDegrees": 1.8
       }
     },
     {
+      "id": "europe-replicas-map",
+      "type": "MapScene",
+      "anchorPhrase": "Lorsque la cour",
+      "startFrame": 6300,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "1682 // RAYONNEMENT EUROPÉEN",
+        "title": "L'influence de Versailles à travers l'Europe",
+        "subtitle": "De Potsdam à Saint-Pétersbourg, les monarques tentent de copier le modèle"
+      },
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.6 }],
+      "props": {
+        "projection": "naturalEarth",
+        "fromCenter": [8, 50],
+        "toCenter": [18, 53],
+        "fromZoom": 1.85,
+        "toZoom": 2.35,
+        "highlightedCountries": ["France", "Germany", "Russia"],
+        "routes": [
+          { "id": "potsdam-copy", "color": "#f5b942", "dashed": true, "points": [[2.12, 48.8], [13.06, 52.4]] },
+          { "id": "petersburg-copy", "color": "#69b7ff", "dashed": true, "points": [[2.12, 48.8], [30.31, 59.93]] }
+        ],
+        "pins": [
+          { "coordinates": [2.12, 48.8], "label": "Versailles", "sublabel": "MODÈLE ORIGINAL", "appearAtProgress": 0.08, "color": "#f5b942" },
+          { "coordinates": [13.06, 52.4], "label": "Potsdam", "sublabel": "SANSSOUCI", "appearAtProgress": 0.38, "color": "#e05a47" },
+          { "coordinates": [30.31, 59.93], "label": "Saint-Pétersbourg", "sublabel": "PETERHOF", "appearAtProgress": 0.68, "color": "#69b7ff" }
+        ]
+      }
+    },
+    {
+      "id": "hall-of-mirrors-trap",
+      "type": "KenBurns",
+      "anchorPhrase": "Il fait comprendre",
+      "startFrame": 8100,
+      "durationInFrames": 2100,
+      "lowerThird": {
+        "tag": "LE PIÈGE DORÉ // 1682",
+        "title": "La Galerie des Glaces et l'étiquette",
+        "subtitle": "10 000 à 20 000 courtisans, officiers et domestiques sous contrôle royal"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.52 }],
+      "props": {
+        "imageSrc": "archival/hall-of-mirrors.jpg",
+        "caption": "Assister au lever du roi devient un privilège ruineux qui neutralise les complots nobiliaires.",
+        "archiveSource": "CHÂTEAU DE VERSAILLES // ARCHIVE",
+        "year": "1682 - 1715",
+        "startScale": 1.05,
+        "endScale": 1.22,
+        "startX": -14,
+        "endX": 14,
+        "startY": -6,
+        "endY": 8,
+        "tiltDegrees": 1.9
+      }
+    },
+    {
+      "id": "versailles-scale-chart",
+      "type": "DataChart",
+      "anchorPhrase": "Politiquement le coup",
+      "startFrame": 10200,
+      "durationInFrames": 1800,
+      "sfx": [{ "file": "typewriter_click.wav", "offsetSeconds": 0.15, "volume": 0.44 }],
+      "props": {
+        "mode": "bar",
+        "title": "La démesure de Versailles en chiffres",
+        "subtitle": "Un gouffre financier permanent à la charge des travailleurs et paysans",
+        "unit": "",
+        "sourceNote": "ARCHIVES HISTORIQUES // CHÂTEAU DE VERSAILLES",
+        "data": [
+          { "label": "Population de la cour", "value": 20000, "color": "#e05a47" },
+          { "label": "Fontaines du domaine", "value": 2000, "color": "#69b7ff" },
+          { "label": "Pièces du palais", "value": 700, "color": "#f5b942" },
+          { "label": "Années de règne (Louis XIV)", "value": 72, "color": "#6bc481" }
+        ]
+      }
+    },
+    {
+      "id": "louis-xv-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "En septembre 1715",
+      "startFrame": 12000,
+      "durationInFrames": 1200,
+      "lowerThird": {
+        "tag": "1715 // FIN DU ROI-SOLEIL",
+        "title": "Louis XV, roi à cinq ans",
+        "subtitle": "Après 72 ans de règne, le trône passe à un enfant"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/louis-xv-portrait.jpg",
+        "caption": "À la mort de Louis XIV, la France entre dans une régence confrontée à la dette.",
+        "archiveSource": "PORTRAIT OFFICIEL // WIKIPEDIA",
+        "year": "1715",
+        "startScale": 1.04,
+        "endScale": 1.18,
+        "startX": 12,
+        "endX": -12,
+        "startY": -6,
+        "endY": 6,
+        "tiltDegrees": 1.8
+      }
+    },
+    {
+      "id": "peter-great-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "Deux ans après",
+      "startFrame": 13200,
+      "durationInFrames": 1200,
+      "lowerThird": {
+        "tag": "PARIS // 1717",
+        "title": "La visite du tsar Pierre le Grand",
+        "subtitle": "Le tsar soulève le jeune roi de France dans ses bras"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/peter-the-great.jpg",
+        "caption": "En 1717, le tsar de Russie rend visite à la cour et mesure la fragilité de la Régence.",
+        "archiveSource": "ARCHIVE ROYALE // WIKIPEDIA",
+        "year": "1717",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": -12,
+        "endX": 12,
+        "startY": -6,
+        "endY": 8,
+        "tiltDegrees": 1.8
+      }
+    },
+    {
       "id": "voltaire-bastille-doc",
       "type": "DocumentCutout",
-      "anchorPhrase": "Les ministres tentent",
-      "startFrame": 8100,
-      "durationInFrames": 1500,
+      "anchorPhrase": "Face à des caisses",
+      "startFrame": 14400,
+      "durationInFrames": 2100,
       "sfx": [
         { "file": "paper_rustle.wav", "offsetSeconds": 0.05, "volume": 0.55 },
-        { "file": "marker_highlight.wav", "offsetSeconds": 1.0, "volume": 0.52 }
+        { "file": "marker_highlight.wav", "offsetSeconds": 1.1, "volume": 0.52 }
       ],
       "props": {
-        "publication": "CHRONIQUE DES LUMIÈRES // PARIS",
-        "dateLabel": "VERS 1717",
+        "publication": "LETTRE DE CACHET // PRISON DE LA BASTILLE",
+        "dateLabel": "1717",
         "stampText": "CENSURE ROYALE",
-        "headline": "Voltaire moque la cour et finit enfermé à la Bastille",
-        "subheadline": "Lorsque l'économie vacille, les premières voix critiques s'élèvent.",
+        "headline": "Voltaire moque la cour et est jeté à la Bastille",
+        "subheadline": "L'insolence envers les courtisans se paie par l'enfermement sans jugement.",
         "archivalImageSrc": "archival/voltaire-portrait.jpg",
         "bodyLines": [
-          "1. Pour économiser, la cour vend une partie des chevaux des écuries royales.",
-          "2. Voltaire raille les courtisans et est enfermé dans la forteresse royale de la Bastille.",
-          "3. Derrière les barreaux, les idées des Lumières commencent déjà à ébranler l'absolutisme."
+          "1. Pour économiser, la cour décide de vendre une partie des chevaux des écuries royales.",
+          "2. Voltaire ironise qu'il vaudrait mieux renvoyer la moitié des ânes de la cour.",
+          "3. Enfermé à la Bastille, sa plume n'en devient que plus redoutable contre l'absolutisme."
         ],
         "highlights": [
-          { "lineIndex": 1, "color": "yellow", "triggerFrame": 35 },
-          { "lineIndex": 2, "color": "red", "triggerFrame": 140 }
+          { "lineIndex": 1, "color": "yellow", "triggerFrame": 40 },
+          { "lineIndex": 2, "color": "red", "triggerFrame": 160 }
         ]
       }
     },
     {
       "id": "bastille-archival",
       "type": "KenBurns",
-      "anchorPhrase": "Malgre les difficultes",
-      "startFrame": 9600,
-      "durationInFrames": 1200,
+      "anchorPhrase": "Malgré ces dérives",
+      "startFrame": 16500,
+      "durationInFrames": 2100,
       "lowerThird": {
-        "tag": "SYMBOLE D'ARBITRAIRE",
-        "title": "La Forteresse de la Bastille",
-        "subtitle": "D'une popularité royale fragile au ressentiment grandissant"
+        "tag": "1744 - 1757 // POPULARITÉ BRISÉE",
+        "title": "De Louis le Bien-Aimé à l'isolement",
+        "subtitle": "Prière nationale à Metz en 1744, attentat de Damiens en 1757"
       },
       "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
       "props": {
         "imageSrc": "archival/bastille-paris.jpg",
-        "caption": "De Louis le Bien-Aimé en 1744 au roi isolé à Versailles après 1757.",
-        "archiveSource": "ARCHIVE DE PARIS // DOMAINE PUBLIC",
+        "caption": "Après 1757, la colère populaire passe dans les pamphlets clandestins.",
+        "archiveSource": "BNF // ARCHIVE HISTORIQUE",
         "year": "1744 - 1757",
         "startScale": 1.04,
         "endScale": 1.2,
@@ -226,149 +310,205 @@
     {
       "id": "seven-years-war-map",
       "type": "MapScene",
-      "anchorPhrase": "Puis survient l'erreur",
-      "startFrame": 10800,
+      "anchorPhrase": "Si l'histoire s'était",
+      "startFrame": 18600,
       "durationInFrames": 1800,
       "lowerThird": {
         "tag": "1756 - 1763 // GUERRE DE SEPT ANS",
-        "title": "Un conflit mondial ruineux",
-        "subtitle": "La France perd la Nouvelle-France et ses positions clés en Inde"
+        "title": "La première guerre mondiale",
+        "subtitle": "Europe, Amérique du Nord, Caraïbes et Inde s'embrasent simultanément"
       },
       "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.6 }],
       "props": {
         "projection": "naturalEarth",
-        "fromCenter": [-12, 34],
+        "fromCenter": [-15, 34],
         "toCenter": [18, 28],
-        "fromZoom": 1.25,
+        "fromZoom": 1.22,
         "toZoom": 1.65,
         "highlightedCountries": ["France", "United Kingdom", "Canada", "India"],
         "routes": [
-          {
-            "id": "atlantic-loss",
-            "color": "#e05a47",
-            "dashed": true,
-            "points": [[2.35, 48.86], [-71.2, 46.81]]
-          },
-          {
-            "id": "india-loss",
-            "color": "#f5b942",
-            "dashed": true,
-            "points": [[2.35, 48.86], [79.8, 11.93]]
-          }
+          { "id": "quebec-loss", "color": "#e05a47", "dashed": true, "points": [[2.35, 48.86], [-71.2, 46.81]] },
+          { "id": "plassey-loss", "color": "#f5b942", "dashed": true, "points": [[2.35, 48.86], [88.25, 23.8]] }
         ],
         "pins": [
           { "coordinates": [-71.2, 46.81], "label": "Québec", "sublabel": "PERTE 1763", "appearAtProgress": 0.08, "color": "#e05a47" },
           { "coordinates": [2.35, 48.86], "label": "Paris", "sublabel": "TRAITÉ DE 1763", "appearAtProgress": 0.38, "color": "#69b7ff" },
-          { "coordinates": [79.8, 11.93], "label": "Inde", "sublabel": "COMPTOIRS PERDUS", "appearAtProgress": 0.68, "color": "#f5b942" }
+          { "coordinates": [88.25, 23.8], "label": "Plassey", "sublabel": "BENGALE 1757", "appearAtProgress": 0.68, "color": "#f5b942" }
         ]
       }
     },
     {
-      "id": "marie-antoinette-archival",
+      "id": "battle-of-plassey-archival",
       "type": "KenBurns",
-      "anchorPhrase": "Pour tenter de securiser",
-      "startFrame": 12600,
-      "durationInFrames": 1500,
+      "anchorPhrase": "En 1757 la victoire",
+      "startFrame": 20400,
+      "durationInFrames": 1800,
       "lowerThird": {
-        "tag": "16 MAI 1770 // ALLIANCE AUTRICHIENNE",
-        "title": "Le mariage de Marie-Antoinette",
-        "subtitle": "Un choix diplomatique impopulaire après la défaite face à l'Angleterre"
+        "tag": "BENGALE // 1757 - 1763",
+        "title": "Plassey et l'effondrement colonial",
+        "subtitle": "Le traité de Paris ruine l'empire français au profit de la Grande-Bretagne"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/battle-of-plassey.jpg",
+        "caption": "Privée de la Nouvelle-France et affaiblie en Inde, la couronne perd des revenus décisifs.",
+        "archiveSource": "ARCHIVE HISTORIQUE // WIKIPEDIA",
+        "year": "1757 - 1763",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": -14,
+        "endX": 14,
+        "startY": -6,
+        "endY": 8,
+        "tiltDegrees": 1.9
+      }
+    },
+    {
+      "id": "marie-antoinette-wedding",
+      "type": "KenBurns",
+      "anchorPhrase": "Dans l'espoir de",
+      "startFrame": 22200,
+      "durationInFrames": 2100,
+      "lowerThird": {
+        "tag": "16 MAI 1770 // MARIAGE ROYAL",
+        "title": "Louis XVI et Marie-Antoinette",
+        "subtitle": "Une alliance autrichienne impopulaire marquée par l'orage et le drame de Paris"
       },
       "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.52 }],
       "props": {
         "imageSrc": "archival/marie-antoinette-portrait.jpg",
-        "caption": "À 14 ans, l'archiduchesse autrichienne épouse le futur Louis XVI à Versailles.",
-        "archiveSource": "PORTRAIT HISTORIQUE // DOMAINE PUBLIC",
-        "year": "1770",
+        "caption": "Le 30 mai 1770, une bousculade lors d'un feu d'artifice tue plus de 130 personnes à Paris.",
+        "archiveSource": "ÉLISABETH VIGÉE LE BRUN // WIKIPEDIA",
+        "year": "MAI 1770",
         "startScale": 1.04,
         "endScale": 1.18,
-        "startX": -12,
-        "endX": 14,
+        "startX": 12,
+        "endX": -12,
         "startY": -6,
         "endY": 8,
         "tiltDegrees": 1.8
       }
     },
     {
-      "id": "enlightenment-doc",
-      "type": "DocumentCutout",
-      "anchorPhrase": "Pendant ce temps",
-      "startFrame": 14100,
+      "id": "montesquieu-enlightenment",
+      "type": "KenBurns",
+      "anchorPhrase": "Tandis que les intrigues",
+      "startFrame": 24300,
       "durationInFrames": 1500,
+      "lowerThird": {
+        "tag": "XVIIIe SIÈCLE // LES LUMIÈRES",
+        "title": "Montesquieu et la séparation des pouvoirs",
+        "subtitle": "La critique philosophique ébranle la monarchie absolue"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/montesquieu-portrait.jpg",
+        "caption": "Montesquieu, Voltaire et Rousseau préparent la rupture intellectuelle de 1789.",
+        "archiveSource": "PORTRAIT D'ÉPOQUE // WIKIPEDIA",
+        "year": "XVIIIe SIÈCLE",
+        "startScale": 1.04,
+        "endScale": 1.18,
+        "startX": -12,
+        "endX": 12,
+        "startY": -6,
+        "endY": 6,
+        "tiltDegrees": 1.8
+      }
+    },
+    {
+      "id": "rousseau-social-contract-doc",
+      "type": "DocumentCutout",
+      "anchorPhrase": "Ces idées quittent",
+      "startFrame": 25800,
+      "durationInFrames": 1800,
       "sfx": [
         { "file": "paper_rustle.wav", "offsetSeconds": 0.05, "volume": 0.55 },
         { "file": "marker_highlight.wav", "offsetSeconds": 1.1, "volume": 0.52 }
       ],
       "props": {
-        "publication": "LE SIÈCLE DES LUMIÈRES // IDÉES NOUVELLES",
+        "publication": "DU CONTRAT SOCIAL // PHILOSOPHIE DES LUMIÈRES",
         "dateLabel": "XVIIIe SIÈCLE",
-        "stampText": "RUPTURE IDÉOLOGIQUE",
-        "headline": "Montesquieu, Voltaire et Rousseau fissurent le droit divin",
-        "subheadline": "La souveraineté du peuple s'impose peu à peu face à la monarchie absolue.",
-        "archivalImageSrc": "archival/voltaire-portrait.jpg",
+        "stampText": "IDÉES SUBVERSIVES",
+        "headline": "La souveraineté du peuple défie le droit divin des rois",
+        "subheadline": "Des cafés parisiens aux ateliers, une génération remet en cause l'ordre établi.",
+        "archivalImageSrc": "archival/rousseau-portrait.jpg",
         "bodyLines": [
-          "1. Montesquieu défend la séparation des pouvoirs contre l'arbitraire.",
-          "2. Voltaire combat l'intolérance, les privilèges et la censure royale.",
-          "3. Rousseau affirme que le pouvoir légitime appartient au peuple."
+          "1. Montesquieu oppose la séparation des pouvoirs au despotisme arbitraire.",
+          "2. Rousseau affirme que le pouvoir légitime n'appartient pas au roi mais au peuple.",
+          "3. Charles Dickens résumera l'époque : le printemps de l'espérance, l'hiver du désespoir."
         ],
         "highlights": [
-          { "lineIndex": 0, "color": "yellow", "triggerFrame": 35 },
-          { "lineIndex": 2, "color": "red", "triggerFrame": 140 }
+          { "lineIndex": 1, "color": "yellow", "triggerFrame": 35 },
+          { "lineIndex": 2, "color": "red", "triggerFrame": 150 }
         ]
       }
     },
     {
       "id": "versailles-timeline",
       "type": "HistoricalTimeline",
-      "anchorPhrase": "En mai 1774",
-      "startFrame": 15600,
-      "durationInFrames": 1500,
+      "anchorPhrase": "Au lieu de préparer",
+      "startFrame": 27600,
+      "durationInFrames": 1800,
       "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.5 }],
       "props": {
-        "eraTitle": "La route vers la crise (1661 - 1774)",
+        "eraTitle": "La route vers la Révolution (1661 - 1775)",
         "startYear": 1660,
-        "endYear": 1775,
+        "endYear": 1776,
         "accentColor": "#f5b942",
         "milestones": [
-          { "year": 1661, "yearDisplay": "1661", "title": "Chantier de Versailles", "description": "Louis XIV lance le grand chantier du palais." },
-          { "year": 1682, "yearDisplay": "1682", "title": "La cour s'y installe", "description": "La noblesse est centralisée et contrôlée à Versailles.", "highlight": true },
-          { "year": 1715, "yearDisplay": "1715", "title": "Avènement de Louis XV", "description": "Un roi de 5 ans hérite d'un trésor déjà fragile." },
-          { "year": 1763, "yearDisplay": "1763", "title": "Traité de Paris", "description": "La défaite de la guerre de Sept Ans vide les caisses.", "highlight": true },
-          { "year": 1774, "yearDisplay": "1774", "title": "Couronnement de Louis XVI", "description": "La monarchie entre dans sa crise finale." }
+          { "year": 1661, "yearDisplay": "1661", "title": "Chantier de Versailles", "description": "Louis XIV transforme le relais de chasse en palais." },
+          { "year": 1682, "yearDisplay": "1682", "title": "Installation de la cour", "description": "La haute noblesse est neutralisée dans le piège doré.", "highlight": true },
+          { "year": 1715, "yearDisplay": "1715", "title": "Avènement de Louis XV", "description": "Un enfant de cinq ans hérite d'un trésor déjà endetté." },
+          { "year": 1763, "yearDisplay": "1763", "title": "Traité de Paris", "description": "La guerre de Sept Ans vide les caisses et l'empire.", "highlight": true },
+          { "year": 1774, "yearDisplay": "MAI 1774", "title": "Couronnement de Louis XVI", "description": "Une couronne fragilisée face à la colère des Lumières." }
         ]
       }
     },
     {
-      "id": "louis-xvi-outro",
+      "id": "robespierre-irony-outro",
       "type": "KenBurns",
-      "anchorPhrase": "Lorsque le nouveau couple",
-      "startFrame": 17100,
-      "durationInFrames": 1500,
+      "anchorPhrase": "L'histoire aime cependant",
+      "startFrame": 29400,
+      "durationInFrames": 1800,
       "lowerThird": {
-        "tag": "1774 // À SUIVRE",
-        "title": "Louis XVI face à l'abîme",
-        "subtitle": "Épisode 2 : Marie-Antoinette et le surnom de Madame Déficit"
+        "tag": "PARIS // 1775",
+        "title": "Louis XVI et le jeune Maximilien Robespierre",
+        "subtitle": "Un discours d'accueil en latin... vingt ans avant l'échafaud"
       },
-      "sfx": [
-        { "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 },
-        { "file": "bass_riser.wav", "offsetSeconds": 2.0, "volume": 0.36 }
-      ],
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.52 }],
       "props": {
-        "imageSrc": "archival/louis-xvi-portrait.jpg",
-        "caption": "À 19 ans, Louis XVI hérite d'une dette gigantesque et d'un peuple prêt à exiger des comptes.",
-        "archiveSource": "PORTRAIT OFFICIEL // DOMAINE PUBLIC",
-        "year": "1774",
+        "imageSrc": "archival/robespierre-portrait.jpg",
+        "caption": "En 1775, un étudiant de 17 ans nommé Robespierre salue Louis XVI sous la pluie.",
+        "archiveSource": "PORTRAIT HISTORIQUE // WIKIPEDIA",
+        "year": "1775 - 1793",
         "startScale": 1.04,
         "endScale": 1.2,
-        "startX": 12,
-        "endX": -12,
+        "startX": -12,
+        "endX": 12,
         "startY": -6,
         "endY": 8,
         "tiltDegrees": 1.9
       }
+    },
+    {
+      "id": "ep2-cliffhanger",
+      "type": "TitleCard",
+      "anchorPhrase": "Comment Marie-Antoinette deviendra",
+      "startFrame": 31200,
+      "durationInFrames": 1200,
+      "sfx": [{ "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.48 }],
+      "props": {
+        "chapterNumber": "ÉPISODE II // À SUIVRE",
+        "eyebrow": "L'ATLAS DE L'HISTOIRE",
+        "title": "Marie-Antoinette : Madame Déficit",
+        "subtitle": "La guerre d'indépendance américaine, l'affaire du collier et l'explosion de la dette royale.",
+        "yearLabel": "1775 - 1789",
+        "accentColor": "#e05a47",
+        "backgroundImage": "archival/marie-antoinette-portrait.jpg"
+      }
     }
   ],
-  "totalFrames": 18600,
-  "durationSeconds": 620,
+  "totalFrames": 32400,
+  "durationSeconds": 1080,
   "words": []
 }
