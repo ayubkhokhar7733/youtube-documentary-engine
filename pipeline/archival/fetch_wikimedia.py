@@ -359,7 +359,7 @@ def search_and_download(query: str, out_dir: Path, limit: int = 1, prefix: str =
     used_query = query
     for q in candidate_queries:
         used_query = q
-        for fetcher in (try_openverse, try_wikipedia_lead, try_wikimedia_commons, try_nasa_images, try_stock_apis):
+        for fetcher in (try_wikipedia_lead, try_wikimedia_commons, try_nasa_images, try_openverse, try_stock_apis):
             meta = fetcher(session, q, img_path)
             if meta:
                 break

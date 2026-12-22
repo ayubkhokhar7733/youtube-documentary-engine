@@ -1,0 +1,374 @@
+{
+  "slug": "fr-revolution-ep-1",
+  "title": "Comment Versailles a ruiné la France",
+  "language": "fr",
+  "voice": "fr-FR-HenriNeural",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "showCaptions": true,
+  "archivalAssets": [
+    { "name": "versailles-palace", "query": "Palace of Versailles" },
+    { "name": "hall-of-mirrors", "query": "Hall of Mirrors Versailles" },
+    { "name": "louis-xiv-portrait", "query": "Louis XIV" },
+    { "name": "louis-xv-portrait", "query": "Louis XV" },
+    { "name": "louis-xvi-portrait", "query": "Louis XVI" },
+    { "name": "marie-antoinette-portrait", "query": "Marie Antoinette" },
+    { "name": "voltaire-portrait", "query": "Voltaire" },
+    { "name": "bastille-paris", "query": "Bastille" },
+    { "name": "seven-years-war", "query": "Seven Years War" }
+  ],
+  "scenes": [
+    {
+      "id": "versailles-hook-title",
+      "type": "TitleCard",
+      "startFrame": 0,
+      "durationInFrames": 900,
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.48 },
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.4, "volume": 0.36 }
+      ],
+      "props": {
+        "chapterNumber": "ÉPISODE I // RÉVOLUTION FRANÇAISE",
+        "eyebrow": "L'ATLAS DE L'HISTOIRE",
+        "title": "Comment Versailles a ruiné la France",
+        "subtitle": "Du piège doré de Louis XIV à la banqueroute qui allait faire tomber la monarchie.",
+        "yearLabel": "1661 - 1774",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/versailles-palace.jpg"
+      }
+    },
+    {
+      "id": "paris-versailles-map",
+      "type": "MapScene",
+      "anchorPhrase": "Pour comprendre comment",
+      "startFrame": 900,
+      "durationInFrames": 1200,
+      "lowerThird": {
+        "tag": "ÎLE-DE-FRANCE // XVIIe SIÈCLE",
+        "title": "Paris et le domaine de Versailles",
+        "subtitle": "19 kilomètres séparent la capitale agitée du siège du pouvoir absolu"
+      },
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.58 }],
+      "props": {
+        "projection": "naturalEarth",
+        "fromCenter": [3.0, 46.5],
+        "toCenter": [2.25, 48.8],
+        "fromZoom": 2.3,
+        "toZoom": 3.5,
+        "highlightedCountries": ["France"],
+        "routes": [
+          {
+            "id": "paris-versailles-route",
+            "color": "#f5b942",
+            "dashed": true,
+            "points": [[2.35, 48.86], [2.12, 48.8]]
+          }
+        ],
+        "pins": [
+          { "coordinates": [2.35, 48.86], "label": "Paris", "sublabel": "500 000 HABITANTS", "appearAtProgress": 0.1, "color": "#69b7ff" },
+          { "coordinates": [2.12, 48.8], "label": "Versailles", "sublabel": "PALAIS ROYAL", "appearAtProgress": 0.45, "color": "#f5b942" }
+        ]
+      }
+    },
+    {
+      "id": "louis-xiv-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "En 1661 Louis",
+      "startFrame": 2100,
+      "durationInFrames": 1500,
+      "lowerThird": {
+        "tag": "1661 // LE ROI-SOLEIL",
+        "title": "Louis XIV et l'ambition de Versailles",
+        "subtitle": "Plus de 700 pièces et près de 2 000 fontaines pour dominer l'Europe"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/louis-xiv-portrait.jpg",
+        "caption": "Louis XIV transforme un pavillon de chasse en vitrine absolue de la monarchie française.",
+        "archiveSource": "PORTRAIT OFFICIEL // ARCHIVE PUBLIQUE",
+        "year": "1661 - 1682",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": -14,
+        "endX": 14,
+        "startY": -6,
+        "endY": 8,
+        "tiltDegrees": 1.9
+      }
+    },
+    {
+      "id": "hall-of-mirrors-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "En 1682 la cour",
+      "startFrame": 3600,
+      "durationInFrames": 1500,
+      "lowerThird": {
+        "tag": "1682 // LE PIÈGE DORÉ",
+        "title": "La Galerie des Glaces",
+        "subtitle": "Une cour de nobles maintenus sous surveillance directe"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/hall-of-mirrors.jpg",
+        "caption": "En installant la cour à Versailles, Louis XIV neutralise l'indépendance des grands seigneurs.",
+        "archiveSource": "CHÂTEAU DE VERSAILLES // ARCHIVE",
+        "year": "1682",
+        "startScale": 1.05,
+        "endScale": 1.22,
+        "startX": 14,
+        "endX": -14,
+        "startY": -6,
+        "endY": 8,
+        "tiltDegrees": 1.8
+      }
+    },
+    {
+      "id": "versailles-scale-chart",
+      "type": "DataChart",
+      "anchorPhrase": "La manoeuvre reussit",
+      "startFrame": 5100,
+      "durationInFrames": 1500,
+      "sfx": [{ "file": "typewriter_click.wav", "offsetSeconds": 0.15, "volume": 0.44 }],
+      "props": {
+        "mode": "bar",
+        "title": "La démesure de Versailles en chiffres",
+        "subtitle": "Un palais conçu comme instrument de prestige et de contrôle politique",
+        "unit": "",
+        "sourceNote": "ARCHIVES HISTORIQUES // CHÂTEAU DE VERSAILLES",
+        "data": [
+          { "label": "Fontaines du domaine", "value": 2000, "color": "#69b7ff" },
+          { "label": "Pièces du palais", "value": 700, "color": "#f5b942" },
+          { "label": "Années de règne (Louis XIV)", "value": 72, "color": "#e05a47" }
+        ]
+      }
+    },
+    {
+      "id": "louis-xv-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "En 1715 Louis",
+      "startFrame": 6600,
+      "durationInFrames": 1500,
+      "lowerThird": {
+        "tag": "1715 // NOUVEAU RÈGNE",
+        "title": "Louis XV, roi à cinq ans",
+        "subtitle": "Il hérite d'un royaume prestigieux mais lourdement endetté"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/louis-xv-portrait.jpg",
+        "caption": "Après 72 ans de règne de Louis XIV, la couronne passe à son arrière-petit-fils de cinq ans.",
+        "archiveSource": "ARCHIVE ROYALE // DOMAINE PUBLIC",
+        "year": "1715",
+        "startScale": 1.04,
+        "endScale": 1.18,
+        "startX": -12,
+        "endX": 14,
+        "startY": -6,
+        "endY": 6,
+        "tiltDegrees": 1.8
+      }
+    },
+    {
+      "id": "voltaire-bastille-doc",
+      "type": "DocumentCutout",
+      "anchorPhrase": "Les ministres tentent",
+      "startFrame": 8100,
+      "durationInFrames": 1500,
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.05, "volume": 0.55 },
+        { "file": "marker_highlight.wav", "offsetSeconds": 1.0, "volume": 0.52 }
+      ],
+      "props": {
+        "publication": "CHRONIQUE DES LUMIÈRES // PARIS",
+        "dateLabel": "VERS 1717",
+        "stampText": "CENSURE ROYALE",
+        "headline": "Voltaire moque la cour et finit enfermé à la Bastille",
+        "subheadline": "Lorsque l'économie vacille, les premières voix critiques s'élèvent.",
+        "archivalImageSrc": "archival/voltaire-portrait.jpg",
+        "bodyLines": [
+          "1. Pour économiser, la cour vend une partie des chevaux des écuries royales.",
+          "2. Voltaire raille les courtisans et est enfermé dans la forteresse royale de la Bastille.",
+          "3. Derrière les barreaux, les idées des Lumières commencent déjà à ébranler l'absolutisme."
+        ],
+        "highlights": [
+          { "lineIndex": 1, "color": "yellow", "triggerFrame": 35 },
+          { "lineIndex": 2, "color": "red", "triggerFrame": 140 }
+        ]
+      }
+    },
+    {
+      "id": "bastille-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "Malgre les difficultes",
+      "startFrame": 9600,
+      "durationInFrames": 1200,
+      "lowerThird": {
+        "tag": "SYMBOLE D'ARBITRAIRE",
+        "title": "La Forteresse de la Bastille",
+        "subtitle": "D'une popularité royale fragile au ressentiment grandissant"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/bastille-paris.jpg",
+        "caption": "De Louis le Bien-Aimé en 1744 au roi isolé à Versailles après 1757.",
+        "archiveSource": "ARCHIVE DE PARIS // DOMAINE PUBLIC",
+        "year": "1744 - 1757",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": 14,
+        "endX": -14,
+        "startY": -6,
+        "endY": 8,
+        "tiltDegrees": 1.9
+      }
+    },
+    {
+      "id": "seven-years-war-map",
+      "type": "MapScene",
+      "anchorPhrase": "Puis survient l'erreur",
+      "startFrame": 10800,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "1756 - 1763 // GUERRE DE SEPT ANS",
+        "title": "Un conflit mondial ruineux",
+        "subtitle": "La France perd la Nouvelle-France et ses positions clés en Inde"
+      },
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.6 }],
+      "props": {
+        "projection": "naturalEarth",
+        "fromCenter": [-12, 34],
+        "toCenter": [18, 28],
+        "fromZoom": 1.25,
+        "toZoom": 1.65,
+        "highlightedCountries": ["France", "United Kingdom", "Canada", "India"],
+        "routes": [
+          {
+            "id": "atlantic-loss",
+            "color": "#e05a47",
+            "dashed": true,
+            "points": [[2.35, 48.86], [-71.2, 46.81]]
+          },
+          {
+            "id": "india-loss",
+            "color": "#f5b942",
+            "dashed": true,
+            "points": [[2.35, 48.86], [79.8, 11.93]]
+          }
+        ],
+        "pins": [
+          { "coordinates": [-71.2, 46.81], "label": "Québec", "sublabel": "PERTE 1763", "appearAtProgress": 0.08, "color": "#e05a47" },
+          { "coordinates": [2.35, 48.86], "label": "Paris", "sublabel": "TRAITÉ DE 1763", "appearAtProgress": 0.38, "color": "#69b7ff" },
+          { "coordinates": [79.8, 11.93], "label": "Inde", "sublabel": "COMPTOIRS PERDUS", "appearAtProgress": 0.68, "color": "#f5b942" }
+        ]
+      }
+    },
+    {
+      "id": "marie-antoinette-archival",
+      "type": "KenBurns",
+      "anchorPhrase": "Pour tenter de securiser",
+      "startFrame": 12600,
+      "durationInFrames": 1500,
+      "lowerThird": {
+        "tag": "16 MAI 1770 // ALLIANCE AUTRICHIENNE",
+        "title": "Le mariage de Marie-Antoinette",
+        "subtitle": "Un choix diplomatique impopulaire après la défaite face à l'Angleterre"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.52 }],
+      "props": {
+        "imageSrc": "archival/marie-antoinette-portrait.jpg",
+        "caption": "À 14 ans, l'archiduchesse autrichienne épouse le futur Louis XVI à Versailles.",
+        "archiveSource": "PORTRAIT HISTORIQUE // DOMAINE PUBLIC",
+        "year": "1770",
+        "startScale": 1.04,
+        "endScale": 1.18,
+        "startX": -12,
+        "endX": 14,
+        "startY": -6,
+        "endY": 8,
+        "tiltDegrees": 1.8
+      }
+    },
+    {
+      "id": "enlightenment-doc",
+      "type": "DocumentCutout",
+      "anchorPhrase": "Pendant ce temps",
+      "startFrame": 14100,
+      "durationInFrames": 1500,
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.05, "volume": 0.55 },
+        { "file": "marker_highlight.wav", "offsetSeconds": 1.1, "volume": 0.52 }
+      ],
+      "props": {
+        "publication": "LE SIÈCLE DES LUMIÈRES // IDÉES NOUVELLES",
+        "dateLabel": "XVIIIe SIÈCLE",
+        "stampText": "RUPTURE IDÉOLOGIQUE",
+        "headline": "Montesquieu, Voltaire et Rousseau fissurent le droit divin",
+        "subheadline": "La souveraineté du peuple s'impose peu à peu face à la monarchie absolue.",
+        "archivalImageSrc": "archival/voltaire-portrait.jpg",
+        "bodyLines": [
+          "1. Montesquieu défend la séparation des pouvoirs contre l'arbitraire.",
+          "2. Voltaire combat l'intolérance, les privilèges et la censure royale.",
+          "3. Rousseau affirme que le pouvoir légitime appartient au peuple."
+        ],
+        "highlights": [
+          { "lineIndex": 0, "color": "yellow", "triggerFrame": 35 },
+          { "lineIndex": 2, "color": "red", "triggerFrame": 140 }
+        ]
+      }
+    },
+    {
+      "id": "versailles-timeline",
+      "type": "HistoricalTimeline",
+      "anchorPhrase": "En mai 1774",
+      "startFrame": 15600,
+      "durationInFrames": 1500,
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.5 }],
+      "props": {
+        "eraTitle": "La route vers la crise (1661 - 1774)",
+        "startYear": 1660,
+        "endYear": 1775,
+        "accentColor": "#f5b942",
+        "milestones": [
+          { "year": 1661, "yearDisplay": "1661", "title": "Chantier de Versailles", "description": "Louis XIV lance le grand chantier du palais." },
+          { "year": 1682, "yearDisplay": "1682", "title": "La cour s'y installe", "description": "La noblesse est centralisée et contrôlée à Versailles.", "highlight": true },
+          { "year": 1715, "yearDisplay": "1715", "title": "Avènement de Louis XV", "description": "Un roi de 5 ans hérite d'un trésor déjà fragile." },
+          { "year": 1763, "yearDisplay": "1763", "title": "Traité de Paris", "description": "La défaite de la guerre de Sept Ans vide les caisses.", "highlight": true },
+          { "year": 1774, "yearDisplay": "1774", "title": "Couronnement de Louis XVI", "description": "La monarchie entre dans sa crise finale." }
+        ]
+      }
+    },
+    {
+      "id": "louis-xvi-outro",
+      "type": "KenBurns",
+      "anchorPhrase": "Lorsque le nouveau couple",
+      "startFrame": 17100,
+      "durationInFrames": 1500,
+      "lowerThird": {
+        "tag": "1774 // À SUIVRE",
+        "title": "Louis XVI face à l'abîme",
+        "subtitle": "Épisode 2 : Marie-Antoinette et le surnom de Madame Déficit"
+      },
+      "sfx": [
+        { "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 },
+        { "file": "bass_riser.wav", "offsetSeconds": 2.0, "volume": 0.36 }
+      ],
+      "props": {
+        "imageSrc": "archival/louis-xvi-portrait.jpg",
+        "caption": "À 19 ans, Louis XVI hérite d'une dette gigantesque et d'un peuple prêt à exiger des comptes.",
+        "archiveSource": "PORTRAIT OFFICIEL // DOMAINE PUBLIC",
+        "year": "1774",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": 12,
+        "endX": -12,
+        "startY": -6,
+        "endY": 8,
+        "tiltDegrees": 1.9
+      }
+    }
+  ],
+  "totalFrames": 18600,
+  "durationSeconds": 620,
+  "words": []
+}
