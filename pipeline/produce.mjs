@@ -233,8 +233,7 @@ function main() {
     audioWavPath,
     "--voice",
     voice,
-    "--rate",
-    rate,
+    `--rate=${rate}`,
   ]);
 
   console.log(`\n=== [4/7] Extracting Word-Level Timestamps (faster-whisper) ===`);
