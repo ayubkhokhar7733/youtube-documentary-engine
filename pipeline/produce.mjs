@@ -224,6 +224,7 @@ function main() {
 
   console.log(`\n=== [3/7] Generating Narration Audio (edge-tts) ===`);
   const voice = args.voice || sbInitial.voice || "en-US-ChristopherNeural";
+  const rate = args.rate || sbInitial.rate || "-4%";
   runCmd(py, [
     path.join(ROOT_DIR, "pipeline", "audio", "generate_narration.py"),
     "--script",
@@ -232,6 +233,8 @@ function main() {
     audioWavPath,
     "--voice",
     voice,
+    "--rate",
+    rate,
   ]);
 
   console.log(`\n=== [4/7] Extracting Word-Level Timestamps (faster-whisper) ===`);

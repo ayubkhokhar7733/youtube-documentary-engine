@@ -1,0 +1,609 @@
+{
+  "slug": "fr-revolution-ep-2",
+  "title": "Marie-Antoinette : Madame Déficit",
+  "language": "fr",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "-4%",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "showCaptions": true,
+  "archivalAssets": [
+    { "name": "marie-antoinette-portrait", "query": "Marie Antoinette" },
+    { "name": "versailles-palace", "query": "Palace of Versailles" },
+    { "name": "hall-of-mirrors", "query": "Hall of Mirrors Versailles" },
+    { "name": "louis-xvi-portrait", "query": "Louis XVI" },
+    { "name": "maria-theresa-austria", "query": "Maria Theresa" },
+    { "name": "schonbrunn-palace", "query": "Schönbrunn Palace" },
+    { "name": "petit-trianon", "query": "Petit Trianon" },
+    { "name": "hameau-de-la-reine", "query": "Hameau de la Reine" },
+    { "name": "affair-diamond-necklace", "query": "Affair of the Diamond Necklace" },
+    { "name": "cardinal-rohan", "query": "Louis René Édouard de Rohan" },
+    { "name": "jeanne-valois-saint-remy", "query": "Jeanne de Valois-Saint-Rémy" },
+    { "name": "benjamin-franklin-paris", "query": "Benjamin Franklin" },
+    { "name": "marquis-de-lafayette", "query": "Gilbert du Motier, Marquis de Lafayette" },
+    { "name": "siege-of-yorktown", "query": "Siege of Yorktown" },
+    { "name": "jacques-necker", "query": "Jacques Necker" },
+    { "name": "charles-calonne", "query": "Charles Alexandre de Calonne" },
+    { "name": "rousseau-portrait", "query": "Jean-Jacques Rousseau" },
+    { "name": "robespierre-portrait", "query": "Maximilien Robespierre" },
+    { "name": "bastille-paris", "query": "Bastille" }
+  ],
+  "scenes": [
+    {
+      "id": "ep2-hook-title",
+      "type": "TitleCard",
+      "startFrame": 0,
+      "durationInFrames": 1500,
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.5 },
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.4, "volume": 0.36 }
+      ],
+      "props": {
+        "chapterNumber": "ÉPISODE II // RÉVOLUTION FRANÇAISE",
+        "eyebrow": "L'ATLAS DE L'HISTOIRE",
+        "title": "Marie-Antoinette : Madame Déficit",
+        "subtitle": "Comment une reine prise au piège, une guerre lointaine et un faux scandale ont achevé la monarchie.",
+        "yearLabel": "1755 - 1789",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/marie-antoinette-portrait.jpg"
+      }
+    },
+    {
+      "id": "brioche-myth-cutout",
+      "type": "DocumentCutout",
+      "anchorPhrase": "Pourtant presque tout dans",
+      "startFrame": 1500,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "VÉRIFICATION HISTORIQUE // ARCHIVE",
+        "title": "Le mythe de la brioche et la légende noire",
+        "subtitle": "Une phrase écrite avant même l'arrivée de la princesse en France"
+      },
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.06, "volume": 0.52 },
+        { "file": "marker_highlight.wav", "offsetSeconds": 0.9, "volume": 0.52 }
+      ],
+      "props": {
+        "publication": "LES CONFESSIONS // DÉCONSTRUCTION",
+        "dateLabel": "VERS 1765",
+        "headline": "Qui a vraiment ruiné la France ?",
+        "bodyLines": [
+          "Rumeur populaire : « Qu'ils mangent de la brioche » attribuée à tort à la reine.",
+          "Réalité : la formule figure chez Rousseau alors que Marie-Antoinette est enfant à Vienne.",
+          "La banqueroute vient d'abord des dettes de guerre et d'un système fiscal paralysé."
+        ],
+        "highlights": [
+          { "lineIndex": 1, "color": "yellow" },
+          { "lineIndex": 2, "color": "red" }
+        ],
+        "archivalImageSrc": "archival/marie-antoinette-portrait.jpg"
+      }
+    },
+    {
+      "id": "maria-theresa-hofburg",
+      "type": "KenBurns",
+      "anchorPhrase": "En 1755 lorsqu'elle naît",
+      "startFrame": 3300,
+      "durationInFrames": 1500,
+      "lowerThird": {
+        "tag": "VIENNE // 1755",
+        "title": "L'impératrice Marie-Thérèse d'Autriche",
+        "subtitle": "Quinzième enfant des Habsbourg, élevée comme pièce diplomatique"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/maria-theresa-austria.jpg",
+        "caption": "À Vienne, Marie-Thérèse place ses filles sur l'échiquier des alliances européennes.",
+        "archiveSource": "PORTRAIT IMPÉRIAL // WIKIPEDIA",
+        "year": "1755",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": -14,
+        "endX": 14,
+        "startY": -6,
+        "endY": 8,
+        "tiltDegrees": 1.8
+      }
+    },
+    {
+      "id": "schonbrunn-childhood",
+      "type": "KenBurns",
+      "anchorPhrase": "Elle grandit entre les",
+      "startFrame": 4800,
+      "durationInFrames": 1500,
+      "lowerThird": {
+        "tag": "AUTRICHE // HABSBOURG",
+        "title": "Le palais de Schönbrunn",
+        "subtitle": "Une enfance dorée avant le choc brutal de la cour française"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.48 }],
+      "props": {
+        "imageSrc": "archival/schonbrunn-palace.jpg",
+        "caption": "En 1756, le renversement des alliances rapproche brusquement Vienne et Versailles.",
+        "archiveSource": "ARCHIVE MONDIALE // WIKIPEDIA",
+        "year": "1756",
+        "startScale": 1.05,
+        "endScale": 1.18,
+        "startX": 14,
+        "endX": -14,
+        "startY": 4,
+        "endY": -8,
+        "tiltDegrees": -1.5
+      }
+    },
+    {
+      "id": "vienna-versailles-map",
+      "type": "MapScene",
+      "anchorPhrase": "En avril 1770 elle",
+      "startFrame": 6300,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "AVRIL 1770 // LA REMISE",
+        "title": "De Vienne à Versailles",
+        "subtitle": "1 200 km vers un royaume étranger et un rituel glaçant sur le Rhin"
+      },
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.58 }],
+      "props": {
+        "projection": "naturalEarth",
+        "fromCenter": [13.0, 48.2],
+        "toCenter": [8.5, 48.5],
+        "fromZoom": 2.4,
+        "toZoom": 3.4,
+        "highlightedCountries": ["Austria", "France"],
+        "routes": [
+          { "id": "vienna-strasbourg", "color": "#f5b942", "dashed": true, "points": [[16.37, 48.21], [7.75, 48.57]] },
+          { "id": "strasbourg-versailles", "color": "#e05a47", "dashed": true, "points": [[7.75, 48.57], [2.12, 48.8]] }
+        ],
+        "pins": [
+          { "coordinates": [16.37, 48.21], "label": "Vienne", "sublabel": "PALAIS DE SCHÖNBRUNN", "appearAtProgress": 0.08, "color": "#69b7ff" },
+          { "coordinates": [7.75, 48.57], "label": "Strasbourg", "sublabel": "LA REMISE SUR LE RHIN", "appearAtProgress": 0.4, "color": "#f5b942" },
+          { "coordinates": [2.12, 48.8], "label": "Versailles", "sublabel": "MARIAGE ROYAL (1770)", "appearAtProgress": 0.72, "color": "#e05a47" }
+        ]
+      }
+    },
+    {
+      "id": "louis-xvi-marriage",
+      "type": "KenBurns",
+      "anchorPhrase": "Mais voilà le drame",
+      "startFrame": 8100,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "1770 - 1777 // CRISE DYNASTIQUE",
+        "title": "Louis XVI et sept ans sans héritier",
+        "subtitle": "Un mariage froid transformé en scandale politique par les pamphlets"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/louis-xvi-portrait.jpg",
+        "caption": "Timide et passionné de serrurerie, le futur Louis XVI peine à incarner l'autorité royale.",
+        "archiveSource": "PORTRAIT OFFICIEL // WIKIPEDIA",
+        "year": "1774",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": -10,
+        "endX": 14,
+        "startY": -8,
+        "endY": 6,
+        "tiltDegrees": 1.6
+      }
+    },
+    {
+      "id": "petit-trianon-scene",
+      "type": "KenBurns",
+      "anchorPhrase": "En mai 1774 Louis",
+      "startFrame": 9900,
+      "durationInFrames": 2100,
+      "lowerThird": {
+        "tag": "1774 // LE REPLI PRIVÉ",
+        "title": "Le Petit Trianon",
+        "subtitle": "Un refuge loin de l'étiquette qui s'aliène la vieille noblesse"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/petit-trianon.jpg",
+        "caption": "Nul n'entre au Petit Trianon sans invitation : un affront direct aux grandes familles de la cour.",
+        "archiveSource": "DOMAINE DE VERSAILLES // WIKIPEDIA",
+        "year": "1774",
+        "startScale": 1.04,
+        "endScale": 1.18,
+        "startX": 14,
+        "endX": -12,
+        "startY": -4,
+        "endY": 6,
+        "tiltDegrees": -1.4
+      }
+    },
+    {
+      "id": "hameau-reine-scene",
+      "type": "KenBurns",
+      "anchorPhrase": "En 1783 la reine",
+      "startFrame": 12000,
+      "durationInFrames": 2100,
+      "lowerThird": {
+        "tag": "1783 // FRACTURE PSYCHOLOGIQUE",
+        "title": "Le Hameau de la Reine",
+        "subtitle": "Douze chaumières normandes tandis que les campagnes croulent sous la taille"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/hameau-de-la-reine.jpg",
+        "caption": "Un vrai domaine agricole, mais perçu par Paris comme un caprice insolent.",
+        "archiveSource": "VERSAILLES // WIKIPEDIA",
+        "year": "1783",
+        "startScale": 1.05,
+        "endScale": 1.18,
+        "startX": -16,
+        "endX": 16,
+        "startY": 0,
+        "endY": -6,
+        "tiltDegrees": 1.5
+      }
+    },
+    {
+      "id": "america-atlantic-map",
+      "type": "MapScene",
+      "anchorPhrase": "En 1776 lorsque les",
+      "startFrame": 14100,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "1776 - 1783 // REVANCHE SUR LONDRES",
+        "title": "La guerre d'Amérique à 5 000 km",
+        "subtitle": "La France joue sa revanche de 1763 en traversant l'Atlantique"
+      },
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.58 }],
+      "props": {
+        "projection": "naturalEarth",
+        "fromCenter": [-25.0, 42.0],
+        "toCenter": [-42.0, 39.0],
+        "fromZoom": 1.45,
+        "toZoom": 1.9,
+        "highlightedCountries": ["France", "United Kingdom", "United States of America"],
+        "routes": [
+          { "id": "brest-yorktown", "color": "#69b7ff", "dashed": true, "points": [[-4.49, 48.39], [-76.51, 37.23]] }
+        ],
+        "pins": [
+          { "coordinates": [2.35, 48.86], "label": "Paris", "sublabel": "ALLIANCE DE 1778", "appearAtProgress": 0.1, "color": "#f5b942" },
+          { "coordinates": [-76.51, 37.23], "label": "Yorktown", "sublabel": "CAPITULATION DE 1781", "appearAtProgress": 0.55, "color": "#69b7ff" }
+        ]
+      }
+    },
+    {
+      "id": "benjamin-franklin-scene",
+      "type": "KenBurns",
+      "anchorPhrase": "Dès la fin de",
+      "startFrame": 15900,
+      "durationInFrames": 1500,
+      "lowerThird": {
+        "tag": "PARIS // 1776",
+        "title": "Benjamin Franklin séduit la cour",
+        "subtitle": "Armes, navires et emprunts négociés au nom de la jeune république"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/benjamin-franklin-paris.jpg",
+        "caption": "Sans perruque poudrée, Franklin devient l'icône des salons parisiens.",
+        "archiveSource": "PORTRAIT DUPLESSIS // WIKIPEDIA",
+        "year": "1778",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": 12,
+        "endX": -12,
+        "startY": -6,
+        "endY": 6,
+        "tiltDegrees": -1.5
+      }
+    },
+    {
+      "id": "lafayette-scene",
+      "type": "KenBurns",
+      "anchorPhrase": "De jeunes officiers français",
+      "startFrame": 17400,
+      "durationInFrames": 1500,
+      "lowerThird": {
+        "tag": "VOLONTAIRES FRANÇAIS // 1777",
+        "title": "Le marquis de La Fayette",
+        "subtitle": "Symbole des idéaux révolutionnaires rapportés d'Amérique"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/marquis-de-lafayette.jpg",
+        "caption": "Des milliers de soldats français reviennent convaincus qu'un peuple peut destituer un roi.",
+        "archiveSource": "PORTRAIT OFFICIEL // WIKIPEDIA",
+        "year": "1777",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": -12,
+        "endX": 12,
+        "startY": -8,
+        "endY": 4,
+        "tiltDegrees": 1.5
+      }
+    },
+    {
+      "id": "yorktown-scene",
+      "type": "KenBurns",
+      "anchorPhrase": "L'apogée de cette aventure",
+      "startFrame": 18900,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "19 OCTOBRE 1781 // VIRGINIE",
+        "title": "La capitulation de Yorktown",
+        "subtitle": "1,2 à 1,5 milliard de livres dépensées pour humilier Londres"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.52 }],
+      "props": {
+        "imageSrc": "archival/siege-of-yorktown.jpg",
+        "caption": "Triomphe militaire pour Versailles, mais arrêt de mort financier pour la monarchie.",
+        "archiveSource": "JOHN TRUMBULL // WIKIPEDIA",
+        "year": "1781",
+        "startScale": 1.04,
+        "endScale": 1.18,
+        "startX": -16,
+        "endX": 16,
+        "startY": 4,
+        "endY": -6,
+        "tiltDegrees": 1.4
+      }
+    },
+    {
+      "id": "budget-chart-1788",
+      "type": "DataChart",
+      "anchorPhrase": "Financièrement la guerre d'Indépendance",
+      "startFrame": 20700,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "FINANCES ROYALES // 1788",
+        "title": "L'étranglement par la dette publique",
+        "subtitle": "Plus de la moitié des recettes annuelles engloutie par les seuls intérêts"
+      },
+      "sfx": [{ "file": "typewriter_click.wav", "offsetSeconds": 0.15, "volume": 0.42 }],
+      "props": {
+        "title": "Budget royal français à la veille de 1789",
+        "subtitle": "Part estimée des dépenses annuelles de l'État (en %)",
+        "unit": "%",
+        "sourceLabel": "ESTIMATION HISTORIQUE // FINANCES 1788",
+        "accentColor": "#e05a47",
+        "data": [
+          { "label": "Service de la dette", "value": 51, "color": "#e05a47" },
+          { "label": "Armée et marine", "value": 26, "color": "#f5b942" },
+          { "label": "Administration civile", "value": 17, "color": "#69b7ff" },
+          { "label": "Maison royale & cour", "value": 6, "color": "#6bc481" }
+        ]
+      }
+    },
+    {
+      "id": "diamond-necklace-scene",
+      "type": "KenBurns",
+      "anchorPhrase": "C'est dans ce climat",
+      "startFrame": 22500,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "1785 // L'ESCROQUERIE DU SIÈCLE",
+        "title": "L'affaire du collier de diamants",
+        "subtitle": "650 diamants, 1,6 million de livres, et une reine totalement innocente"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/affair-diamond-necklace.jpg",
+        "caption": "Reconstitution du collier refusé par Marie-Antoinette mais volé en son nom.",
+        "archiveSource": "ARCHIVE HISTORIQUE // WIKIPEDIA",
+        "year": "1785",
+        "startScale": 1.04,
+        "endScale": 1.18,
+        "startX": 0,
+        "endX": 0,
+        "startY": -10,
+        "endY": 10,
+        "tiltDegrees": 1.2
+      }
+    },
+    {
+      "id": "jeanne-de-la-motte-scene",
+      "type": "KenBurns",
+      "anchorPhrase": "Entre alors en scène",
+      "startFrame": 24300,
+      "durationInFrames": 1600,
+      "lowerThird": {
+        "tag": "CONSPIRATION // VERSAILLES",
+        "title": "Jeanne de Valois-Saint-Rémy",
+        "subtitle": "La faussaire qui piège un cardinal et détruit l'image de la couronne"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.48 }],
+      "props": {
+        "imageSrc": "archival/jeanne-valois-saint-remy.jpg",
+        "caption": "Descendante désargentée des Valois, elle monte un leurre nocturne dans les jardins royaux.",
+        "archiveSource": "PORTRAIT D'ÉPOQUE // WIKIPEDIA",
+        "year": "1784",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": -12,
+        "endX": 12,
+        "startY": -6,
+        "endY": 6,
+        "tiltDegrees": -1.4
+      }
+    },
+    {
+      "id": "cardinal-rohan-scene",
+      "type": "KenBurns",
+      "anchorPhrase": "Furieuse de voir son",
+      "startFrame": 25900,
+      "durationInFrames": 2100,
+      "lowerThird": {
+        "tag": "31 MAI 1786 // LE PROCÈS",
+        "title": "L'arrestation et l'acquittement de Rohan",
+        "subtitle": "La galerie des Glaces stupéfaite, le Parlement acquitte le cardinal"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.52 }],
+      "props": {
+        "imageSrc": "archival/cardinal-rohan.jpg",
+        "caption": "Acquitter le cardinal de Rohan revenait, aux yeux de la foule, à condamner la reine.",
+        "archiveSource": "PORTRAIT OFFICIEL // WIKIPEDIA",
+        "year": "1786",
+        "startScale": 1.05,
+        "endScale": 1.22,
+        "startX": 12,
+        "endX": -12,
+        "startY": -8,
+        "endY": 8,
+        "tiltDegrees": 1.6
+      }
+    },
+    {
+      "id": "necker-portrait-scene",
+      "type": "KenBurns",
+      "anchorPhrase": "En 1776 le roi",
+      "startFrame": 28000,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "1781 // COMPTE RENDU AU ROI",
+        "title": "Jacques Necker et l'excédent trompeur",
+        "subtitle": "Publier les pensions royales tout en masquant le coût de la guerre"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.48 }],
+      "props": {
+        "imageSrc": "archival/jacques-necker.jpg",
+        "caption": "Le banquier genevois affiche un excédent fictif de 10 millions tout en empruntant sans cesse.",
+        "archiveSource": "PORTRAIT DUPLESSIS // WIKIPEDIA",
+        "year": "1781",
+        "startScale": 1.1,
+        "endScale": 1.24,
+        "startX": -10,
+        "endX": 10,
+        "startY": -4,
+        "endY": 6,
+        "tiltDegrees": -1.3
+      }
+    },
+    {
+      "id": "calonne-bankruptcy-scene",
+      "type": "KenBurns",
+      "anchorPhrase": "Renvoyé en 1781 Necker",
+      "startFrame": 29800,
+      "durationInFrames": 2100,
+      "lowerThird": {
+        "tag": "1787 // ASSEMBLÉE DES NOTABLES",
+        "title": "Charles Alexandre de Calonne sonne l'alarme",
+        "subtitle": "Les privilégiés refusent de payer l'impôt universel sur la terre"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/charles-calonne.jpg",
+        "caption": "Près du défaut de paiement, Calonne réclame la fin des privilèges fiscaux de la noblesse.",
+        "archiveSource": "PORTRAIT VIGÉE LE BRUN // WIKIPEDIA",
+        "year": "1787",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": -12,
+        "endX": 12,
+        "startY": -6,
+        "endY": 6,
+        "tiltDegrees": 1.5
+      }
+    },
+    {
+      "id": "collapse-timeline-1789",
+      "type": "HistoricalTimeline",
+      "anchorPhrase": "Mais pour que la",
+      "startFrame": 31900,
+      "durationInFrames": 1600,
+      "lowerThird": {
+        "tag": "1755 - 1789 // CHRONOLOGIE",
+        "title": "L'engrenage de la chute royale",
+        "subtitle": "Trente-quatre ans d'alliances, de guerres et de scandales"
+      },
+      "sfx": [{ "file": "typewriter_click.wav", "offsetSeconds": 0.1, "volume": 0.4 }],
+      "props": {
+        "title": "De Schönbrunn aux États généraux",
+        "accentColor": "#f5b942",
+        "milestones": [
+          { "year": "1770", "label": "Mariage à Versailles", "detail": "Alliance fragile Habsbourg-Bourbon" },
+          { "year": "1781", "label": "Yorktown", "detail": "Victoire militaire, ruine financière" },
+          { "year": "1786", "label": "Collier de diamants", "detail": "Rohan acquitté, la reine humiliée" },
+          { "year": "1789", "label": "États généraux", "detail": "Hiver glacial et crise du pain" }
+        ]
+      }
+    },
+    {
+      "id": "rousseau-contrat-social",
+      "type": "DocumentCutout",
+      "anchorPhrase": "Dans Du contrat social",
+      "startFrame": 33500,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "IDÉES RÉVOLUTIONNAIRES // 1762",
+        "title": "Jean-Jacques Rousseau et la souveraineté",
+        "subtitle": "Le pouvoir légitime passe du monarque au peuple"
+      },
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.06, "volume": 0.52 },
+        { "file": "marker_highlight.wav", "offsetSeconds": 0.9, "volume": 0.5 }
+      ],
+      "props": {
+        "publication": "DU CONTRAT SOCIAL // ROUSSEAU",
+        "dateLabel": "1762",
+        "headline": "La nation devient souveraine",
+        "bodyLines": [
+          "La souveraineté n'appartient pas au roi de droit divin.",
+          "Elle réside exclusivement dans la volonté générale du peuple.",
+          "Si le contrat est rompu, la nation a le droit de reprendre le pouvoir."
+        ],
+        "highlights": [
+          { "lineIndex": 1, "color": "yellow" },
+          { "lineIndex": 2, "color": "red" }
+        ],
+        "archivalImageSrc": "archival/rousseau-portrait.jpg"
+      }
+    },
+    {
+      "id": "robespierre-france-map",
+      "type": "MapScene",
+      "anchorPhrase": "À Arras une ville",
+      "startFrame": 35300,
+      "durationInFrames": 2100,
+      "lowerThird": {
+        "tag": "HIVER 1788-1789 // DISETTE",
+        "title": "D'Arras à Versailles : la France affamée",
+        "subtitle": "Orages de grêle, Seine gelée et pain à 80 % du salaire ouvrier"
+      },
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.58 }],
+      "props": {
+        "projection": "naturalEarth",
+        "fromCenter": [2.6, 49.4],
+        "toCenter": [2.35, 49.0],
+        "fromZoom": 2.6,
+        "toZoom": 3.5,
+        "highlightedCountries": ["France"],
+        "routes": [
+          { "id": "arras-versailles", "color": "#f5b942", "dashed": true, "points": [[2.78, 50.29], [2.35, 48.86], [2.12, 48.8]] }
+        ],
+        "pins": [
+          { "coordinates": [2.78, 50.29], "label": "Arras", "sublabel": "ROBESPIERRE ÉLU (1789)", "appearAtProgress": 0.1, "color": "#69b7ff" },
+          { "coordinates": [2.35, 48.86], "label": "Paris", "sublabel": "ÉMEUTES DU PAIN", "appearAtProgress": 0.45, "color": "#e05a47" },
+          { "coordinates": [2.12, 48.8], "label": "Versailles", "sublabel": "ÉTATS GÉNÉRAUX (MAI 1789)", "appearAtProgress": 0.75, "color": "#f5b942" }
+        ]
+      }
+    },
+    {
+      "id": "estates-general-bastille-outro",
+      "type": "TitleCard",
+      "anchorPhrase": "Le 5 mai 1789",
+      "startFrame": 37400,
+      "durationInFrames": 2400,
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.52 },
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.45, "volume": 0.36 }
+      ],
+      "props": {
+        "chapterNumber": "À SUIVRE // ÉPISODE III",
+        "eyebrow": "5 MAI - 14 JUILLET 1789",
+        "title": "La Prise de la Bastille",
+        "subtitle": "En six semaines, une réunion fiscale allait renverser un millénaire de monarchie absolue.",
+        "yearLabel": "1789",
+        "accentColor": "#e05a47",
+        "backgroundImage": "archival/bastille-paris.jpg"
+      }
+    }
+  ]
+}
