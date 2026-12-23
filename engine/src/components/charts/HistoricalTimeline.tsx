@@ -20,6 +20,30 @@ export const HistoricalTimeline: React.FC<HistoricalTimelineProps> = ({
   const frame = useCurrentFrame();
   const {fps, durationInFrames, width} = useVideoConfig();
 
+  const parsedMilestones = milestones.map((ms: any) => {
+    const rawYear = typeof ms.year === 'number' ? ms.year : Number.parseInt(String(ms.year), 10);
+    const safeYear = Number.isFinite(rawYear) ? rawYear : 0;
+    return {
+      ...ms,
+      year: safeYear,
+      yearDisplay: ms.yearDisplay || String(ms.year ?? safeYear),
+      title: ms.title || ms.label || '',
+      description: ms.description || ms.detail || '',
+    };
+  });
+  const years = parsedMilestones.map((m) => m.year).filter((y) => Number.isFinite(y));
+  const safeStartYear = Number.isFinite(Number(startYear))
+    ? Number(startYear)
+    : years.length
+      ? Math.min(...years) - 2
+      : 1700;
+  const safeEndYear = Number.isFinite(Number(endYear))
+    ? Number(endYear)
+    : years.length
+      ? Math.max(...years) + 2
+      : safeStartYear + 100;
+  const safeEraTitle = eraTitle || 'Timeline';
+
   const glideProgress = interpolate(
     frame,
     [10, Math.max(30, durationInFrames - 20)],
@@ -31,9 +55,9 @@ export const HistoricalTimeline: React.FC<HistoricalTimelineProps> = ({
     }
   );
 
-  const trackPixelSpan = Math.max(2200, milestones.length * 540);
+  const trackPixelSpan = Math.max(2200, parsedMilestones.length * 540);
   const cameraYear = Math.round(
-    interpolate(glideProgress, [0, 1], [startYear, endYear])
+    interpolate(glideProgress, [0, 1], [safeStartYear, safeEndYear])
   );
   const translateX = interpolate(
     glideProgress,
@@ -51,7 +75,7 @@ export const HistoricalTimeline: React.FC<HistoricalTimelineProps> = ({
   const formatYear = (yr: number) =>
     yr < 0 ? `${Math.abs(yr)} BCE` : `${yr} CE`;
 
-  const yearRange = Math.max(1, endYear - startYear);
+  const yearRange = Math.max(1, safeEndYear - safeStartYear);
 
   return (
     <AbsoluteFill
@@ -97,7 +121,7 @@ export const HistoricalTimeline: React.FC<HistoricalTimelineProps> = ({
               fontFamily: 'Georgia, "Times New Roman", serif',
             }}
           >
-            {eraTitle}
+            {safeEraTitle}
           </h2>
         </div>
 
@@ -152,7 +176,7 @@ export const HistoricalTimeline: React.FC<HistoricalTimelineProps> = ({
         {/* Minor Ruler Ticks */}
         {Array.from({length: 41}).map((_, idx) => {
           const x = (idx / 40) * trackPixelSpan;
-          const yr = Math.round(startYear + (idx / 40) * yearRange);
+          const yr = Math.round(safeStartYear + (idx / 40) * yearRange);
           const isMajor = idx % 5 === 0;
           return (
             <div
@@ -189,10 +213,10 @@ export const HistoricalTimeline: React.FC<HistoricalTimelineProps> = ({
         })}
 
         {/* Milestone Callout Cards */}
-        {milestones.map((ms, mIdx) => {
+        {parsedMilestones.map((ms, mIdx) => {
           const norm = Math.max(
             0,
-            Math.min(1, (ms.year - startYear) / yearRange)
+            Math.min(1, (ms.year - safeStartYear) / yearRange)
           );
           const x = norm * trackPixelSpan;
           const isTop = mIdx % 2 === 0;

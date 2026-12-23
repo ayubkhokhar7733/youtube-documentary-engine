@@ -179,6 +179,44 @@ function main() {
 
   console.log(`\n=== [2/7] Fetching & Verifying Archival Media (Zero Blank Frames) ===`);
   const sbInitial = JSON.parse(fs.readFileSync(storyboardPath, "utf8"));
+  // Fail-fast schema gate so mismatched props never crash 90 minutes into a render
+  const schemaErrors = [];
+  for (const scene of sbInitial.scenes || []) {
+    const p = scene.props || {};
+    if (scene.type === "HistoricalTimeline") {
+      if (!Number.isFinite(Number(p.startYear)) || !Number.isFinite(Number(p.endYear))) {
+        schemaErrors.push(`${scene.id} (HistoricalTimeline): startYear/endYear must be finite numbers`);
+      }
+      if (!p.eraTitle) {
+        schemaErrors.push(`${scene.id} (HistoricalTimeline): missing eraTitle`);
+      }
+      if (!Array.isArray(p.milestones) || p.milestones.length === 0) {
+        schemaErrors.push(`${scene.id} (HistoricalTimeline): milestones must be a non-empty array`);
+      } else {
+        for (const ms of p.milestones) {
+          if (typeof ms.year !== "number" || !ms.title) {
+            schemaErrors.push(`${scene.id} (HistoricalTimeline): milestone needs numeric year and title`);
+          }
+        }
+      }
+    } else if (scene.type === "DataChart") {
+      if (!Array.isArray(p.data) || p.data.some((d) => typeof d.value !== "number" || !d.label)) {
+        schemaErrors.push(`${scene.id} (DataChart): data[] items need label and numeric value`);
+      }
+    } else if (scene.type === "MapScene") {
+      if (!Array.isArray(p.fromCenter) || !Array.isArray(p.toCenter)) {
+        schemaErrors.push(`${scene.id} (MapScene): fromCenter/toCenter [lon, lat] required`);
+      }
+    } else if (scene.type === "DocumentCutout") {
+      if (!Array.isArray(p.bodyLines) || !p.headline) {
+        schemaErrors.push(`${scene.id} (DocumentCutout): headline and bodyLines[] required`);
+      }
+    }
+  }
+  if (schemaErrors.length > 0) {
+    throw new Error(`[SchemaGate] Invalid storyboard props:\n  - ${schemaErrors.join("\n  - ")}`);
+  }
+  console.log(`[SchemaGate] Verified props across ${(sbInitial.scenes || []).length} storyboard scenes.`);
   const fetcherScript = path.join(ROOT_DIR, "pipeline", "archival", "fetch_wikimedia.py");
   const verifyImageOk = (filePath) => {
     if (!fs.existsSync(filePath)) return false;

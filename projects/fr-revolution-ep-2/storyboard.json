@@ -359,11 +359,11 @@
       },
       "sfx": [{ "file": "typewriter_click.wav", "offsetSeconds": 0.15, "volume": 0.42 }],
       "props": {
+        "mode": "bar",
         "title": "Budget royal français à la veille de 1789",
         "subtitle": "Part estimée des dépenses annuelles de l'État (en %)",
         "unit": "%",
-        "sourceLabel": "ESTIMATION HISTORIQUE // FINANCES 1788",
-        "accentColor": "#e05a47",
+        "sourceNote": "ESTIMATION HISTORIQUE // FINANCES 1788",
         "data": [
           { "label": "Service de la dette", "value": 51, "color": "#e05a47" },
           { "label": "Armée et marine", "value": 26, "color": "#f5b942" },
@@ -515,13 +515,15 @@
       },
       "sfx": [{ "file": "typewriter_click.wav", "offsetSeconds": 0.1, "volume": 0.4 }],
       "props": {
-        "title": "De Schönbrunn aux États généraux",
+        "eraTitle": "De Schönbrunn aux États généraux (1770 - 1789)",
+        "startYear": 1768,
+        "endYear": 1791,
         "accentColor": "#f5b942",
         "milestones": [
-          { "year": "1770", "label": "Mariage à Versailles", "detail": "Alliance fragile Habsbourg-Bourbon" },
-          { "year": "1781", "label": "Yorktown", "detail": "Victoire militaire, ruine financière" },
-          { "year": "1786", "label": "Collier de diamants", "detail": "Rohan acquitté, la reine humiliée" },
-          { "year": "1789", "label": "États généraux", "detail": "Hiver glacial et crise du pain" }
+          { "year": 1770, "yearDisplay": "AVRIL 1770", "title": "Mariage à Versailles", "description": "Alliance fragile Habsbourg-Bourbon.", "highlight": true },
+          { "year": 1781, "yearDisplay": "OCT. 1781", "title": "Yorktown", "description": "Victoire militaire, ruine financière.", "highlight": true },
+          { "year": 1786, "yearDisplay": "MAI 1786", "title": "Collier de diamants", "description": "Rohan acquitté, la reine humiliée." },
+          { "year": 1789, "yearDisplay": "MAI 1789", "title": "États généraux", "description": "Hiver glacial et crise du pain.", "highlight": true }
         ]
       }
     },
