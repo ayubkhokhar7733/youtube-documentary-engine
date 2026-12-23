@@ -1,0 +1,523 @@
+{
+  "slug": "fr-revolution-ep-3",
+  "title": "La Prise de la Bastille : Comment Paris a renversé le roi",
+  "language": "fr",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "-6%",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "showCaptions": true,
+  "archivalAssets": [
+    { "name": "storming-of-the-bastille", "query": "Storming of the Bastille" },
+    { "name": "estates-general-hall", "query": "Ouverture des États généraux à Versailles, 5 mai 1789" },
+    { "name": "emmanuel-joseph-sieyes", "query": "Emmanuel Joseph Sieyès" },
+    { "name": "tennis-court-oath", "query": "Tennis Court Oath" },
+    { "name": "honore-gabriel-mirabeau", "query": "Honoré Gabriel Riqueti, comte de Mirabeau" },
+    { "name": "jacques-necker", "query": "Jacques Necker" },
+    { "name": "palais-royal-paris", "query": "Palais-Royal" },
+    { "name": "camille-desmoulins", "query": "Camille Desmoulins" },
+    { "name": "hotel-des-invalides", "query": "Les Invalides" },
+    { "name": "bastille-paris", "query": "Bastille" },
+    { "name": "bernard-rene-delaunay", "query": "Bernard-René Jourdan de Launay" },
+    { "name": "louis-xvi-portrait", "query": "Louis XVI" },
+    { "name": "jean-sylvain-bailly", "query": "Jean Sylvain Bailly" },
+    { "name": "marquis-de-lafayette", "query": "Gilbert du Motier, Marquis de Lafayette" },
+    { "name": "great-fear-1789", "query": "Great Fear" },
+    { "name": "declaration-rights-man-1789", "query": "Declaration of the Rights of Man and of the Citizen" },
+    { "name": "versailles-palace", "query": "Palace of Versailles" }
+  ],
+  "scenes": [
+    {
+      "id": "ep3-hook-title",
+      "type": "TitleCard",
+      "startFrame": 0,
+      "durationInFrames": 1500,
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.52 },
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.4, "volume": 0.36 }
+      ],
+      "props": {
+        "chapterNumber": "ÉPISODE III // RÉVOLUTION FRANÇAISE",
+        "eyebrow": "L'ATLAS DE L'HISTOIRE",
+        "title": "La Prise de la Bastille",
+        "subtitle": "En dix semaines, une réunion fiscale a basculé dans la chute de la monarchie absolue.",
+        "yearLabel": "MAI - AOÛT 1789",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/storming-of-the-bastille.jpg"
+      }
+    },
+    {
+      "id": "estates-general-opening",
+      "type": "KenBurns",
+      "anchorPhrase": "Le 5 mai 1789",
+      "startFrame": 1500,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "5 MAI 1789 // VERSAILLES",
+        "title": "L'ouverture des États généraux",
+        "subtitle": "1 200 députés réunis pour la première fois depuis 175 ans"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/estates-general-hall.jpg",
+        "caption": "Dans la salle des Menus-Plaisirs, le tiers état est relégué en noir par la porte latérale.",
+        "archiveSource": "GRAVURE D'ÉPOQUE // VILLE DE PARIS",
+        "year": "1789",
+        "startScale": 1.04,
+        "endScale": 1.18,
+        "startX": -14,
+        "endX": 14,
+        "startY": -4,
+        "endY": 6,
+        "tiltDegrees": 1.4
+      }
+    },
+    {
+      "id": "three-orders-chart",
+      "type": "DataChart",
+      "anchorPhrase": "Derrière ce théâtre de",
+      "startFrame": 3300,
+      "durationInFrames": 1600,
+      "lowerThird": {
+        "tag": "SYSTÈME DES TROIS ORDRES // 1789",
+        "title": "Le déséquilibre du vote par ordre",
+        "subtitle": "97 % de la population bloquée à une voix contre deux"
+      },
+      "sfx": [{ "file": "typewriter_click.wav", "offsetSeconds": 0.12, "volume": 0.42 }],
+      "props": {
+        "mode": "bar",
+        "title": "La population française par ordre (1789)",
+        "subtitle": "Répartition démographique approximative contre 1 voix chacun",
+        "unit": "%",
+        "sourceNote": "ESTIMATION HISTORIQUE // FRANCE 1789",
+        "data": [
+          { "label": "Tiers état (1 voix)", "value": 97, "color": "#f5b942" },
+          { "label": "Noblesse (1 voix)", "value": 2, "color": "#e05a47" },
+          { "label": "Clergé (1 voix)", "value": 1, "color": "#69b7ff" }
+        ]
+      }
+    },
+    {
+      "id": "sieyes-pamphlet-cutout",
+      "type": "DocumentCutout",
+      "anchorPhrase": "Pendant plus d'un mois",
+      "startFrame": 4900,
+      "durationInFrames": 1700,
+      "lowerThird": {
+        "tag": "JANVIER 1789 // PAMPHLET EXPLOSIF",
+        "title": "L'abbé Emmanuel-Joseph Sieyès",
+        "subtitle": "Le texte fondateur qui pousse le tiers état à se proclamer Assemblée nationale"
+      },
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.06, "volume": 0.52 },
+        { "file": "marker_highlight.wav", "offsetSeconds": 0.9, "volume": 0.5 }
+      ],
+      "props": {
+        "publication": "QU'EST-CE QUE LE TIERS ÉTAT ?",
+        "dateLabel": "JANVIER 1789",
+        "headline": "La nation contre les privilèges",
+        "bodyLines": [
+          "1. Qu'est-ce que le tiers état ? Tout.",
+          "2. Qu'a-t-il été jusqu'à présent dans l'ordre politique ? Rien.",
+          "3. Que demande-t-il ? À devenir quelque chose."
+        ],
+        "highlights": [
+          { "lineIndex": 0, "color": "yellow" },
+          { "lineIndex": 2, "color": "red" }
+        ],
+        "archivalImageSrc": "archival/emmanuel-joseph-sieyes.jpg"
+      }
+    },
+    {
+      "id": "tennis-court-oath-scene",
+      "type": "KenBurns",
+      "anchorPhrase": "Le 17 juin 1789",
+      "startFrame": 6600,
+      "durationInFrames": 1900,
+      "lowerThird": {
+        "tag": "20 JUIN 1789 // VERSAILLES",
+        "title": "Le Serment du Jeu de paume",
+        "subtitle": "Les députés jurent de ne pas se séparer avant d'écrire une constitution"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/tennis-court-oath.jpg",
+        "caption": "Présidé par Jean Sylvain Bailly, le tiers état rompt définitivement avec l'absolutisme.",
+        "archiveSource": "JACQUES-LOUIS DAVID // WIKIPEDIA",
+        "year": "1789",
+        "startScale": 1.04,
+        "endScale": 1.18,
+        "startX": 14,
+        "endX": -14,
+        "startY": -4,
+        "endY": 6,
+        "tiltDegrees": -1.4
+      }
+    },
+    {
+      "id": "mirabeau-defiance-scene",
+      "type": "KenBurns",
+      "anchorPhrase": "Trois jours plus tard",
+      "startFrame": 8500,
+      "durationInFrames": 1700,
+      "lowerThird": {
+        "tag": "23 JUIN 1789 // SÉANCE ROYALE",
+        "title": "La réplique du comte de Mirabeau",
+        "subtitle": "La parole sacrée du roi échoue pour la première fois devant l'Assemblée"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/honore-gabriel-mirabeau.jpg",
+        "caption": "Nous sommes ici par la volonté du peuple, nous n'en sortirons que par la force des baïonnettes.",
+        "archiveSource": "PORTRAIT JOSEPH BOZE // WIKIPEDIA",
+        "year": "1789",
+        "startScale": 1.08,
+        "endScale": 1.22,
+        "startX": -10,
+        "endX": 10,
+        "startY": -6,
+        "endY": 4,
+        "tiltDegrees": 1.5
+      }
+    },
+    {
+      "id": "paris-troops-map",
+      "type": "MapScene",
+      "anchorPhrase": "À la fin du mois de juin",
+      "startFrame": 10200,
+      "durationInFrames": 1800,
+      "lowerThird": {
+        "tag": "JUILLET 1789 // ÉTAU MILITAIRE",
+        "title": "20 000 soldats autour de Paris",
+        "subtitle": "Régiments étrangers concentrés entre Versailles, Sèvres et la capitale"
+      },
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.08, "volume": 0.58 }],
+      "props": {
+        "projection": "naturalEarth",
+        "fromCenter": [2.25, 48.83],
+        "toCenter": [2.35, 48.86],
+        "fromZoom": 3.0,
+        "toZoom": 3.8,
+        "highlightedCountries": ["France"],
+        "routes": [
+          { "id": "versailles-paris", "color": "#e05a47", "dashed": true, "points": [[2.12, 48.8], [2.35, 48.86]] }
+        ],
+        "pins": [
+          { "coordinates": [2.12, 48.8], "label": "Versailles", "sublabel": "TROUPES ROYALES", "appearAtProgress": 0.1, "color": "#e05a47" },
+          { "coordinates": [2.35, 48.86], "label": "Paris", "sublabel": "CAPITALE EN ÉBULLITION", "appearAtProgress": 0.5, "color": "#f5b942" }
+        ]
+      }
+    },
+    {
+      "id": "necker-dismissal-scene",
+      "type": "KenBurns",
+      "anchorPhrase": "Le 11 juillet 1789",
+      "startFrame": 12000,
+      "durationInFrames": 1400,
+      "lowerThird": {
+        "tag": "11 JUILLET 1789 // L'ÉTINCELLE",
+        "title": "Le renvoi brutal de Jacques Necker",
+        "subtitle": "Le seul ministre encore populaire à Paris est congédié par la cour"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.48 }],
+      "props": {
+        "imageSrc": "archival/jacques-necker.jpg",
+        "caption": "La nouvelle atteint Paris le 12 juillet et déclenche immédiatement la révolte.",
+        "archiveSource": "PORTRAIT DUPLESSIS // WIKIPEDIA",
+        "year": "1789",
+        "startScale": 1.1,
+        "endScale": 1.24,
+        "startX": 10,
+        "endX": -10,
+        "startY": -4,
+        "endY": 6,
+        "tiltDegrees": -1.3
+      }
+    },
+    {
+      "id": "palais-royal-scene",
+      "type": "KenBurns",
+      "anchorPhrase": "Propriété du duc d'Orléans",
+      "startFrame": 13400,
+      "durationInFrames": 1500,
+      "lowerThird": {
+        "tag": "12 JUILLET 1789 // FOYER D'ÉMEUTE",
+        "title": "Le Palais-Royal",
+        "subtitle": "Cafés politiques et librairies clandestines hors d'atteinte de la police"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.48 }],
+      "props": {
+        "imageSrc": "archival/palais-royal-paris.jpg",
+        "caption": "Des milliers de Parisiens s'y rassemblent chaque jour pour débattre et s'organiser.",
+        "archiveSource": "ARCHIVE MONUMENTALE // WIKIPEDIA",
+        "year": "1789",
+        "startScale": 1.04,
+        "endScale": 1.18,
+        "startX": -14,
+        "endX": 14,
+        "startY": 2,
+        "endY": -4,
+        "tiltDegrees": 1.2
+      }
+    },
+    {
+      "id": "desmoulins-call-scene",
+      "type": "KenBurns",
+      "anchorPhrase": "En ce dimanche après-midi",
+      "startFrame": 14900,
+      "durationInFrames": 1700,
+      "lowerThird": {
+        "tag": "12 JUILLET 1789 // CAFÉ DE FOY",
+        "title": "Camille Desmoulins lance l'appel aux armes",
+        "subtitle": "Des feuilles vertes comme premier signe de ralliement révolutionnaire"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/camille-desmoulins.jpg",
+        "caption": "Aux armes ! Les régiments étrangers vont entrer cette nuit dans Paris.",
+        "archiveSource": "PORTRAIT D'ÉPOQUE // WIKIPEDIA",
+        "year": "1789",
+        "startScale": 1.06,
+        "endScale": 1.2,
+        "startX": -10,
+        "endX": 10,
+        "startY": -6,
+        "endY": 6,
+        "tiltDegrees": -1.4
+      }
+    },
+    {
+      "id": "invalides-raid-scene",
+      "type": "KenBurns",
+      "anchorPhrase": "À l'aube du mardi",
+      "startFrame": 16600,
+      "durationInFrames": 1700,
+      "lowerThird": {
+        "tag": "14 JUILLET 1789 // 7H00",
+        "title": "La prise des fusils aux Invalides",
+        "subtitle": "30 000 fusils saisis, mais pas assez de poudre noire"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/hotel-des-invalides.jpg",
+        "caption": "Sous les yeux de l'armée royale immobile au Champ-de-Mars, la foule arme la capitale.",
+        "archiveSource": "ARCHIVE MONUMENTALE // WIKIPEDIA",
+        "year": "1789",
+        "startScale": 1.04,
+        "endScale": 1.18,
+        "startX": 14,
+        "endX": -14,
+        "startY": -6,
+        "endY": 6,
+        "tiltDegrees": 1.4
+      }
+    },
+    {
+      "id": "bastille-symbol-scene",
+      "type": "KenBurns",
+      "anchorPhrase": "En 1789 la Bastille",
+      "startFrame": 18300,
+      "durationInFrames": 1500,
+      "lowerThird": {
+        "tag": "FAUBOURG SAINT-ANTOINE // 1789",
+        "title": "La forteresse de la Bastille",
+        "subtitle": "250 barils de poudre et un symbole séculaire d'arbitraire royal"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/bastille-paris.jpg",
+        "caption": "Murs de trois mètres d'épaisseur, fossés de vingt-cinq mètres et sept prisonniers oubliés.",
+        "archiveSource": "ARCHIVE HISTORIQUE // WIKIPEDIA",
+        "year": "1789",
+        "startScale": 1.04,
+        "endScale": 1.18,
+        "startX": -12,
+        "endX": 12,
+        "startY": -4,
+        "endY": 6,
+        "tiltDegrees": -1.3
+      }
+    },
+    {
+      "id": "delaunay-siege-scene",
+      "type": "KenBurns",
+      "anchorPhrase": "La forteresse est commandée",
+      "startFrame": 19800,
+      "durationInFrames": 2100,
+      "lowerThird": {
+        "tag": "14 JUILLET 1789 // 13H30 - 17H00",
+        "title": "Le marquis de Launay et le siège",
+        "subtitle": "82 invalides et 32 suisses face à la foule et aux Gardes-françaises"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.52 }],
+      "props": {
+        "imageSrc": "archival/bernard-rene-delaunay.jpg",
+        "caption": "Sans eau ni renforts de Versailles, le gouverneur capitule à 17 heures.",
+        "archiveSource": "PORTRAIT D'ÉPOQUE // WIKIPEDIA",
+        "year": "1789",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": 12,
+        "endX": -12,
+        "startY": -6,
+        "endY": 6,
+        "tiltDegrees": 1.5
+      }
+    },
+    {
+      "id": "palloy-key-scene",
+      "type": "KenBurns",
+      "anchorPhrase": "Le soir même un",
+      "startFrame": 21900,
+      "durationInFrames": 1600,
+      "lowerThird": {
+        "tag": "1789 - 1790 // DEUX RÉVOLUTIONS",
+        "title": "La chute et la clé envoyée à Washington",
+        "subtitle": "Démolie pierre par pierre par Palloy, sa clé repose à Mount Vernon"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/marquis-de-lafayette.jpg",
+        "caption": "La Fayette envoie la clé de la Bastille à George Washington en signe de fraternité.",
+        "archiveSource": "PORTRAIT OFFICIEL // WIKIPEDIA",
+        "year": "1790",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": -12,
+        "endX": 12,
+        "startY": -6,
+        "endY": 6,
+        "tiltDegrees": -1.4
+      }
+    },
+    {
+      "id": "louis-xvi-bailly-scene",
+      "type": "KenBurns",
+      "anchorPhrase": "À dix-neuf kilomètres de",
+      "startFrame": 23500,
+      "durationInFrames": 1900,
+      "lowerThird": {
+        "tag": "17 JUILLET 1789 // HÔTEL DE VILLE",
+        "title": "La cocarde tricolore sur le chapeau du roi",
+        "subtitle": "Jean Sylvain Bailly accueille Louis XVI à Paris en vaincu"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/jean-sylvain-bailly.jpg",
+        "caption": "Trois jours après avoir écrit « Rien » dans son journal, le roi reconnaît la Révolution.",
+        "archiveSource": "PORTRAIT D'ÉPOQUE // WIKIPEDIA",
+        "year": "1789",
+        "startScale": 1.04,
+        "endScale": 1.2,
+        "startX": -10,
+        "endX": 10,
+        "startY": -6,
+        "endY": 6,
+        "tiltDegrees": 1.4
+      }
+    },
+    {
+      "id": "great-fear-scene",
+      "type": "KenBurns",
+      "anchorPhrase": "Mais la chute de",
+      "startFrame": 25400,
+      "durationInFrames": 1900,
+      "lowerThird": {
+        "tag": "FIN JUILLET 1789 // CAMPAGNES",
+        "title": "La Grande Peur embrase les provinces",
+        "subtitle": "Châteaux assaillis et registres féodaux brûlés en trois semaines"
+      },
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.06, "volume": 0.5 }],
+      "props": {
+        "imageSrc": "archival/great-fear-1789.jpg",
+        "caption": "En trois semaines, l'ordre féodal vieux de dix siècles s'effondre dans les flammes.",
+        "archiveSource": "GRAVURE HISTORIQUE // WIKIPEDIA",
+        "year": "1789",
+        "startScale": 1.04,
+        "endScale": 1.18,
+        "startX": 12,
+        "endX": -12,
+        "startY": -4,
+        "endY": 6,
+        "tiltDegrees": -1.3
+      }
+    },
+    {
+      "id": "summer-1789-timeline",
+      "type": "HistoricalTimeline",
+      "anchorPhrase": "À Versailles l'Assemblée nationale",
+      "startFrame": 27300,
+      "durationInFrames": 1500,
+      "lowerThird": {
+        "tag": "MAI - AOÛT 1789 // CHRONOLOGIE",
+        "title": "Les dix semaines qui ont tout renversé",
+        "subtitle": "Des États généraux à la fin des privilèges féodaux"
+      },
+      "sfx": [{ "file": "typewriter_click.wav", "offsetSeconds": 0.1, "volume": 0.4 }],
+      "props": {
+        "eraTitle": "L'été 1789 : la fin de l'Ancien Régime",
+        "startYear": 1789,
+        "endYear": 1790,
+        "accentColor": "#f5b942",
+        "milestones": [
+          { "year": 1789.1, "yearDisplay": "5 MAI 1789", "title": "États généraux", "description": "Ouverture à Versailles dans la division.", "highlight": true },
+          { "year": 1789.37, "yearDisplay": "20 JUIN 1789", "title": "Jeu de paume", "description": "Serment d'écrire une constitution." },
+          { "year": 1789.64, "yearDisplay": "14 JUIL. 1789", "title": "La Bastille", "description": "Chute de la forteresse parisienne.", "highlight": true },
+          { "year": 1789.9, "yearDisplay": "26 AOÛT 1789", "title": "Droits de l'homme", "description": "Fin de l'absolutisme de droit divin.", "highlight": true }
+        ]
+      }
+    },
+    {
+      "id": "declaration-rights-cutout",
+      "type": "DocumentCutout",
+      "anchorPhrase": "Trois semaines plus tard",
+      "startFrame": 28800,
+      "durationInFrames": 1700,
+      "lowerThird": {
+        "tag": "26 AOÛT 1789 // TEXTE UNIVERSEL",
+        "title": "Déclaration des droits de l'homme",
+        "subtitle": "La loi devient l'expression de la volonté générale"
+      },
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.06, "volume": 0.52 },
+        { "file": "marker_highlight.wav", "offsetSeconds": 0.9, "volume": 0.5 }
+      ],
+      "props": {
+        "publication": "ASSEMBLÉE NATIONALE // 26 AOÛT 1789",
+        "dateLabel": "1789",
+        "headline": "Article premier",
+        "bodyLines": [
+          "Les hommes naissent et demeurent libres et égaux en droits.",
+          "Le principe de toute souveraineté réside essentiellement dans la nation.",
+          "La loi est l'expression de la volonté générale."
+        ],
+        "highlights": [
+          { "lineIndex": 0, "color": "yellow" },
+          { "lineIndex": 1, "color": "red" }
+        ],
+        "archivalImageSrc": "archival/declaration-rights-man-1789.jpg"
+      }
+    },
+    {
+      "id": "october-march-cliffhanger",
+      "type": "TitleCard",
+      "anchorPhrase": "À la fin du mois d'août",
+      "startFrame": 30500,
+      "durationInFrames": 2400,
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.52 },
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.45, "volume": 0.36 }
+      ],
+      "props": {
+        "chapterNumber": "À SUIVRE // ÉPISODE IV",
+        "eyebrow": "5 - 6 OCTOBRE 1789",
+        "title": "La Marche des Femmes sur Versailles",
+        "subtitle": "Comment la faim et la colère de Paris ont arraché le roi à son château pour toujours.",
+        "yearLabel": "OCTOBRE 1789",
+        "accentColor": "#e05a47",
+        "backgroundImage": "archival/versailles-palace.jpg"
+      }
+    }
+  ]
+}
