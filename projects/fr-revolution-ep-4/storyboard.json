@@ -1,0 +1,248 @@
+{
+  "title": "La Marche des Femmes sur Versailles : Le jour où Paris a capturé le roi",
+  "subtitle": "Épisode 4 : La Révolution française (1789-1791)",
+  "language": "fr",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "-6%",
+  "pitch": "-2Hz",
+  "scenes": [
+    {
+      "id": "hook-title",
+      "type": "TitleCard",
+      "anchorPhrase": "À l'aube du lundi 5 octobre 1789",
+      "archivalAsset": "womens-march-versailles.jpg",
+      "title": "5 OCTOBRE 1789",
+      "subtitle": "LA MARCHE DES FEMMES SUR VERSAILLES",
+      "sfx": "drum"
+    },
+    {
+      "id": "hook-map-march",
+      "type": "MapScene",
+      "anchorPhrase": "En quelques heures, près de sept mille femmes",
+      "title": "DE PARIS À VERSAILLES (19 KM)",
+      "fromCenter": [2.3522, 48.8566],
+      "toCenter": [2.1204, 48.8049],
+      "zoom": 10.5,
+      "markers": [
+        { "name": "Paris (Hôtel de Ville)", "coordinates": [2.3522, 48.8566] },
+        { "name": "Versailles", "coordinates": [2.1204, 48.8049] }
+      ],
+      "routes": [
+        { "from": [2.3522, 48.8566], "to": [2.1204, 48.8049], "label": "19 km sous la pluie" }
+      ],
+      "sfx": "swoosh"
+    },
+    {
+      "id": "hook-versailles-exit",
+      "type": "KenBurns",
+      "anchorPhrase": "Le lendemain soir, le roi Louis XVI",
+      "archivalAsset": "versailles-palace.jpg",
+      "caption": "Versailles : la dernière nuit de la monarchie absolue",
+      "sfx": "ambient"
+    },
+    {
+      "id": "act1-bread-crisis",
+      "type": "DataChart",
+      "anchorPhrase": "Pour comprendre la colère qui explose",
+      "mode": "bar",
+      "title": "Part du pain dans le budget d'un ouvrier parisien (1789)",
+      "data": [
+        { "label": "Année normale (1787)", "value": 35 },
+        { "label": "Hiver glacial (1788)", "value": 58 },
+        { "label": "Crise d'octobre 1789", "value": 80 }
+      ],
+      "unit": "%",
+      "sourceNote": "Archives municipales de Paris, mercuriales des grains 1787-1789",
+      "sfx": "tick"
+    },
+    {
+      "id": "act1-louis-refusal",
+      "type": "KenBurns",
+      "anchorPhrase": "Pendant que Paris compte chaque livre de pain noir",
+      "archivalAsset": "louis-xvi-portrait.jpg",
+      "caption": "Louis XVI refuse de sanctionner les décrets du 4 août",
+      "sfx": "ambient"
+    },
+    {
+      "id": "act1-marat-press",
+      "type": "KenBurns",
+      "anchorPhrase": "À ce blocage politique s'ajoute une inquiétude",
+      "archivalAsset": "jean-paul-marat.jpg",
+      "caption": "Jean-Paul Marat, rédacteur de L'Ami du peuple",
+      "sfx": "swoosh"
+    },
+    {
+      "id": "act1-banquet-document",
+      "type": "DocumentCutout",
+      "anchorPhrase": "Ce soir-là, dans la grande salle de l'Opéra royal",
+      "headline": "L'AFFAIRE DU BANQUET DES GARDES",
+      "date": "1er OCTOBRE 1789 — VERSAILLES",
+      "bodyLines": [
+        "Les officiers des gardes du corps reçoivent le régiment de Flandre.",
+        "La rumeur accuse la cour d'avoir piétiné la cocarde tricolore.",
+        "Paris crie à la trahison pendant que les boulangeries ferment."
+      ],
+      "sfx": "stamp"
+    },
+    {
+      "id": "act2-hotel-de-ville",
+      "type": "KenBurns",
+      "anchorPhrase": "Le lundi 5 octobre 1789 au matin",
+      "archivalAsset": "hotel-de-ville-paris.jpg",
+      "caption": "L'Hôtel de Ville de Paris, point de départ de l'insurrection",
+      "sfx": "drum"
+    },
+    {
+      "id": "act2-maillard",
+      "type": "KenBurns",
+      "anchorPhrase": "Face à cette marée humaine prête à tout",
+      "archivalAsset": "stanislas-maillard.jpg",
+      "caption": "Stanislas-Marie Maillard prend la tête du cortège",
+      "sfx": "ambient"
+    },
+    {
+      "id": "act2-march-rain",
+      "type": "KenBurns",
+      "anchorPhrase": "Vers midi, une colonne immense de six à sept mille",
+      "archivalAsset": "womens-march-versailles.jpg",
+      "caption": "« Nous ramenons le boulanger, la boulangère et le petit mitron »",
+      "sfx": "ambient"
+    },
+    {
+      "id": "act2-lafayette",
+      "type": "KenBurns",
+      "anchorPhrase": "Quelques heures plus tard, à Paris",
+      "archivalAsset": "marquis-de-lafayette.jpg",
+      "caption": "Le marquis de La Fayette, contraint de suivre ses 20 000 hommes",
+      "sfx": "swoosh"
+    },
+    {
+      "id": "act3-assembly",
+      "type": "KenBurns",
+      "anchorPhrase": "En fin d'après-midi, vers seize heures",
+      "archivalAsset": "estates-general-hall.jpg",
+      "caption": "Les manifestantes envahissent la salle de l'Assemblée nationale",
+      "sfx": "ambient"
+    },
+    {
+      "id": "act3-versailles-gates",
+      "type": "KenBurns",
+      "anchorPhrase": "Mais à l'extérieur, sous la pluie qui continue",
+      "archivalAsset": "chateau-versailles-facade.jpg",
+      "caption": "La tension monte devant les grilles du château de Versailles",
+      "sfx": "drum"
+    },
+    {
+      "id": "act4-dawn-breach",
+      "type": "TitleCard",
+      "anchorPhrase": "À l'aube du mardi 6 octobre 1789",
+      "archivalAsset": "hall-of-mirrors.jpg",
+      "title": "6 OCTOBRE 1789 — 6H00",
+      "subtitle": "L'INVASION DU CHÂTEAU",
+      "sfx": "drum"
+    },
+    {
+      "id": "act4-marie-antoinette",
+      "type": "KenBurns",
+      "anchorPhrase": "Marie-Antoinette a tout juste le temps",
+      "archivalAsset": "marie-antoinette-portrait.jpg",
+      "caption": "Marie-Antoinette s'enfuit par le passage de l'Oeil-de-Boeuf",
+      "sfx": "swoosh"
+    },
+    {
+      "id": "act4-balcony",
+      "type": "KenBurns",
+      "anchorPhrase": "Vers huit heures du matin, Louis XVI paraît",
+      "archivalAsset": "versailles-palace.jpg",
+      "caption": "Le balcon de la cour de Marbre : « Vive la reine ! »",
+      "sfx": "ambient"
+    },
+    {
+      "id": "act5-tuileries",
+      "type": "KenBurns",
+      "anchorPhrase": "Le trajet de dix-neuf kilomètres dure près de six heures",
+      "archivalAsset": "tuileries-palace.jpg",
+      "caption": "Le palais des Tuileries, nouvelle prison dorée de la famille royale",
+      "sfx": "ambient"
+    },
+    {
+      "id": "act5-timeline-reforms",
+      "type": "HistoricalTimeline",
+      "anchorPhrase": "L'ordre politique bascule lui aussi",
+      "eraTitle": "DE VERSAILLES À VARENNES",
+      "startYear": 1789,
+      "endYear": 1791,
+      "milestones": [
+        {
+          "year": 1789,
+          "yearDisplay": "OCT. 1789",
+          "title": "Installation aux Tuileries",
+          "description": "Le roi et l'Assemblée siègent désormais sous la surveillance de Paris."
+        },
+        {
+          "year": 1790,
+          "yearDisplay": "JUIL. 1790",
+          "title": "Constitution civile du clergé",
+          "description": "Les prêtres doivent prêter serment à la nation, divisant le pays."
+        },
+        {
+          "year": 1791,
+          "yearDisplay": "JUIN 1791",
+          "title": "La fuite de Varennes",
+          "description": "Louis XVI tente de fuir vers l'est et est arrêté près de la frontière."
+        }
+      ],
+      "sfx": "tick"
+    },
+    {
+      "id": "act5-olympe-robespierre",
+      "type": "KenBurns",
+      "anchorPhrase": "Dans ce climat de plus en plus tendu",
+      "archivalAsset": "olympe-de-gouges.jpg",
+      "caption": "Olympe de Gouges rédige la Déclaration des droits de la femme",
+      "sfx": "ambient"
+    },
+    {
+      "id": "act5-robespierre",
+      "type": "KenBurns",
+      "anchorPhrase": "Dans les journaux, Marat dénonce sans relâche",
+      "archivalAsset": "robespierre-portrait.jpg",
+      "caption": "Maximilien Robespierre s'impose à l'Assemblée",
+      "sfx": "ambient"
+    },
+    {
+      "id": "act6-varennes-map",
+      "type": "MapScene",
+      "anchorPhrase": "Vingt mois exactement après avoir été arraché",
+      "title": "LA FUITE DE VARENNES (JUIN 1791)",
+      "fromCenter": [2.3522, 48.8566],
+      "toCenter": [5.0339, 49.2275],
+      "zoom": 7.5,
+      "markers": [
+        { "name": "Paris (Tuileries)", "coordinates": [2.3522, 48.8566] },
+        { "name": "Varennes-en-Argonne", "coordinates": [5.0339, 49.2275] }
+      ],
+      "routes": [
+        { "from": [2.3522, 48.8566], "to": [5.0339, 49.2275], "label": "Nuit du 20-21 juin 1791" }
+      ],
+      "sfx": "swoosh"
+    },
+    {
+      "id": "act6-varennes-arrest",
+      "type": "KenBurns",
+      "anchorPhrase": "Ce sera la fuite de Varennes",
+      "archivalAsset": "flight-to-varennes.jpg",
+      "caption": "L'arrestation de la famille royale à Varennes-en-Argonne",
+      "sfx": "drum"
+    },
+    {
+      "id": "outro-ep5",
+      "type": "TitleCard",
+      "anchorPhrase": "Comment la fuite de Varennes a-t-elle conduit",
+      "archivalAsset": "robespierre-portrait.jpg",
+      "title": "À SUIVRE : ÉPISODE 5",
+      "subtitle": "LA RÉPUBLIQUE, LA GUILLOTINE ET LA TERREUR",
+      "sfx": "drum"
+    }
+  ]
+}
