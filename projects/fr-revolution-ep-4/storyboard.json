@@ -11,25 +11,29 @@
       "type": "TitleCard",
       "anchorPhrase": "À l'aube du lundi 5 octobre 1789",
       "archivalAsset": "womens-march-versailles.jpg",
-      "title": "5 OCTOBRE 1789",
-      "subtitle": "LA MARCHE DES FEMMES SUR VERSAILLES",
+      "props": {
+        "title": "5 OCTOBRE 1789",
+        "subtitle": "LA MARCHE DES FEMMES SUR VERSAILLES"
+      },
       "sfx": "drum"
     },
     {
       "id": "hook-map-march",
       "type": "MapScene",
       "anchorPhrase": "En quelques heures, près de sept mille femmes",
-      "title": "DE PARIS À VERSAILLES (19 KM)",
-      "fromCenter": [2.3522, 48.8566],
-      "toCenter": [2.1204, 48.8049],
-      "zoom": 10.5,
-      "markers": [
-        { "name": "Paris (Hôtel de Ville)", "coordinates": [2.3522, 48.8566] },
-        { "name": "Versailles", "coordinates": [2.1204, 48.8049] }
-      ],
-      "routes": [
-        { "from": [2.3522, 48.8566], "to": [2.1204, 48.8049], "label": "19 km sous la pluie" }
-      ],
+      "props": {
+        "title": "DE PARIS À VERSAILLES (19 KM)",
+        "fromCenter": [2.3522, 48.8566],
+        "toCenter": [2.1204, 48.8049],
+        "zoom": 10.5,
+        "markers": [
+          { "name": "Paris (Hôtel de Ville)", "coordinates": [2.3522, 48.8566] },
+          { "name": "Versailles", "coordinates": [2.1204, 48.8049] }
+        ],
+        "routes": [
+          { "from": [2.3522, 48.8566], "to": [2.1204, 48.8049], "label": "19 km sous la pluie" }
+        ]
+      },
       "sfx": "swoosh"
     },
     {
@@ -44,15 +48,17 @@
       "id": "act1-bread-crisis",
       "type": "DataChart",
       "anchorPhrase": "Pour comprendre la colère qui explose",
-      "mode": "bar",
-      "title": "Part du pain dans le budget d'un ouvrier parisien (1789)",
-      "data": [
-        { "label": "Année normale (1787)", "value": 35 },
-        { "label": "Hiver glacial (1788)", "value": 58 },
-        { "label": "Crise d'octobre 1789", "value": 80 }
-      ],
-      "unit": "%",
-      "sourceNote": "Archives municipales de Paris, mercuriales des grains 1787-1789",
+      "props": {
+        "mode": "bar",
+        "title": "Part du pain dans le budget d'un ouvrier parisien (1789)",
+        "data": [
+          { "label": "Année normale (1787)", "value": 35 },
+          { "label": "Hiver glacial (1788)", "value": 58 },
+          { "label": "Crise d'octobre 1789", "value": 80 }
+        ],
+        "unit": "%",
+        "sourceNote": "Archives municipales de Paris, mercuriales des grains 1787-1789"
+      },
       "sfx": "tick"
     },
     {
@@ -75,13 +81,15 @@
       "id": "act1-banquet-document",
       "type": "DocumentCutout",
       "anchorPhrase": "Ce soir-là, dans la grande salle de l'Opéra royal",
-      "headline": "L'AFFAIRE DU BANQUET DES GARDES",
-      "date": "1er OCTOBRE 1789 — VERSAILLES",
-      "bodyLines": [
-        "Les officiers des gardes du corps reçoivent le régiment de Flandre.",
-        "La rumeur accuse la cour d'avoir piétiné la cocarde tricolore.",
-        "Paris crie à la trahison pendant que les boulangeries ferment."
-      ],
+      "props": {
+        "headline": "L'AFFAIRE DU BANQUET DES GARDES",
+        "date": "1er OCTOBRE 1789 — VERSAILLES",
+        "bodyLines": [
+          "Les officiers des gardes du corps reçoivent le régiment de Flandre.",
+          "La rumeur accuse la cour d'avoir piétiné la cocarde tricolore.",
+          "Paris crie à la trahison pendant que les boulangeries ferment."
+        ]
+      },
       "sfx": "stamp"
     },
     {
@@ -137,8 +145,10 @@
       "type": "TitleCard",
       "anchorPhrase": "À l'aube du mardi 6 octobre 1789",
       "archivalAsset": "hall-of-mirrors.jpg",
-      "title": "6 OCTOBRE 1789 — 6H00",
-      "subtitle": "L'INVASION DU CHÂTEAU",
+      "props": {
+        "title": "6 OCTOBRE 1789 — 6H00",
+        "subtitle": "L'INVASION DU CHÂTEAU"
+      },
       "sfx": "drum"
     },
     {
@@ -169,29 +179,31 @@
       "id": "act5-timeline-reforms",
       "type": "HistoricalTimeline",
       "anchorPhrase": "L'ordre politique bascule lui aussi",
-      "eraTitle": "DE VERSAILLES À VARENNES",
-      "startYear": 1789,
-      "endYear": 1791,
-      "milestones": [
-        {
-          "year": 1789,
-          "yearDisplay": "OCT. 1789",
-          "title": "Installation aux Tuileries",
-          "description": "Le roi et l'Assemblée siègent désormais sous la surveillance de Paris."
-        },
-        {
-          "year": 1790,
-          "yearDisplay": "JUIL. 1790",
-          "title": "Constitution civile du clergé",
-          "description": "Les prêtres doivent prêter serment à la nation, divisant le pays."
-        },
-        {
-          "year": 1791,
-          "yearDisplay": "JUIN 1791",
-          "title": "La fuite de Varennes",
-          "description": "Louis XVI tente de fuir vers l'est et est arrêté près de la frontière."
-        }
-      ],
+      "props": {
+        "eraTitle": "DE VERSAILLES À VARENNES",
+        "startYear": 1789,
+        "endYear": 1791,
+        "milestones": [
+          {
+            "year": 1789,
+            "yearDisplay": "OCT. 1789",
+            "title": "Installation aux Tuileries",
+            "description": "Le roi et l'Assemblée siègent désormais sous la surveillance de Paris."
+          },
+          {
+            "year": 1790,
+            "yearDisplay": "JUIL. 1790",
+            "title": "Constitution civile du clergé",
+            "description": "Les prêtres doivent prêter serment à la nation, divisant le pays."
+          },
+          {
+            "year": 1791,
+            "yearDisplay": "JUIN 1791",
+            "title": "La fuite de Varennes",
+            "description": "Louis XVI tente de fuir vers l'est et est arrêté près de la frontière."
+          }
+        ]
+      },
       "sfx": "tick"
     },
     {
@@ -214,17 +226,19 @@
       "id": "act6-varennes-map",
       "type": "MapScene",
       "anchorPhrase": "Vingt mois exactement après avoir été arraché",
-      "title": "LA FUITE DE VARENNES (JUIN 1791)",
-      "fromCenter": [2.3522, 48.8566],
-      "toCenter": [5.0339, 49.2275],
-      "zoom": 7.5,
-      "markers": [
-        { "name": "Paris (Tuileries)", "coordinates": [2.3522, 48.8566] },
-        { "name": "Varennes-en-Argonne", "coordinates": [5.0339, 49.2275] }
-      ],
-      "routes": [
-        { "from": [2.3522, 48.8566], "to": [5.0339, 49.2275], "label": "Nuit du 20-21 juin 1791" }
-      ],
+      "props": {
+        "title": "LA FUITE DE VARENNES (JUIN 1791)",
+        "fromCenter": [2.3522, 48.8566],
+        "toCenter": [5.0339, 49.2275],
+        "zoom": 7.5,
+        "markers": [
+          { "name": "Paris (Tuileries)", "coordinates": [2.3522, 48.8566] },
+          { "name": "Varennes-en-Argonne", "coordinates": [5.0339, 49.2275] }
+        ],
+        "routes": [
+          { "from": [2.3522, 48.8566], "to": [5.0339, 49.2275], "label": "Nuit du 20-21 juin 1791" }
+        ]
+      },
       "sfx": "swoosh"
     },
     {
@@ -240,8 +254,10 @@
       "type": "TitleCard",
       "anchorPhrase": "Comment la fuite de Varennes a-t-elle conduit",
       "archivalAsset": "robespierre-portrait.jpg",
-      "title": "À SUIVRE : ÉPISODE 5",
-      "subtitle": "LA RÉPUBLIQUE, LA GUILLOTINE ET LA TERREUR",
+      "props": {
+        "title": "À SUIVRE : ÉPISODE 5",
+        "subtitle": "LA RÉPUBLIQUE, LA GUILLOTINE ET LA TERREUR"
+      },
       "sfx": "drum"
     }
   ]
