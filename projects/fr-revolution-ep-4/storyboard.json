@@ -15,7 +15,18 @@
         "title": "5 OCTOBRE 1789",
         "subtitle": "LA MARCHE DES FEMMES SUR VERSAILLES"
       },
-      "sfx": "drum"
+      "sfx": [
+        {
+          "file": "bass_riser.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.48
+        },
+        {
+          "file": "camera_shutter.wav",
+          "offsetSeconds": 0.35,
+          "volume": 0.3
+        }
+      ]
     },
     {
       "id": "hook-map-march",
@@ -23,18 +34,52 @@
       "anchorPhrase": "En quelques heures, près de sept mille femmes",
       "props": {
         "title": "DE PARIS À VERSAILLES (19 KM)",
-        "fromCenter": [2.3522, 48.8566],
-        "toCenter": [2.1204, 48.8049],
+        "fromCenter": [
+          2.3522,
+          48.8566
+        ],
+        "toCenter": [
+          2.1204,
+          48.8049
+        ],
         "zoom": 10.5,
         "markers": [
-          { "name": "Paris (Hôtel de Ville)", "coordinates": [2.3522, 48.8566] },
-          { "name": "Versailles", "coordinates": [2.1204, 48.8049] }
+          {
+            "name": "Paris (Hôtel de Ville)",
+            "coordinates": [
+              2.3522,
+              48.8566
+            ]
+          },
+          {
+            "name": "Versailles",
+            "coordinates": [
+              2.1204,
+              48.8049
+            ]
+          }
         ],
         "routes": [
-          { "from": [2.3522, 48.8566], "to": [2.1204, 48.8049], "label": "19 km sous la pluie" }
+          {
+            "from": [
+              2.3522,
+              48.8566
+            ],
+            "to": [
+              2.1204,
+              48.8049
+            ],
+            "label": "19 km sous la pluie"
+          }
         ]
       },
-      "sfx": "swoosh"
+      "sfx": [
+        {
+          "file": "map_whoosh.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.45
+        }
+      ]
     },
     {
       "id": "hook-versailles-exit",
@@ -42,7 +87,13 @@
       "anchorPhrase": "Le lendemain soir, le roi Louis XVI",
       "archivalAsset": "versailles-palace.jpg",
       "caption": "Versailles : la dernière nuit de la monarchie absolue",
-      "sfx": "ambient"
+      "sfx": [
+        {
+          "file": "paper_rustle.wav",
+          "offsetSeconds": 0.1,
+          "volume": 0.25
+        }
+      ]
     },
     {
       "id": "act1-bread-crisis",
@@ -52,14 +103,29 @@
         "mode": "bar",
         "title": "Part du pain dans le budget d'un ouvrier parisien (1789)",
         "data": [
-          { "label": "Année normale (1787)", "value": 35 },
-          { "label": "Hiver glacial (1788)", "value": 58 },
-          { "label": "Crise d'octobre 1789", "value": 80 }
+          {
+            "label": "Année normale (1787)",
+            "value": 35
+          },
+          {
+            "label": "Hiver glacial (1788)",
+            "value": 58
+          },
+          {
+            "label": "Crise d'octobre 1789",
+            "value": 80
+          }
         ],
         "unit": "%",
         "sourceNote": "Archives municipales de Paris, mercuriales des grains 1787-1789"
       },
-      "sfx": "tick"
+      "sfx": [
+        {
+          "file": "typewriter_click.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.35
+        }
+      ]
     },
     {
       "id": "act1-louis-refusal",
@@ -67,7 +133,13 @@
       "anchorPhrase": "Pendant que Paris compte chaque livre de pain noir",
       "archivalAsset": "louis-xvi-portrait.jpg",
       "caption": "Louis XVI refuse de sanctionner les décrets du 4 août",
-      "sfx": "ambient"
+      "sfx": [
+        {
+          "file": "paper_rustle.wav",
+          "offsetSeconds": 0.1,
+          "volume": 0.25
+        }
+      ]
     },
     {
       "id": "act1-marat-press",
@@ -75,7 +147,13 @@
       "anchorPhrase": "À ce blocage politique s'ajoute une inquiétude",
       "archivalAsset": "jean-paul-marat.jpg",
       "caption": "Jean-Paul Marat, rédacteur de L'Ami du peuple",
-      "sfx": "swoosh"
+      "sfx": [
+        {
+          "file": "map_whoosh.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.45
+        }
+      ]
     },
     {
       "id": "act1-banquet-document",
@@ -90,7 +168,18 @@
           "Paris crie à la trahison pendant que les boulangeries ferment."
         ]
       },
-      "sfx": "stamp"
+      "sfx": [
+        {
+          "file": "camera_shutter.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.35
+        },
+        {
+          "file": "paper_rustle.wav",
+          "offsetSeconds": 0.25,
+          "volume": 0.3
+        }
+      ]
     },
     {
       "id": "act2-hotel-de-ville",
@@ -98,7 +187,18 @@
       "anchorPhrase": "Le lundi 5 octobre 1789 au matin",
       "archivalAsset": "hotel-de-ville-paris.jpg",
       "caption": "L'Hôtel de Ville de Paris, point de départ de l'insurrection",
-      "sfx": "drum"
+      "sfx": [
+        {
+          "file": "bass_riser.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.48
+        },
+        {
+          "file": "camera_shutter.wav",
+          "offsetSeconds": 0.35,
+          "volume": 0.3
+        }
+      ]
     },
     {
       "id": "act2-maillard",
@@ -106,7 +206,13 @@
       "anchorPhrase": "Face à cette marée humaine prête à tout",
       "archivalAsset": "stanislas-maillard.jpg",
       "caption": "Stanislas-Marie Maillard prend la tête du cortège",
-      "sfx": "ambient"
+      "sfx": [
+        {
+          "file": "paper_rustle.wav",
+          "offsetSeconds": 0.1,
+          "volume": 0.25
+        }
+      ]
     },
     {
       "id": "act2-march-rain",
@@ -114,7 +220,13 @@
       "anchorPhrase": "Vers midi, une colonne immense de six à sept mille",
       "archivalAsset": "womens-march-versailles.jpg",
       "caption": "« Nous ramenons le boulanger, la boulangère et le petit mitron »",
-      "sfx": "ambient"
+      "sfx": [
+        {
+          "file": "paper_rustle.wav",
+          "offsetSeconds": 0.1,
+          "volume": 0.25
+        }
+      ]
     },
     {
       "id": "act2-lafayette",
@@ -122,7 +234,13 @@
       "anchorPhrase": "Quelques heures plus tard, à Paris",
       "archivalAsset": "marquis-de-lafayette.jpg",
       "caption": "Le marquis de La Fayette, contraint de suivre ses 20 000 hommes",
-      "sfx": "swoosh"
+      "sfx": [
+        {
+          "file": "map_whoosh.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.45
+        }
+      ]
     },
     {
       "id": "act3-assembly",
@@ -130,7 +248,13 @@
       "anchorPhrase": "En fin d'après-midi, vers seize heures",
       "archivalAsset": "estates-general-hall.jpg",
       "caption": "Les manifestantes envahissent la salle de l'Assemblée nationale",
-      "sfx": "ambient"
+      "sfx": [
+        {
+          "file": "paper_rustle.wav",
+          "offsetSeconds": 0.1,
+          "volume": 0.25
+        }
+      ]
     },
     {
       "id": "act3-versailles-gates",
@@ -138,7 +262,18 @@
       "anchorPhrase": "Mais à l'extérieur, sous la pluie qui continue",
       "archivalAsset": "chateau-versailles-facade.jpg",
       "caption": "La tension monte devant les grilles du château de Versailles",
-      "sfx": "drum"
+      "sfx": [
+        {
+          "file": "bass_riser.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.48
+        },
+        {
+          "file": "camera_shutter.wav",
+          "offsetSeconds": 0.35,
+          "volume": 0.3
+        }
+      ]
     },
     {
       "id": "act4-dawn-breach",
@@ -149,7 +284,18 @@
         "title": "6 OCTOBRE 1789 — 6H00",
         "subtitle": "L'INVASION DU CHÂTEAU"
       },
-      "sfx": "drum"
+      "sfx": [
+        {
+          "file": "bass_riser.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.48
+        },
+        {
+          "file": "camera_shutter.wav",
+          "offsetSeconds": 0.35,
+          "volume": 0.3
+        }
+      ]
     },
     {
       "id": "act4-marie-antoinette",
@@ -157,7 +303,13 @@
       "anchorPhrase": "Marie-Antoinette a tout juste le temps",
       "archivalAsset": "marie-antoinette-portrait.jpg",
       "caption": "Marie-Antoinette s'enfuit par le passage de l'Oeil-de-Boeuf",
-      "sfx": "swoosh"
+      "sfx": [
+        {
+          "file": "map_whoosh.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.45
+        }
+      ]
     },
     {
       "id": "act4-balcony",
@@ -165,7 +317,13 @@
       "anchorPhrase": "Vers huit heures du matin, Louis XVI paraît",
       "archivalAsset": "versailles-palace.jpg",
       "caption": "Le balcon de la cour de Marbre : « Vive la reine ! »",
-      "sfx": "ambient"
+      "sfx": [
+        {
+          "file": "paper_rustle.wav",
+          "offsetSeconds": 0.1,
+          "volume": 0.25
+        }
+      ]
     },
     {
       "id": "act5-tuileries",
@@ -173,7 +331,13 @@
       "anchorPhrase": "Le trajet de dix-neuf kilomètres dure près de six heures",
       "archivalAsset": "tuileries-palace.jpg",
       "caption": "Le palais des Tuileries, nouvelle prison dorée de la famille royale",
-      "sfx": "ambient"
+      "sfx": [
+        {
+          "file": "paper_rustle.wav",
+          "offsetSeconds": 0.1,
+          "volume": 0.25
+        }
+      ]
     },
     {
       "id": "act5-timeline-reforms",
@@ -204,7 +368,13 @@
           }
         ]
       },
-      "sfx": "tick"
+      "sfx": [
+        {
+          "file": "typewriter_click.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.35
+        }
+      ]
     },
     {
       "id": "act5-olympe-robespierre",
@@ -212,7 +382,13 @@
       "anchorPhrase": "Dans ce climat de plus en plus tendu",
       "archivalAsset": "olympe-de-gouges.jpg",
       "caption": "Olympe de Gouges rédige la Déclaration des droits de la femme",
-      "sfx": "ambient"
+      "sfx": [
+        {
+          "file": "paper_rustle.wav",
+          "offsetSeconds": 0.1,
+          "volume": 0.25
+        }
+      ]
     },
     {
       "id": "act5-robespierre",
@@ -220,7 +396,13 @@
       "anchorPhrase": "Dans les journaux, Marat dénonce sans relâche",
       "archivalAsset": "robespierre-portrait.jpg",
       "caption": "Maximilien Robespierre s'impose à l'Assemblée",
-      "sfx": "ambient"
+      "sfx": [
+        {
+          "file": "paper_rustle.wav",
+          "offsetSeconds": 0.1,
+          "volume": 0.25
+        }
+      ]
     },
     {
       "id": "act6-varennes-map",
@@ -228,18 +410,52 @@
       "anchorPhrase": "Vingt mois exactement après avoir été arraché",
       "props": {
         "title": "LA FUITE DE VARENNES (JUIN 1791)",
-        "fromCenter": [2.3522, 48.8566],
-        "toCenter": [5.0339, 49.2275],
+        "fromCenter": [
+          2.3522,
+          48.8566
+        ],
+        "toCenter": [
+          5.0339,
+          49.2275
+        ],
         "zoom": 7.5,
         "markers": [
-          { "name": "Paris (Tuileries)", "coordinates": [2.3522, 48.8566] },
-          { "name": "Varennes-en-Argonne", "coordinates": [5.0339, 49.2275] }
+          {
+            "name": "Paris (Tuileries)",
+            "coordinates": [
+              2.3522,
+              48.8566
+            ]
+          },
+          {
+            "name": "Varennes-en-Argonne",
+            "coordinates": [
+              5.0339,
+              49.2275
+            ]
+          }
         ],
         "routes": [
-          { "from": [2.3522, 48.8566], "to": [5.0339, 49.2275], "label": "Nuit du 20-21 juin 1791" }
+          {
+            "from": [
+              2.3522,
+              48.8566
+            ],
+            "to": [
+              5.0339,
+              49.2275
+            ],
+            "label": "Nuit du 20-21 juin 1791"
+          }
         ]
       },
-      "sfx": "swoosh"
+      "sfx": [
+        {
+          "file": "map_whoosh.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.45
+        }
+      ]
     },
     {
       "id": "act6-varennes-arrest",
@@ -247,7 +463,18 @@
       "anchorPhrase": "Ce sera la fuite de Varennes",
       "archivalAsset": "flight-to-varennes.jpg",
       "caption": "L'arrestation de la famille royale à Varennes-en-Argonne",
-      "sfx": "drum"
+      "sfx": [
+        {
+          "file": "bass_riser.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.48
+        },
+        {
+          "file": "camera_shutter.wav",
+          "offsetSeconds": 0.35,
+          "volume": 0.3
+        }
+      ]
     },
     {
       "id": "outro-ep5",
@@ -258,7 +485,18 @@
         "title": "À SUIVRE : ÉPISODE 5",
         "subtitle": "LA RÉPUBLIQUE, LA GUILLOTINE ET LA TERREUR"
       },
-      "sfx": "drum"
+      "sfx": [
+        {
+          "file": "bass_riser.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.48
+        },
+        {
+          "file": "camera_shutter.wav",
+          "offsetSeconds": 0.35,
+          "volume": 0.3
+        }
+      ]
     }
   ]
 }
