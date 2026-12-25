@@ -1,0 +1,265 @@
+{
+  "slug": "fr-revolution-ep-5",
+  "title": "La Fuite de Varennes, la République et la Terreur : La chute du roi et de Robespierre",
+  "language": "fr",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "-6%",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "showCaptions": true,
+  "scenes": [
+    {
+      "id": "ep5-hook-title",
+      "type": "TitleCard",
+      "anchorPhrase": "Dans la nuit du 20 au 21 juin 1791",
+      "archivalAsset": "flight-to-varennes.jpg",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.50 },
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.4, "volume": 0.35 }
+      ],
+      "props": {
+        "chapterNumber": "ÉPISODE V // FINALE DE LA SÉRIE",
+        "eyebrow": "L'ATLAS DE L'HISTOIRE",
+        "title": "Varennes et la Terreur",
+        "subtitle": "De la fuite du roi à la chute de Robespierre.",
+        "yearLabel": "1791 - 1794",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/flight-to-varennes.jpg"
+      }
+    },
+    {
+      "id": "ep5-varennes-map",
+      "type": "MapScene",
+      "anchorPhrase": "Quelques heures plus tard, à peine trente kilomètres",
+      "sfx": [
+        { "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ],
+      "props": {
+        "title": "LA FUITE DE VARENNES (JUIN 1791)",
+        "fromCenter": [2.3522, 48.8566],
+        "toCenter": [5.0339, 49.2275],
+        "zoom": 7.5,
+        "markers": [
+          { "name": "Paris (Tuileries)", "coordinates": [2.3522, 48.8566] },
+          { "name": "Varennes-en-Argonne", "coordinates": [5.0339, 49.2275] }
+        ],
+        "routes": [
+          { "from": [2.3522, 48.8566], "to": [5.0339, 49.2275], "label": "Arrêté à 30 km de la frontière" }
+        ]
+      }
+    },
+    {
+      "id": "ep5-return-silence",
+      "type": "KenBurns",
+      "anchorPhrase": "Lorsque la famille royale est ramenée à Paris",
+      "archivalAsset": "tuileries-palace.jpg",
+      "caption": "25 juin 1791 : le retour glacial de la famille royale aux Tuileries",
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.1, "volume": 0.25 }
+      ]
+    },
+    {
+      "id": "ep5-champ-de-mars",
+      "type": "KenBurns",
+      "anchorPhrase": "Le 17 juillet 1791, une foule de milliers de citoyens",
+      "archivalAsset": "jean-sylvain-bailly.jpg",
+      "caption": "La fusillade du Champ-de-Mars : la fracture entre modérés et radicaux",
+      "sfx": [
+        { "file": "camera_shutter.wav", "offsetSeconds": 0.0, "volume": 0.35 }
+      ]
+    },
+    {
+      "id": "ep5-lafayette-war",
+      "type": "KenBurns",
+      "anchorPhrase": "Au même moment, les cours étrangères s'inquiètent",
+      "archivalAsset": "marquis-de-lafayette.jpg",
+      "caption": "Août 1791 : la déclaration de Pillnitz et la montée vers la guerre",
+      "sfx": [
+        { "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.40 }
+      ]
+    },
+    {
+      "id": "ep5-marat-press",
+      "type": "KenBurns",
+      "anchorPhrase": "Les premiers mois de la guerre sont un désastre",
+      "archivalAsset": "jean-paul-marat.jpg",
+      "caption": "Jean-Paul Marat accuse la cour de trahir la patrie",
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.1, "volume": 0.28 }
+      ]
+    },
+    {
+      "id": "ep5-brunswick-doc",
+      "type": "DocumentCutout",
+      "anchorPhrase": "Fin juillet 1792, le duc de Brunswick",
+      "sfx": [
+        { "file": "camera_shutter.wav", "offsetSeconds": 0.0, "volume": 0.35 },
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.25, "volume": 0.30 }
+      ],
+      "props": {
+        "headline": "LE MANIFESTE DE BRUNSWICK",
+        "date": "25 JUILLET 1792",
+        "bodyLines": [
+          "Les armées prussiennes et autrichiennes menacent Paris.",
+          "Toute violence envers la famille royale entraînera la destruction de la ville.",
+          "La menace déclenche la colère des sans-culottes."
+        ]
+      }
+    },
+    {
+      "id": "ep5-10-august",
+      "type": "KenBurns",
+      "anchorPhrase": "Dans la nuit du 9 au 10 août 1792",
+      "archivalAsset": "tuileries-palace.jpg",
+      "caption": "10 août 1792 : la prise des Tuileries et la chute de la monarchie",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ]
+    },
+    {
+      "id": "ep5-convention-republic",
+      "type": "KenBurns",
+      "anchorPhrase": "Le lendemain, 21 septembre 1792",
+      "archivalAsset": "estates-general-hall.jpg",
+      "caption": "21 septembre 1792 : la Convention abolit la royauté",
+      "sfx": [
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.0, "volume": 0.35 }
+      ]
+    },
+    {
+      "id": "ep5-louis-trial",
+      "type": "KenBurns",
+      "anchorPhrase": "En décembre 1792, Louis XVI comparaît",
+      "archivalAsset": "louis-xvi-portrait.jpg",
+      "caption": "21 janvier 1793 : l'exécution de Louis XVI",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.50 }
+      ]
+    },
+    {
+      "id": "ep5-timeline",
+      "type": "HistoricalTimeline",
+      "anchorPhrase": "La mort du roi provoque une onde de choc",
+      "sfx": [
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.0, "volume": 0.35 }
+      ],
+      "props": {
+        "eraTitle": "LA RÉPUBLIQUE EN DANGER (1791 - 1794)",
+        "startYear": 1791,
+        "endYear": 1794,
+        "milestones": [
+          {
+            "year": 1791,
+            "yearDisplay": "JUIN 1791",
+            "title": "Fuite de Varennes",
+            "description": "La confiance entre le roi et la nation est définitivement brisée."
+          },
+          {
+            "year": 1792,
+            "yearDisplay": "SEPT. 1792",
+            "title": "Valmy et la République",
+            "description": "La Convention abolit la royauté après la victoire de Valmy."
+          },
+          {
+            "year": 1793,
+            "yearDisplay": "JANV. 1793",
+            "title": "Mort de Louis XVI",
+            "description": "L'Europe coalisée déclare la guerre à la République."
+          },
+          {
+            "year": 1794,
+            "yearDisplay": "JUIL. 1794",
+            "title": "Chute de Robespierre",
+            "description": "Le 9 thermidor met fin au règne de la Grande Terreur."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ep5-marat-death",
+      "type": "KenBurns",
+      "anchorPhrase": "Le 13 juillet 1793, une jeune femme venue de Caen",
+      "archivalAsset": "jean-paul-marat.jpg",
+      "caption": "13 juillet 1793 : l'assassinat de Marat par Charlotte Corday",
+      "sfx": [
+        { "file": "camera_shutter.wav", "offsetSeconds": 0.0, "volume": 0.35 }
+      ]
+    },
+    {
+      "id": "ep5-terror-title",
+      "type": "TitleCard",
+      "anchorPhrase": "De septembre 1793 à juillet 1794",
+      "archivalAsset": "robespierre-portrait.jpg",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.50 }
+      ],
+      "props": {
+        "chapterNumber": "SEPTEMBRE 1793 - JUILLET 1794",
+        "eyebrow": "LA RÉPUBLIQUE DE LA VERTU",
+        "title": "La Terreur",
+        "subtitle": "La loi des suspects et le Tribunal révolutionnaire.",
+        "yearLabel": "AN II",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/robespierre-portrait.jpg"
+      }
+    },
+    {
+      "id": "ep5-marie-antoinette-exec",
+      "type": "KenBurns",
+      "anchorPhrase": "Le 16 octobre 1793, Marie-Antoinette est à son tour",
+      "archivalAsset": "marie-antoinette-portrait.jpg",
+      "caption": "16 octobre 1793 : l'exécution de Marie-Antoinette",
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.1, "volume": 0.25 }
+      ]
+    },
+    {
+      "id": "ep5-terror-chart",
+      "type": "DataChart",
+      "anchorPhrase": "En juin 1794, la loi de Prairial accélère encore",
+      "sfx": [
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.0, "volume": 0.35 }
+      ],
+      "props": {
+        "mode": "bar",
+        "title": "Exécutions capitales à Paris pendant la Terreur (estimations)",
+        "data": [
+          { "label": "Automne 1793", "value": 320 },
+          { "label": "Printemps 1794", "value": 900 },
+          { "label": "Grande Terreur (6 sem.)", "value": 1400 }
+        ],
+        "unit": "",
+        "sourceNote": "Tribunal révolutionnaire de Paris, 1793-1794"
+      }
+    },
+    {
+      "id": "ep5-9-thermidor",
+      "type": "KenBurns",
+      "anchorPhrase": "Le 9 thermidor an II, c'est-à-dire le 27 juillet 1794",
+      "archivalAsset": "hotel-de-ville-paris.jpg",
+      "caption": "27 juillet 1794 : la chute de Robespierre à l'Hôtel de Ville",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.48 }
+      ]
+    },
+    {
+      "id": "ep5-outro-title",
+      "type": "TitleCard",
+      "anchorPhrase": "En moins de cinq ans, la France avait renversé",
+      "archivalAsset": "declaration-rights-man-1789.jpg",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ],
+      "props": {
+        "chapterNumber": "FIN DE LA SÉRIE",
+        "eyebrow": "L'ATLAS DE L'HISTOIRE",
+        "title": "L'héritage de 1789",
+        "subtitle": "Merci d'avoir suivi notre série sur la Révolution française.",
+        "yearLabel": "1789 - 1794",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/declaration-rights-man-1789.jpg"
+      }
+    }
+  ]
+}
