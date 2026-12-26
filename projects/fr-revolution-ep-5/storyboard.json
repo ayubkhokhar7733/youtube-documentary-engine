@@ -15,8 +15,16 @@
       "anchorPhrase": "Dans la nuit du 20 au 21 juin 1791",
       "archivalAsset": "flight-to-varennes.jpg",
       "sfx": [
-        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.50 },
-        { "file": "typewriter_click.wav", "offsetSeconds": 0.4, "volume": 0.35 }
+        {
+          "file": "bass_riser.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.5
+        },
+        {
+          "file": "typewriter_click.wav",
+          "offsetSeconds": 0.4,
+          "volume": 0.35
+        }
       ],
       "props": {
         "chapterNumber": "ÉPISODE V // FINALE DE LA SÉRIE",
@@ -33,19 +41,51 @@
       "type": "MapScene",
       "anchorPhrase": "Quelques heures plus tard, à peine trente kilomètres",
       "sfx": [
-        { "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+        {
+          "file": "map_whoosh.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.45
+        }
       ],
       "props": {
         "title": "LA FUITE DE VARENNES (JUIN 1791)",
-        "fromCenter": [2.3522, 48.8566],
-        "toCenter": [5.0339, 49.2275],
+        "fromCenter": [
+          2.3522,
+          48.8566
+        ],
+        "toCenter": [
+          5.0339,
+          49.2275
+        ],
         "zoom": 7.5,
         "markers": [
-          { "name": "Paris (Tuileries)", "coordinates": [2.3522, 48.8566] },
-          { "name": "Varennes-en-Argonne", "coordinates": [5.0339, 49.2275] }
+          {
+            "name": "Paris (Tuileries)",
+            "coordinates": [
+              2.3522,
+              48.8566
+            ]
+          },
+          {
+            "name": "Varennes-en-Argonne",
+            "coordinates": [
+              5.0339,
+              49.2275
+            ]
+          }
         ],
         "routes": [
-          { "from": [2.3522, 48.8566], "to": [5.0339, 49.2275], "label": "Arrêté à 30 km de la frontière" }
+          {
+            "from": [
+              2.3522,
+              48.8566
+            ],
+            "to": [
+              5.0339,
+              49.2275
+            ],
+            "label": "Arrêté à 30 km de la frontière"
+          }
         ]
       }
     },
@@ -56,8 +96,16 @@
       "archivalAsset": "tuileries-palace.jpg",
       "caption": "25 juin 1791 : le retour glacial de la famille royale aux Tuileries",
       "sfx": [
-        { "file": "paper_rustle.wav", "offsetSeconds": 0.1, "volume": 0.25 }
-      ]
+        {
+          "file": "paper_rustle.wav",
+          "offsetSeconds": 0.1,
+          "volume": 0.25
+        }
+      ],
+      "props": {
+        "imageSrc": "archival/tuileries-palace.jpg",
+        "caption": "25 juin 1791 : le retour glacial de la famille royale aux Tuileries"
+      }
     },
     {
       "id": "ep5-champ-de-mars",
@@ -66,8 +114,16 @@
       "archivalAsset": "jean-sylvain-bailly.jpg",
       "caption": "La fusillade du Champ-de-Mars : la fracture entre modérés et radicaux",
       "sfx": [
-        { "file": "camera_shutter.wav", "offsetSeconds": 0.0, "volume": 0.35 }
-      ]
+        {
+          "file": "camera_shutter.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.35
+        }
+      ],
+      "props": {
+        "imageSrc": "archival/jean-sylvain-bailly.jpg",
+        "caption": "La fusillade du Champ-de-Mars : la fracture entre modérés et radicaux"
+      }
     },
     {
       "id": "ep5-lafayette-war",
@@ -76,8 +132,16 @@
       "archivalAsset": "marquis-de-lafayette.jpg",
       "caption": "Août 1791 : la déclaration de Pillnitz et la montée vers la guerre",
       "sfx": [
-        { "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.40 }
-      ]
+        {
+          "file": "map_whoosh.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.4
+        }
+      ],
+      "props": {
+        "imageSrc": "archival/marquis-de-lafayette.jpg",
+        "caption": "Août 1791 : la déclaration de Pillnitz et la montée vers la guerre"
+      }
     },
     {
       "id": "ep5-marat-press",
@@ -86,16 +150,32 @@
       "archivalAsset": "jean-paul-marat.jpg",
       "caption": "Jean-Paul Marat accuse la cour de trahir la patrie",
       "sfx": [
-        { "file": "paper_rustle.wav", "offsetSeconds": 0.1, "volume": 0.28 }
-      ]
+        {
+          "file": "paper_rustle.wav",
+          "offsetSeconds": 0.1,
+          "volume": 0.28
+        }
+      ],
+      "props": {
+        "imageSrc": "archival/jean-paul-marat.jpg",
+        "caption": "Jean-Paul Marat accuse la cour de trahir la patrie"
+      }
     },
     {
       "id": "ep5-brunswick-doc",
       "type": "DocumentCutout",
       "anchorPhrase": "Fin juillet 1792, le duc de Brunswick",
       "sfx": [
-        { "file": "camera_shutter.wav", "offsetSeconds": 0.0, "volume": 0.35 },
-        { "file": "paper_rustle.wav", "offsetSeconds": 0.25, "volume": 0.30 }
+        {
+          "file": "camera_shutter.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.35
+        },
+        {
+          "file": "paper_rustle.wav",
+          "offsetSeconds": 0.25,
+          "volume": 0.3
+        }
       ],
       "props": {
         "headline": "LE MANIFESTE DE BRUNSWICK",
@@ -114,8 +194,16 @@
       "archivalAsset": "tuileries-palace.jpg",
       "caption": "10 août 1792 : la prise des Tuileries et la chute de la monarchie",
       "sfx": [
-        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.45 }
-      ]
+        {
+          "file": "bass_riser.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.45
+        }
+      ],
+      "props": {
+        "imageSrc": "archival/tuileries-palace.jpg",
+        "caption": "10 août 1792 : la prise des Tuileries et la chute de la monarchie"
+      }
     },
     {
       "id": "ep5-convention-republic",
@@ -124,8 +212,16 @@
       "archivalAsset": "estates-general-hall.jpg",
       "caption": "21 septembre 1792 : la Convention abolit la royauté",
       "sfx": [
-        { "file": "typewriter_click.wav", "offsetSeconds": 0.0, "volume": 0.35 }
-      ]
+        {
+          "file": "typewriter_click.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.35
+        }
+      ],
+      "props": {
+        "imageSrc": "archival/estates-general-hall.jpg",
+        "caption": "21 septembre 1792 : la Convention abolit la royauté"
+      }
     },
     {
       "id": "ep5-louis-trial",
@@ -134,15 +230,27 @@
       "archivalAsset": "louis-xvi-portrait.jpg",
       "caption": "21 janvier 1793 : l'exécution de Louis XVI",
       "sfx": [
-        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.50 }
-      ]
+        {
+          "file": "bass_riser.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.5
+        }
+      ],
+      "props": {
+        "imageSrc": "archival/louis-xvi-portrait.jpg",
+        "caption": "21 janvier 1793 : l'exécution de Louis XVI"
+      }
     },
     {
       "id": "ep5-timeline",
       "type": "HistoricalTimeline",
       "anchorPhrase": "La mort du roi provoque une onde de choc",
       "sfx": [
-        { "file": "typewriter_click.wav", "offsetSeconds": 0.0, "volume": 0.35 }
+        {
+          "file": "typewriter_click.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.35
+        }
       ],
       "props": {
         "eraTitle": "LA RÉPUBLIQUE EN DANGER (1791 - 1794)",
@@ -183,8 +291,16 @@
       "archivalAsset": "jean-paul-marat.jpg",
       "caption": "13 juillet 1793 : l'assassinat de Marat par Charlotte Corday",
       "sfx": [
-        { "file": "camera_shutter.wav", "offsetSeconds": 0.0, "volume": 0.35 }
-      ]
+        {
+          "file": "camera_shutter.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.35
+        }
+      ],
+      "props": {
+        "imageSrc": "archival/jean-paul-marat.jpg",
+        "caption": "13 juillet 1793 : l'assassinat de Marat par Charlotte Corday"
+      }
     },
     {
       "id": "ep5-terror-title",
@@ -192,7 +308,11 @@
       "anchorPhrase": "De septembre 1793 à juillet 1794",
       "archivalAsset": "robespierre-portrait.jpg",
       "sfx": [
-        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.50 }
+        {
+          "file": "bass_riser.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.5
+        }
       ],
       "props": {
         "chapterNumber": "SEPTEMBRE 1793 - JUILLET 1794",
@@ -211,23 +331,44 @@
       "archivalAsset": "marie-antoinette-portrait.jpg",
       "caption": "16 octobre 1793 : l'exécution de Marie-Antoinette",
       "sfx": [
-        { "file": "paper_rustle.wav", "offsetSeconds": 0.1, "volume": 0.25 }
-      ]
+        {
+          "file": "paper_rustle.wav",
+          "offsetSeconds": 0.1,
+          "volume": 0.25
+        }
+      ],
+      "props": {
+        "imageSrc": "archival/marie-antoinette-portrait.jpg",
+        "caption": "16 octobre 1793 : l'exécution de Marie-Antoinette"
+      }
     },
     {
       "id": "ep5-terror-chart",
       "type": "DataChart",
       "anchorPhrase": "En juin 1794, la loi de Prairial accélère encore",
       "sfx": [
-        { "file": "typewriter_click.wav", "offsetSeconds": 0.0, "volume": 0.35 }
+        {
+          "file": "typewriter_click.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.35
+        }
       ],
       "props": {
         "mode": "bar",
         "title": "Exécutions capitales à Paris pendant la Terreur (estimations)",
         "data": [
-          { "label": "Automne 1793", "value": 320 },
-          { "label": "Printemps 1794", "value": 900 },
-          { "label": "Grande Terreur (6 sem.)", "value": 1400 }
+          {
+            "label": "Automne 1793",
+            "value": 320
+          },
+          {
+            "label": "Printemps 1794",
+            "value": 900
+          },
+          {
+            "label": "Grande Terreur (6 sem.)",
+            "value": 1400
+          }
         ],
         "unit": "",
         "sourceNote": "Tribunal révolutionnaire de Paris, 1793-1794"
@@ -240,8 +381,16 @@
       "archivalAsset": "hotel-de-ville-paris.jpg",
       "caption": "27 juillet 1794 : la chute de Robespierre à l'Hôtel de Ville",
       "sfx": [
-        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.48 }
-      ]
+        {
+          "file": "bass_riser.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.48
+        }
+      ],
+      "props": {
+        "imageSrc": "archival/hotel-de-ville-paris.jpg",
+        "caption": "27 juillet 1794 : la chute de Robespierre à l'Hôtel de Ville"
+      }
     },
     {
       "id": "ep5-outro-title",
@@ -249,7 +398,11 @@
       "anchorPhrase": "En moins de cinq ans, la France avait renversé",
       "archivalAsset": "declaration-rights-man-1789.jpg",
       "sfx": [
-        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+        {
+          "file": "bass_riser.wav",
+          "offsetSeconds": 0.0,
+          "volume": 0.45
+        }
       ],
       "props": {
         "chapterNumber": "FIN DE LA SÉRIE",

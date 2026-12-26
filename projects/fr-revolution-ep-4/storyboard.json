@@ -13,7 +13,8 @@
       "archivalAsset": "womens-march-versailles.jpg",
       "props": {
         "title": "5 OCTOBRE 1789",
-        "subtitle": "LA MARCHE DES FEMMES SUR VERSAILLES"
+        "subtitle": "LA MARCHE DES FEMMES SUR VERSAILLES",
+        "backgroundImage": "archival/womens-march-versailles.jpg"
       },
       "sfx": [
         {
@@ -93,7 +94,11 @@
           "offsetSeconds": 0.1,
           "volume": 0.25
         }
-      ]
+      ],
+      "props": {
+        "imageSrc": "archival/versailles-palace.jpg",
+        "caption": "Versailles : la dernière nuit de la monarchie absolue"
+      }
     },
     {
       "id": "act1-bread-crisis",
@@ -139,7 +144,11 @@
           "offsetSeconds": 0.1,
           "volume": 0.25
         }
-      ]
+      ],
+      "props": {
+        "imageSrc": "archival/louis-xvi-portrait.jpg",
+        "caption": "Louis XVI refuse de sanctionner les décrets du 4 août"
+      }
     },
     {
       "id": "act1-marat-press",
@@ -153,7 +162,11 @@
           "offsetSeconds": 0.0,
           "volume": 0.45
         }
-      ]
+      ],
+      "props": {
+        "imageSrc": "archival/jean-paul-marat.jpg",
+        "caption": "Jean-Paul Marat, rédacteur de L'Ami du peuple"
+      }
     },
     {
       "id": "act1-banquet-document",
@@ -198,7 +211,11 @@
           "offsetSeconds": 0.35,
           "volume": 0.3
         }
-      ]
+      ],
+      "props": {
+        "imageSrc": "archival/hotel-de-ville-paris.jpg",
+        "caption": "L'Hôtel de Ville de Paris, point de départ de l'insurrection"
+      }
     },
     {
       "id": "act2-maillard",
@@ -212,7 +229,11 @@
           "offsetSeconds": 0.1,
           "volume": 0.25
         }
-      ]
+      ],
+      "props": {
+        "imageSrc": "archival/stanislas-maillard.jpg",
+        "caption": "Stanislas-Marie Maillard prend la tête du cortège"
+      }
     },
     {
       "id": "act2-march-rain",
@@ -226,7 +247,11 @@
           "offsetSeconds": 0.1,
           "volume": 0.25
         }
-      ]
+      ],
+      "props": {
+        "imageSrc": "archival/womens-march-versailles.jpg",
+        "caption": "« Nous ramenons le boulanger, la boulangère et le petit mitron »"
+      }
     },
     {
       "id": "act2-lafayette",
@@ -240,7 +265,11 @@
           "offsetSeconds": 0.0,
           "volume": 0.45
         }
-      ]
+      ],
+      "props": {
+        "imageSrc": "archival/marquis-de-lafayette.jpg",
+        "caption": "Le marquis de La Fayette, contraint de suivre ses 20 000 hommes"
+      }
     },
     {
       "id": "act3-assembly",
@@ -254,7 +283,11 @@
           "offsetSeconds": 0.1,
           "volume": 0.25
         }
-      ]
+      ],
+      "props": {
+        "imageSrc": "archival/estates-general-hall.jpg",
+        "caption": "Les manifestantes envahissent la salle de l'Assemblée nationale"
+      }
     },
     {
       "id": "act3-versailles-gates",
@@ -273,7 +306,11 @@
           "offsetSeconds": 0.35,
           "volume": 0.3
         }
-      ]
+      ],
+      "props": {
+        "imageSrc": "archival/chateau-versailles-facade.jpg",
+        "caption": "La tension monte devant les grilles du château de Versailles"
+      }
     },
     {
       "id": "act4-dawn-breach",
@@ -282,7 +319,8 @@
       "archivalAsset": "hall-of-mirrors.jpg",
       "props": {
         "title": "6 OCTOBRE 1789 — 6H00",
-        "subtitle": "L'INVASION DU CHÂTEAU"
+        "subtitle": "L'INVASION DU CHÂTEAU",
+        "backgroundImage": "archival/hall-of-mirrors.jpg"
       },
       "sfx": [
         {
@@ -309,7 +347,11 @@
           "offsetSeconds": 0.0,
           "volume": 0.45
         }
-      ]
+      ],
+      "props": {
+        "imageSrc": "archival/marie-antoinette-portrait.jpg",
+        "caption": "Marie-Antoinette s'enfuit par le passage de l'Oeil-de-Boeuf"
+      }
     },
     {
       "id": "act4-balcony",
@@ -323,7 +365,11 @@
           "offsetSeconds": 0.1,
           "volume": 0.25
         }
-      ]
+      ],
+      "props": {
+        "imageSrc": "archival/versailles-palace.jpg",
+        "caption": "Le balcon de la cour de Marbre : « Vive la reine ! »"
+      }
     },
     {
       "id": "act5-tuileries",
@@ -337,7 +383,11 @@
           "offsetSeconds": 0.1,
           "volume": 0.25
         }
-      ]
+      ],
+      "props": {
+        "imageSrc": "archival/tuileries-palace.jpg",
+        "caption": "Le palais des Tuileries, nouvelle prison dorée de la famille royale"
+      }
     },
     {
       "id": "act5-timeline-reforms",
@@ -388,7 +438,11 @@
           "offsetSeconds": 0.1,
           "volume": 0.25
         }
-      ]
+      ],
+      "props": {
+        "imageSrc": "archival/olympe-de-gouges.jpg",
+        "caption": "Olympe de Gouges rédige la Déclaration des droits de la femme"
+      }
     },
     {
       "id": "act5-robespierre",
@@ -402,7 +456,11 @@
           "offsetSeconds": 0.1,
           "volume": 0.25
         }
-      ]
+      ],
+      "props": {
+        "imageSrc": "archival/robespierre-portrait.jpg",
+        "caption": "Maximilien Robespierre s'impose à l'Assemblée"
+      }
     },
     {
       "id": "act6-varennes-map",
@@ -474,7 +532,11 @@
           "offsetSeconds": 0.35,
           "volume": 0.3
         }
-      ]
+      ],
+      "props": {
+        "imageSrc": "archival/flight-to-varennes.jpg",
+        "caption": "L'arrestation de la famille royale à Varennes-en-Argonne"
+      }
     },
     {
       "id": "outro-ep5",
@@ -483,7 +545,8 @@
       "archivalAsset": "robespierre-portrait.jpg",
       "props": {
         "title": "À SUIVRE : ÉPISODE 5",
-        "subtitle": "LA RÉPUBLIQUE, LA GUILLOTINE ET LA TERREUR"
+        "subtitle": "LA RÉPUBLIQUE, LA GUILLOTINE ET LA TERREUR",
+        "backgroundImage": "archival/robespierre-portrait.jpg"
       },
       "sfx": [
         {
