@@ -1,0 +1,198 @@
+{
+  "slug": "fr-napoleon-ep-2",
+  "title": "Napoléon Bonaparte : Le Sacre de l'Empereur et la reconstruction de la France",
+  "language": "fr",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "-6%",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "showCaptions": true,
+  "scenes": [
+    {
+      "id": "nap2-hook-title",
+      "type": "TitleCard",
+      "anchorPhrase": "Le 2 décembre 1804, à l'intérieur de la cathédrale",
+      "archivalAsset": "tuileries-palace.jpg",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.50 },
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.4, "volume": 0.35 }
+      ],
+      "props": {
+        "chapterNumber": "ÉPISODE II // SÉRIE NAPOLÉON",
+        "eyebrow": "L'ATLAS DE L'HISTOIRE",
+        "title": "Le Sacre de l'Empereur",
+        "subtitle": "Du Consulat à la couronne de Notre-Dame.",
+        "yearLabel": "1799 - 1804",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/tuileries-palace.jpg"
+      }
+    },
+    {
+      "id": "nap2-france-1799",
+      "type": "KenBurns",
+      "anchorPhrase": "Lorsque Napoléon prend les rênes du pays",
+      "archivalAsset": "hotel-de-ville-paris.jpg",
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.1, "volume": 0.25 }
+      ],
+      "props": {
+        "imageSrc": "archival/hotel-de-ville-paris.jpg",
+        "caption": "Novembre 1799 : le Premier Consul hérite d'une France épuisée"
+      }
+    },
+    {
+      "id": "nap2-concordat-doc",
+      "type": "DocumentCutout",
+      "anchorPhrase": "Le premier grand chantier de Napoléon est la réconciliation",
+      "sfx": [
+        { "file": "camera_shutter.wav", "offsetSeconds": 0.0, "volume": 0.35 },
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.25, "volume": 0.30 }
+      ],
+      "props": {
+        "headline": "LE CONCORDAT DE 1801",
+        "date": "15 JUILLET 1801",
+        "bodyLines": [
+          "Le catholicisme est reconnu religion de la majorité des Français.",
+          "Les églises rouvrent et la paix religieuse revient dans les campagnes.",
+          "Les acquéreurs de biens nationaux conservent leurs terres."
+        ]
+      }
+    },
+    {
+      "id": "nap2-reforms-timeline",
+      "type": "HistoricalTimeline",
+      "anchorPhrase": "Sur le plan administratif, il crée en 1800",
+      "sfx": [
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.0, "volume": 0.35 }
+      ],
+      "props": {
+        "eraTitle": "LES GRANDES RÉFORMES DU CONSULAT",
+        "startYear": 1800,
+        "endYear": 1804,
+        "milestones": [
+          {
+            "year": 1800,
+            "yearDisplay": "1800",
+            "title": "Préfets et Banque de France",
+            "description": "Centralisation administrative et redressement financier."
+          },
+          {
+            "year": 1801,
+            "yearDisplay": "1801",
+            "title": "Le Concordat",
+            "description": "Réconciliation avec le pape Pie VII."
+          },
+          {
+            "year": 1802,
+            "yearDisplay": "1802",
+            "title": "Légion d'honneur et lycées",
+            "description": "Création des nouvelles élites civiles et militaires."
+          },
+          {
+            "year": 1804,
+            "yearDisplay": "1804",
+            "title": "Code civil et Empire",
+            "description": "Promulgation du Code Napoléon et sacre à Notre-Dame."
+          }
+        ]
+      }
+    },
+    {
+      "id": "nap2-code-civil",
+      "type": "KenBurns",
+      "anchorPhrase": "Mais l'œuvre la plus durable du Consulat",
+      "archivalAsset": "declaration-rights-man-1789.jpg",
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.1, "volume": 0.28 }
+      ],
+      "props": {
+        "imageSrc": "archival/declaration-rights-man-1789.jpg",
+        "caption": "21 mars 1804 : le Code civil unifie les lois de la France"
+      }
+    },
+    {
+      "id": "nap2-marengo-map",
+      "type": "MapScene",
+      "anchorPhrase": "Sur le front extérieur, Napoléon sait que la France",
+      "sfx": [
+        { "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ],
+      "props": {
+        "title": "LE FRANCHISSEMENT DES ALPES & MARENGO (1800)",
+        "fromCenter": [6.1294, 46.2044],
+        "toCenter": [8.6821, 44.8833],
+        "zoom": 6.5,
+        "markers": [
+          { "name": "Genève / Alpes", "coordinates": [6.1294, 46.2044] },
+          { "name": "Marengo", "coordinates": [8.6821, 44.8833] }
+        ],
+        "routes": [
+          { "from": [6.1294, 46.2044], "to": [8.6821, 44.8833], "label": "Col du Grand-Saint-Bernard (mai 1800)" }
+        ]
+      }
+    },
+    {
+      "id": "nap2-enghien",
+      "type": "KenBurns",
+      "anchorPhrase": "En mars 1804, persuadé que les Bourbons",
+      "archivalAsset": "louis-xvi-portrait.jpg",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ],
+      "props": {
+        "imageSrc": "archival/louis-xvi-portrait.jpg",
+        "caption": "Mars 1804 : l'exécution du duc d'Enghien choque l'Europe"
+      }
+    },
+    {
+      "id": "nap2-plebiscite-chart",
+      "type": "DataChart",
+      "anchorPhrase": "Le 18 mai 1804, le Sénat confie le gouvernement",
+      "sfx": [
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.0, "volume": 0.35 }
+      ],
+      "props": {
+        "mode": "bar",
+        "title": "Plébiscite impérial de 1804 (millions de voix)",
+        "data": [
+          { "label": "OUI à l'Empire", "value": 3.57 },
+          { "label": "NON à l'Empire", "value": 0.0025 }
+        ],
+        "unit": "M",
+        "sourceNote": "Résultats officiels du plébiscite de 1804"
+      }
+    },
+    {
+      "id": "nap2-coronation",
+      "type": "KenBurns",
+      "anchorPhrase": "Le 2 décembre 1804, à Notre-Dame",
+      "archivalAsset": "versailles-palace.jpg",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.50 }
+      ],
+      "props": {
+        "imageSrc": "archival/versailles-palace.jpg",
+        "caption": "2 décembre 1804 : Napoléon se couronne Empereur des Français"
+      }
+    },
+    {
+      "id": "nap2-outro-ep3",
+      "type": "TitleCard",
+      "anchorPhrase": "Dans quelques mois, Napoléon va quitter son camp",
+      "archivalAsset": "hall-of-mirrors.jpg",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ],
+      "props": {
+        "chapterNumber": "À SUIVRE : ÉPISODE 3",
+        "eyebrow": "L'ATLAS DE L'HISTOIRE",
+        "title": "Austerlitz",
+        "subtitle": "L'apogée de l'Empire et la Grande Armée (1805-1809).",
+        "yearLabel": "1805 - 1809",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/hall-of-mirrors.jpg"
+      }
+    }
+  ]
+}
