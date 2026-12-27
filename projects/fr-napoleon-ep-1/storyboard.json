@@ -1,0 +1,262 @@
+{
+  "slug": "fr-napoleon-ep-1",
+  "title": "Napoléon Bonaparte : Comment un inconnu corse a pris le pouvoir en France",
+  "language": "fr",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "-6%",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "showCaptions": true,
+  "scenes": [
+    {
+      "id": "nap1-hook-title",
+      "type": "TitleCard",
+      "anchorPhrase": "En 1793, dans le sud de la France",
+      "archivalAsset": "tuileries-palace.jpg",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.50 },
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.4, "volume": 0.35 }
+      ],
+      "props": {
+        "chapterNumber": "ÉPISODE I // SÉRIE NAPOLÉON",
+        "eyebrow": "L'ATLAS DE L'HISTOIRE",
+        "title": "Napoléon Bonaparte",
+        "subtitle": "Comment un inconnu corse a pris le pouvoir en France.",
+        "yearLabel": "1793 - 1799",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/tuileries-palace.jpg"
+      }
+    },
+    {
+      "id": "nap1-corsica-map",
+      "type": "MapScene",
+      "anchorPhrase": "Il naît le 15 août 1769 à Ajaccio",
+      "sfx": [
+        { "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ],
+      "props": {
+        "title": "DE LA CORSE À PARIS (1769 - 1785)",
+        "fromCenter": [8.7386, 41.9192],
+        "toCenter": [2.3522, 48.8566],
+        "zoom": 5.5,
+        "markers": [
+          { "name": "Ajaccio (Corse)", "coordinates": [8.7386, 41.9192] },
+          { "name": "Brienne-le-Château", "coordinates": [4.5256, 48.3917] },
+          { "name": "Paris", "coordinates": [2.3522, 48.8566] }
+        ],
+        "routes": [
+          { "from": [8.7386, 41.9192], "to": [4.5256, 48.3917], "label": "Départ vers Brienne (1778)" },
+          { "from": [4.5256, 48.3917], "to": [2.3522, 48.8566], "label": "École militaire (1784)" }
+        ]
+      }
+    },
+    {
+      "id": "nap1-brienne-education",
+      "type": "KenBurns",
+      "anchorPhrase": "En 1785, il sort officier d'artillerie",
+      "archivalAsset": "declaration-rights-man-1789.jpg",
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.1, "volume": 0.25 }
+      ],
+      "props": {
+        "imageSrc": "archival/declaration-rights-man-1789.jpg",
+        "caption": "La Révolution de 1789 ouvre les portes de l'armée aux talents"
+      }
+    },
+    {
+      "id": "nap1-toulon-map",
+      "type": "MapScene",
+      "anchorPhrase": "Mais le véritable tournant arrive à l'automne 1793",
+      "sfx": [
+        { "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ],
+      "props": {
+        "title": "LE SIÈGE DE TOULON (1793)",
+        "fromCenter": [2.3522, 48.8566],
+        "toCenter": [5.928, 43.1242],
+        "zoom": 6.5,
+        "markers": [
+          { "name": "Paris", "coordinates": [2.3522, 48.8566] },
+          { "name": "Toulon", "coordinates": [5.928, 43.1242] }
+        ],
+        "routes": [
+          { "from": [2.3522, 48.8566], "to": [5.928, 43.1242], "label": "Décembre 1793" }
+        ]
+      }
+    },
+    {
+      "id": "nap1-robespierre-fall",
+      "type": "KenBurns",
+      "anchorPhrase": "En juillet 1794, Robespierre tombe",
+      "archivalAsset": "robespierre-portrait.jpg",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ],
+      "props": {
+        "imageSrc": "archival/robespierre-portrait.jpg",
+        "caption": "Juillet 1794 : la chute de Robespierre freine un moment sa carrière"
+      }
+    },
+    {
+      "id": "nap1-vendemiaire",
+      "type": "KenBurns",
+      "anchorPhrase": "Sa deuxième chance arrive le 5 octobre 1795",
+      "archivalAsset": "hotel-de-ville-paris.jpg",
+      "sfx": [
+        { "file": "camera_shutter.wav", "offsetSeconds": 0.0, "volume": 0.35 }
+      ],
+      "props": {
+        "imageSrc": "archival/hotel-de-ville-paris.jpg",
+        "caption": "13 vendémiaire (5 octobre 1795) : Napoléon écrase l'insurrection à Paris"
+      }
+    },
+    {
+      "id": "nap1-italy-map",
+      "type": "MapScene",
+      "anchorPhrase": "Ce qu'on lui confie en Italie ressemble",
+      "sfx": [
+        { "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ],
+      "props": {
+        "title": "LA CAMPAGNE D'ITALIE (1796 - 1797)",
+        "fromCenter": [7.262, 43.7102],
+        "toCenter": [10.9916, 45.4384],
+        "zoom": 6.5,
+        "markers": [
+          { "name": "Nice", "coordinates": [7.262, 43.7102] },
+          { "name": "Lodi / Milan", "coordinates": [9.19, 45.4642] },
+          { "name": "Arcole / Rivoli", "coordinates": [10.9916, 45.4384] }
+        ],
+        "routes": [
+          { "from": [7.262, 43.7102], "to": [9.19, 45.4642], "label": "Offensive éclair (1796)" },
+          { "from": [9.19, 45.4642], "to": [10.9916, 45.4384], "label": "Victoires sur l'Autriche" }
+        ]
+      }
+    },
+    {
+      "id": "nap1-italy-doc",
+      "type": "DocumentCutout",
+      "anchorPhrase": "À Montenotte, à Lodi, à Arcole, à Rivoli",
+      "sfx": [
+        { "file": "camera_shutter.wav", "offsetSeconds": 0.0, "volume": 0.35 },
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.25, "volume": 0.30 }
+      ],
+      "props": {
+        "headline": "TRAITÉ DE CAMPO-FORMIO",
+        "date": "17 OCTOBRE 1797",
+        "bodyLines": [
+          "L'Autriche reconnaît les conquêtes françaises en Italie.",
+          "Napoléon négocie en chef d'État, loin du contrôle de Paris.",
+          "Sa légende militaire naît dans la presse européenne."
+        ]
+      }
+    },
+    {
+      "id": "nap1-egypt-map",
+      "type": "MapScene",
+      "anchorPhrase": "Pour éloigner ce général trop ambitieux",
+      "sfx": [
+        { "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ],
+      "props": {
+        "title": "L'EXPÉDITION D'ÉGYPTE (1798 - 1799)",
+        "fromCenter": [5.928, 43.1242],
+        "toCenter": [31.2357, 30.0444],
+        "zoom": 4.2,
+        "markers": [
+          { "name": "Toulon", "coordinates": [5.928, 43.1242] },
+          { "name": "Alexandrie / Aboukir", "coordinates": [29.9187, 31.2001] },
+          { "name": "Le Caire (Pyramides)", "coordinates": [31.2357, 30.0444] }
+        ],
+        "routes": [
+          { "from": [5.928, 43.1242], "to": [29.9187, 31.2001], "label": "Traversée de la Méditerranée" },
+          { "from": [29.9187, 31.2001], "to": [31.2357, 30.0444], "label": "Bataille des Pyramides" }
+        ]
+      }
+    },
+    {
+      "id": "nap1-timeline-rise",
+      "type": "HistoricalTimeline",
+      "anchorPhrase": "À l'été 1799, la situation en France est catastrophique",
+      "sfx": [
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.0, "volume": 0.35 }
+      ],
+      "props": {
+        "eraTitle": "SIX ANS POUR CONQUÉRIR LA FRANCE",
+        "startYear": 1793,
+        "endYear": 1799,
+        "milestones": [
+          {
+            "year": 1793,
+            "yearDisplay": "DÉC. 1793",
+            "title": "Siège de Toulon",
+            "description": "Promu général de brigade à 24 ans."
+          },
+          {
+            "year": 1796,
+            "yearDisplay": "1796 - 1797",
+            "title": "Campagne d'Italie",
+            "description": "Série de victoires qui forgent sa légende."
+          },
+          {
+            "year": 1798,
+            "yearDisplay": "JUIL. 1798",
+            "title": "Expédition d'Égypte",
+            "description": "Victoire des Pyramides et découverte de la pierre de Rosette."
+          },
+          {
+            "year": 1799,
+            "yearDisplay": "NOV. 1799",
+            "title": "18 brumaire",
+            "description": "Renversement du Directoire et naissance du Consulat."
+          }
+        ]
+      }
+    },
+    {
+      "id": "nap1-sieyes",
+      "type": "KenBurns",
+      "anchorPhrase": "Un groupe de conspirateurs, mené par l'abbé Sieyès",
+      "archivalAsset": "emmanuel-joseph-sieyes.jpg",
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.1, "volume": 0.28 }
+      ],
+      "props": {
+        "imageSrc": "archival/emmanuel-joseph-sieyes.jpg",
+        "caption": "L'abbé Sieyès cherche un « sabre » pour renverser le Directoire"
+      }
+    },
+    {
+      "id": "nap1-18-brumaire",
+      "type": "KenBurns",
+      "anchorPhrase": "Les 9 et 10 novembre 1799",
+      "archivalAsset": "estates-general-hall.jpg",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.50 }
+      ],
+      "props": {
+        "imageSrc": "archival/estates-general-hall.jpg",
+        "caption": "18-19 brumaire an VIII : le coup d'État de Saint-Cloud"
+      }
+    },
+    {
+      "id": "nap1-outro-ep2",
+      "type": "TitleCard",
+      "anchorPhrase": "Comment Napoléon a-t-il reconstruit la France",
+      "archivalAsset": "tuileries-palace.jpg",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ],
+      "props": {
+        "chapterNumber": "À SUIVRE : ÉPISODE 2",
+        "eyebrow": "L'ATLAS DE L'HISTOIRE",
+        "title": "Le Sacre de l'Empereur",
+        "subtitle": "Le Code civil, le Consulat et Notre-Dame (1799-1804).",
+        "yearLabel": "1799 - 1804",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/tuileries-palace.jpg"
+      }
+    }
+  ]
+}
