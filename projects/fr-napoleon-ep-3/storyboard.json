@@ -1,0 +1,223 @@
+{
+  "slug": "fr-napoleon-ep-3",
+  "title": "Austerlitz et l'apogée de l'Empire : Comment Napoléon a redessiné l'Europe",
+  "language": "fr",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "-6%",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "showCaptions": true,
+  "scenes": [
+    {
+      "id": "nap3-hook-title",
+      "type": "TitleCard",
+      "anchorPhrase": "Le matin du 2 décembre 1805",
+      "archivalAsset": "hall-of-mirrors.jpg",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.50 },
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.4, "volume": 0.35 }
+      ],
+      "props": {
+        "chapterNumber": "ÉPISODE III // SÉRIE NAPOLÉON",
+        "eyebrow": "L'ATLAS DE L'HISTOIRE",
+        "title": "Austerlitz",
+        "subtitle": "L'apogée de l'Empire et la Grande Armée (1805-1809).",
+        "yearLabel": "1805 - 1809",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/hall-of-mirrors.jpg"
+      }
+    },
+    {
+      "id": "nap3-boulogne-trafalgar-map",
+      "type": "MapScene",
+      "anchorPhrase": "Au printemps 1805, l'obsession de Napoléon",
+      "sfx": [
+        { "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ],
+      "props": {
+        "title": "BOULOGNE, TRAFALGAR & LA MANCHE (1805)",
+        "fromCenter": [1.6132, 50.7264],
+        "toCenter": [-6.0333, 36.1833],
+        "zoom": 4.2,
+        "markers": [
+          { "name": "Camp de Boulogne", "coordinates": [1.6132, 50.7264] },
+          { "name": "Londres", "coordinates": [-0.1276, 51.5072] },
+          { "name": "Cap de Trafalgar", "coordinates": [-6.0333, 36.1833] }
+        ],
+        "routes": [
+          { "from": [1.6132, 50.7264], "to": [-0.1276, 51.5072], "label": "Projet d'invasion abandonné" },
+          { "from": [1.6132, 50.7264], "to": [-6.0333, 36.1833], "label": "Trafalgar (21 oct. 1805)" }
+        ]
+      }
+    },
+    {
+      "id": "nap3-austerlitz-map",
+      "type": "MapScene",
+      "anchorPhrase": "Avant même que la nouvelle de Trafalgar",
+      "sfx": [
+        { "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ],
+      "props": {
+        "title": "LA CAMPAGNE D'AUSTERLITZ (1805)",
+        "fromCenter": [1.6132, 50.7264],
+        "toCenter": [16.8764, 49.1489],
+        "zoom": 4.6,
+        "markers": [
+          { "name": "Boulogne", "coordinates": [1.6132, 50.7264] },
+          { "name": "Ulm", "coordinates": [9.9916, 48.4011] },
+          { "name": "Vienne", "coordinates": [16.3738, 48.2082] },
+          { "name": "Austerlitz", "coordinates": [16.8764, 49.1489] }
+        ],
+        "routes": [
+          { "from": [1.6132, 50.7264], "to": [9.9916, 48.4011], "label": "Marche éclair" },
+          { "from": [9.9916, 48.4011], "to": [16.3738, 48.2082], "label": "Prise de Vienne" },
+          { "from": [16.3738, 48.2082], "to": [16.8764, 49.1489], "label": "2 décembre 1805" }
+        ]
+      }
+    },
+    {
+      "id": "nap3-austerlitz-doc",
+      "type": "DocumentCutout",
+      "anchorPhrase": "La bataille des Trois Empereurs est une victoire écrasante",
+      "sfx": [
+        { "file": "camera_shutter.wav", "offsetSeconds": 0.0, "volume": 0.35 },
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.25, "volume": 0.30 }
+      ],
+      "props": {
+        "headline": "PROCLAMATION D'AUSTERLITZ",
+        "date": "2 DÉCEMBRE 1805",
+        "bodyLines": [
+          "« Soldats, je suis content de vous. »",
+          "« Il vous suffira de dire : j'étais à la bataille d'Austerlitz, »",
+          "« pour que l'on réponde : voilà un brave ! »"
+        ]
+      }
+    },
+    {
+      "id": "nap3-timeline-empire",
+      "type": "HistoricalTimeline",
+      "anchorPhrase": "Les conséquences politiques d'Austerlitz sont immenses",
+      "sfx": [
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.0, "volume": 0.35 }
+      ],
+      "props": {
+        "eraTitle": "L'APOGÉE DU PREMIER EMPIRE (1805 - 1809)",
+        "startYear": 1805,
+        "endYear": 1809,
+        "milestones": [
+          {
+            "year": 1805,
+            "yearDisplay": "DÉC. 1805",
+            "title": "Austerlitz",
+            "description": "Fin du Saint-Empire romain germanique."
+          },
+          {
+            "year": 1806,
+            "yearDisplay": "OCT. 1806",
+            "title": "Iéna & Auerstaedt",
+            "description": "Effondrement de l'armée prussienne, entrée à Berlin."
+          },
+          {
+            "year": 1807,
+            "yearDisplay": "JUIN 1807",
+            "title": "Paix de Tilsit",
+            "description": "Alliance et partage de l'Europe avec la Russie."
+          },
+          {
+            "year": 1809,
+            "yearDisplay": "JUIL. 1809",
+            "title": "Wagram",
+            "description": "Dernière grande victoire décisive sur l'Autriche."
+          }
+        ]
+      }
+    },
+    {
+      "id": "nap3-berlin-tilsit-map",
+      "type": "MapScene",
+      "anchorPhrase": "Le 14 octobre 1806, lors de la double bataille",
+      "sfx": [
+        { "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ],
+      "props": {
+        "title": "D'IÉNA À TILSIT (1806 - 1807)",
+        "fromCenter": [11.5892, 50.9271],
+        "toCenter": [21.8833, 55.0833],
+        "zoom": 4.8,
+        "markers": [
+          { "name": "Iéna / Auerstaedt", "coordinates": [11.5892, 50.9271] },
+          { "name": "Berlin", "coordinates": [13.405, 52.52] },
+          { "name": "Tilsit (Niémen)", "coordinates": [21.8833, 55.0833] }
+        ],
+        "routes": [
+          { "from": [11.5892, 50.9271], "to": [13.405, 52.52], "label": "Prise de Berlin (1806)" },
+          { "from": [13.405, 52.52], "to": [21.8833, 55.0833], "label": "Traité de Tilsit (1807)" }
+        ]
+      }
+    },
+    {
+      "id": "nap3-spain-ulcer",
+      "type": "KenBurns",
+      "anchorPhrase": "Mais derrière ce triomphe se cache la faille fatale",
+      "archivalAsset": "schonbrunn-palace.jpg",
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.1, "volume": 0.25 }
+      ],
+      "props": {
+        "imageSrc": "archival/schonbrunn-palace.jpg",
+        "caption": "Le Blocus continental et le piège de la guerre d'Espagne (1808)"
+      }
+    },
+    {
+      "id": "nap3-wagram",
+      "type": "KenBurns",
+      "anchorPhrase": "Encouragée par les difficultés françaises en Espagne",
+      "archivalAsset": "versailles-palace.jpg",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ],
+      "props": {
+        "imageSrc": "archival/versailles-palace.jpg",
+        "caption": "Juillet 1809 : la bataille géante de Wagram face à l'Autriche"
+      }
+    },
+    {
+      "id": "nap3-empire-chart",
+      "type": "DataChart",
+      "anchorPhrase": "Sur la carte, l'Empire français compte désormais",
+      "sfx": [
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.0, "volume": 0.35 }
+      ],
+      "props": {
+        "mode": "bar",
+        "title": "Évolution de la taille de la France (nombre de départements)",
+        "data": [
+          { "label": "1790 (Révolution)", "value": 83 },
+          { "label": "1804 (Sacre)", "value": 108 },
+          { "label": "1811 (Apogée)", "value": 130 }
+        ],
+        "unit": "",
+        "sourceNote": "Archives nationales, divisions territoriales 1790-1811"
+      }
+    },
+    {
+      "id": "nap3-outro-ep4",
+      "type": "TitleCard",
+      "anchorPhrase": "En juin 1812, Napoléon va commettre l'erreur",
+      "archivalAsset": "tuileries-palace.jpg",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.48 }
+      ],
+      "props": {
+        "chapterNumber": "À SUIVRE : ÉPISODE 4",
+        "eyebrow": "L'ATLAS DE L'HISTOIRE",
+        "title": "La Campagne de Russie",
+        "subtitle": "L'erreur fatale qui a brisé la Grande Armée (1812).",
+        "yearLabel": "1812",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/tuileries-palace.jpg"
+      }
+    }
+  ]
+}
