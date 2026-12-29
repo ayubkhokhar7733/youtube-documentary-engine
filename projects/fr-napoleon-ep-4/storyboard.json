@@ -1,0 +1,187 @@
+{
+  "slug": "fr-napoleon-ep-4",
+  "title": "La Campagne de Russie : L'erreur fatale qui a brisé la Grande Armée",
+  "language": "fr",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "-6%",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "showCaptions": true,
+  "scenes": [
+    {
+      "id": "nap4-hook-title",
+      "type": "TitleCard",
+      "anchorPhrase": "Le 24 juin 1812, à l'aube",
+      "archivalAsset": "peter-the-great.jpg",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.50 },
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.4, "volume": 0.35 }
+      ],
+      "props": {
+        "chapterNumber": "ÉPISODE IV // SÉRIE NAPOLÉON",
+        "eyebrow": "L'ATLAS DE L'HISTOIRE",
+        "title": "La Campagne de Russie",
+        "subtitle": "L'erreur fatale qui a brisé la Grande Armée (1812).",
+        "yearLabel": "1812",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/peter-the-great.jpg"
+      }
+    },
+    {
+      "id": "nap4-niemen-moscow-map",
+      "type": "MapScene",
+      "anchorPhrase": "Dès les premiers jours de l'invasion",
+      "sfx": [
+        { "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ],
+      "props": {
+        "title": "L'AVANCE VERS MOSCOU (JUIN - SEPT. 1812)",
+        "fromCenter": [23.8813, 54.8985],
+        "toCenter": [37.6173, 55.7558],
+        "zoom": 4.2,
+        "markers": [
+          { "name": "Niémen (Kaunas)", "coordinates": [23.8813, 54.8985] },
+          { "name": "Smolensk", "coordinates": [32.0401, 54.7818] },
+          { "name": "Borodino", "coordinates": [35.8211, 55.5186] },
+          { "name": "Moscou", "coordinates": [37.6173, 55.7558] }
+        ],
+        "routes": [
+          { "from": [23.8813, 54.8985], "to": [32.0401, 54.7818], "label": "Terre brûlée" },
+          { "from": [32.0401, 54.7818], "to": [35.8211, 55.5186], "label": "La Moskova (7 sept.)" },
+          { "from": [35.8211, 55.5186], "to": [37.6173, 55.7558], "label": "Entrée à Moscou" }
+        ]
+      }
+    },
+    {
+      "id": "nap4-borodino",
+      "type": "KenBurns",
+      "anchorPhrase": "Le 7 septembre 1812, à cent vingt kilomètres",
+      "archivalAsset": "seven-years-war.jpg",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ],
+      "props": {
+        "imageSrc": "archival/seven-years-war.jpg",
+        "caption": "7 septembre 1812 : la bataille sanglante de la Moskova (Borodino)"
+      }
+    },
+    {
+      "id": "nap4-moscow-fire-doc",
+      "type": "DocumentCutout",
+      "anchorPhrase": "Le soir même, des incendies éclatent partout",
+      "sfx": [
+        { "file": "camera_shutter.wav", "offsetSeconds": 0.0, "volume": 0.35 },
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.25, "volume": 0.30 }
+      ],
+      "props": {
+        "headline": "L'INCENDIE DE MOSCOU",
+        "date": "14 - 18 SEPTEMBRE 1812",
+        "bodyLines": [
+          "La cité est évacuée et livrée aux flammes sur ordre du gouverneur.",
+          "Napoléon attend cinq semaines une réponse du tsar Alexandre Ier.",
+          "Le silence de Saint-Pétersbourg scelle le sort de la Grande Armée."
+        ]
+      }
+    },
+    {
+      "id": "nap4-retreat-timeline",
+      "type": "HistoricalTimeline",
+      "anchorPhrase": "Le 19 octobre 1812, alors que les premiers flocons",
+      "sfx": [
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.0, "volume": 0.35 }
+      ],
+      "props": {
+        "eraTitle": "LA RETRAITE DE RUSSIE (1812)",
+        "startYear": 1812,
+        "endYear": 1812,
+        "milestones": [
+          {
+            "year": 1812,
+            "yearDisplay": "24 JUIN",
+            "title": "Passage du Niémen",
+            "description": "600 000 hommes entrent en Russie."
+          },
+          {
+            "year": 1812,
+            "yearDisplay": "7 SEPT.",
+            "title": "La Moskova (Borodino)",
+            "description": "Plus de 70 000 morts et blessés en une journée."
+          },
+          {
+            "year": 1812,
+            "yearDisplay": "19 OCT.",
+            "title": "Début de la retraite",
+            "description": "L'hiver russe frappe une armée sans vivres."
+          },
+          {
+            "year": 1812,
+            "yearDisplay": "26-29 NOV.",
+            "title": "La Bérézina",
+            "description": "Les pontonniers sauvent les restes de l'armée."
+          }
+        ]
+      }
+    },
+    {
+      "id": "nap4-berezina-map",
+      "type": "MapScene",
+      "anchorPhrase": "Fin novembre 1812, les restes de la Grande Armée",
+      "sfx": [
+        { "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ],
+      "props": {
+        "title": "LA RETRAITE ET LA BÉRÉZINA (NOV. 1812)",
+        "fromCenter": [37.6173, 55.7558],
+        "toCenter": [28.3667, 54.3167],
+        "zoom": 4.4,
+        "markers": [
+          { "name": "Moscou", "coordinates": [37.6173, 55.7558] },
+          { "name": "Maloyaroslavets", "coordinates": [36.4667, 55.0167] },
+          { "name": "Bérézina (Studienka)", "coordinates": [28.3667, 54.3167] }
+        ],
+        "routes": [
+          { "from": [37.6173, 55.7558], "to": [36.4667, 55.0167], "label": "Route bloquée" },
+          { "from": [36.4667, 55.0167], "to": [28.3667, 54.3167], "label": "Retraite sous -30°C" }
+        ]
+      }
+    },
+    {
+      "id": "nap4-losses-chart",
+      "type": "DataChart",
+      "anchorPhrase": "Le bilan de la campagne de Russie est apocalyptique",
+      "sfx": [
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.0, "volume": 0.35 }
+      ],
+      "props": {
+        "mode": "bar",
+        "title": "Effectifs de la Grande Armée en 1812 (en milliers d'hommes)",
+        "data": [
+          { "label": "Départ (juin 1812)", "value": 600 },
+          { "label": "Moscou (sept. 1812)", "value": 100 },
+          { "label": "Survivants (déc. 1812)", "value": 50 }
+        ],
+        "unit": "k",
+        "sourceNote": "Estimations historiques (Adam Zamoyski / Thierry Lentz)"
+      }
+    },
+    {
+      "id": "nap4-outro-ep5",
+      "type": "TitleCard",
+      "anchorPhrase": "Comment Napoléon a-t-il livré sa dernière campagne",
+      "archivalAsset": "tuileries-palace.jpg",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.48 }
+      ],
+      "props": {
+        "chapterNumber": "À SUIVRE : ÉPISODE 5 (FINALE)",
+        "eyebrow": "L'ATLAS DE L'HISTOIRE",
+        "title": "Waterloo et Sainte-Hélène",
+        "subtitle": "Les Cent-Jours et la chute de l'aigle (1814-1821).",
+        "yearLabel": "1814 - 1821",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/tuileries-palace.jpg"
+      }
+    }
+  ]
+}
