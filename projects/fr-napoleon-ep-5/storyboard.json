@@ -1,0 +1,181 @@
+{
+  "slug": "fr-napoleon-ep-5",
+  "title": "Waterloo et Sainte-Hélène : Les Cent-Jours et la chute de l'aigle",
+  "language": "fr",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "-6%",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "showCaptions": true,
+  "scenes": [
+    {
+      "id": "nap5-hook-title",
+      "type": "TitleCard",
+      "anchorPhrase": "Le dimanche 18 juin 1815, sous un ciel chargé de pluie",
+      "archivalAsset": "hotel-des-invalides.jpg",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.50 },
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.4, "volume": 0.35 }
+      ],
+      "props": {
+        "chapterNumber": "ÉPISODE V // FINALE DE LA SÉRIE",
+        "eyebrow": "L'ATLAS DE L'HISTOIRE",
+        "title": "Waterloo et Sainte-Hélène",
+        "subtitle": "Les Cent-Jours et la chute de l'aigle (1814-1821).",
+        "yearLabel": "1814 - 1821",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/hotel-des-invalides.jpg"
+      }
+    },
+    {
+      "id": "nap5-leipzig-elbe",
+      "type": "MapScene",
+      "anchorPhrase": "Après le désastre de Russie en 1812",
+      "sfx": [
+        { "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ],
+      "props": {
+        "title": "DE LEIPZIG À L'ÎLE D'ELBE (1813 - 1814)",
+        "fromCenter": [12.3731, 51.3397],
+        "toCenter": [10.2833, 42.7833],
+        "zoom": 4.5,
+        "markers": [
+          { "name": "Leipzig", "coordinates": [12.3731, 51.3397] },
+          { "name": "Fontainebleau / Paris", "coordinates": [2.7016, 48.4047] },
+          { "name": "Île d'Elbe", "coordinates": [10.2833, 42.7833] }
+        ],
+        "routes": [
+          { "from": [12.3731, 51.3397], "to": [2.7016, 48.4047], "label": "Campagne de France (1814)" },
+          { "from": [2.7016, 48.4047], "to": [10.2833, 42.7833], "label": "Premier exil (avril 1814)" }
+        ]
+      }
+    },
+    {
+      "id": "nap5-flight-of-eagle",
+      "type": "MapScene",
+      "anchorPhrase": "Le 26 février 1815, Napoléon prend une décision folle",
+      "sfx": [
+        { "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.45 }
+      ],
+      "props": {
+        "title": "LE VOL DE L'AIGLE (MARS 1815)",
+        "fromCenter": [10.2833, 42.7833],
+        "toCenter": [2.3522, 48.8566],
+        "zoom": 5.0,
+        "markers": [
+          { "name": "Île d'Elbe", "coordinates": [10.2833, 42.7833] },
+          { "name": "Golfe-Juan", "coordinates": [7.0736, 43.5675] },
+          { "name": "Grenoble (Laffrey)", "coordinates": [5.7736, 45.0247] },
+          { "name": "Paris (Tuileries)", "coordinates": [2.3522, 48.8566] }
+        ],
+        "routes": [
+          { "from": [10.2833, 42.7833], "to": [7.0736, 43.5675], "label": "Débarquement (1er mars)" },
+          { "from": [7.0736, 43.5675], "to": [5.7736, 45.0247], "label": "Route Napoléon" },
+          { "from": [5.7736, 45.0247], "to": [2.3522, 48.8566], "label": "Entrée à Paris (20 mars)" }
+        ]
+      }
+    },
+    {
+      "id": "nap5-hundred-days-tuileries",
+      "type": "KenBurns",
+      "anchorPhrase": "Les Cent-Jours viennent de commencer",
+      "archivalAsset": "tuileries-palace.jpg",
+      "sfx": [
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.1, "volume": 0.25 }
+      ],
+      "props": {
+        "imageSrc": "archival/tuileries-palace.jpg",
+        "caption": "Mars 1815 : Napoléon retrouve les Tuileries face à l'Europe coalisée"
+      }
+    },
+    {
+      "id": "nap5-waterloo-battle",
+      "type": "KenBurns",
+      "anchorPhrase": "Le 18 juin 1815, une pluie torrentielle",
+      "archivalAsset": "seven-years-war.jpg",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.50 }
+      ],
+      "props": {
+        "imageSrc": "archival/seven-years-war.jpg",
+        "caption": "18 juin 1815 : la bataille décisive de Waterloo"
+      }
+    },
+    {
+      "id": "nap5-timeline-fall",
+      "type": "HistoricalTimeline",
+      "anchorPhrase": "De retour à Paris, Napoléon comprend que tout est fini",
+      "sfx": [
+        { "file": "typewriter_click.wav", "offsetSeconds": 0.0, "volume": 0.35 }
+      ],
+      "props": {
+        "eraTitle": "LA CHUTE DE L'AIGLE (1814 - 1821)",
+        "startYear": 1814,
+        "endYear": 1821,
+        "milestones": [
+          {
+            "year": 1814,
+            "yearDisplay": "AVR. 1814",
+            "title": "Première abdication",
+            "description": "Exil sur l'île d'Elbe."
+          },
+          {
+            "year": 1815,
+            "yearDisplay": "18 JUIN 1815",
+            "title": "Waterloo",
+            "description": "Défaite finale face à Wellington et Blücher."
+          },
+          {
+            "year": 1815,
+            "yearDisplay": "OCT. 1815",
+            "title": "Sainte-Hélène",
+            "description": "Déportation dans l'Atlantique Sud."
+          },
+          {
+            "year": 1821,
+            "yearDisplay": "5 MAI 1821",
+            "title": "Mort de Napoléon",
+            "description": "L'Empereur s'éteint à Longwood House à 51 ans."
+          }
+        ]
+      }
+    },
+    {
+      "id": "nap5-memorial-doc",
+      "type": "DocumentCutout",
+      "anchorPhrase": "Pendant près de six ans, il dicte ses mémoires",
+      "sfx": [
+        { "file": "camera_shutter.wav", "offsetSeconds": 0.0, "volume": 0.35 },
+        { "file": "paper_rustle.wav", "offsetSeconds": 0.25, "volume": 0.30 }
+      ],
+      "props": {
+        "headline": "LE MÉMORIAL DE SAINTE-HÉLÈNE",
+        "date": "1815 - 1821",
+        "bodyLines": [
+          "Dicté à Emmanuel de Las Cases sur le rocher de Sainte-Hélène.",
+          "Napoléon y forge sa légende politique et militaire.",
+          "Le texte devient l'un des plus grands succès du XIXe siècle."
+        ]
+      }
+    },
+    {
+      "id": "nap5-outro-invalides",
+      "type": "TitleCard",
+      "anchorPhrase": "Dix-neuf ans plus tard, en 1840",
+      "archivalAsset": "hotel-des-invalides.jpg",
+      "sfx": [
+        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.48 }
+      ],
+      "props": {
+        "chapterNumber": "FIN DE LA SÉRIE",
+        "eyebrow": "L'ATLAS DE L'HISTOIRE",
+        "title": "L'Héritage de Napoléon",
+        "subtitle": "Merci d'avoir suivi toute la série sur Napoléon Bonaparte.",
+        "yearLabel": "1769 - 1821",
+        "accentColor": "#f5b942",
+        "backgroundImage": "archival/hotel-des-invalides.jpg"
+      }
+    }
+  ]
+}
