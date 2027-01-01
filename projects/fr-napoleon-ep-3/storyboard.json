@@ -1,6 +1,6 @@
 {
   "slug": "fr-napoleon-ep-3",
-  "title": "Austerlitz et l'apogée de l'Empire : Comment Napoléon a redessiné l'Europe",
+  "title": "Austerlitz : Comment Napoléon a redessiné la carte de l'Europe",
   "language": "fr",
   "voice": "fr-FR-HenriNeural",
   "rate": "-6%",
@@ -8,12 +8,28 @@
   "width": 1920,
   "height": 1080,
   "showCaptions": true,
+  "archivalAssets": [
+    { "name": "battle-of-austerlitz", "query": "Battle of Austerlitz" },
+    { "name": "battle-of-trafalgar", "query": "Battle of Trafalgar" },
+    { "name": "horatio-nelson", "query": "Horatio Nelson" },
+    { "name": "william-pitt-younger", "query": "William Pitt the Younger" },
+    { "name": "battle-of-ulm", "query": "Battle of Ulm" },
+    { "name": "alexander-i-russia", "query": "Alexander I of Russia" },
+    { "name": "battle-of-jena", "query": "Battle of Jena-Auerstedt" },
+    { "name": "louis-nicolas-davout", "query": "Louis-Nicolas Davout" },
+    { "name": "battle-of-eylau", "query": "Battle of Eylau" },
+    { "name": "battle-of-friedland", "query": "Battle of Friedland" },
+    { "name": "treaties-of-tilsit", "query": "Treaties of Tilsit" },
+    { "name": "dos-de-mayo", "query": "The Second of May 1808" },
+    { "name": "duke-of-wellington", "query": "Arthur Wellesley, 1st Duke of Wellington" },
+    { "name": "battle-of-wagram", "query": "Battle of Wagram" },
+    { "name": "marie-louise-austria", "query": "Marie Louise, Duchess of Parma" }
+  ],
   "scenes": [
     {
       "id": "nap3-hook-title",
       "type": "TitleCard",
       "anchorPhrase": "Le matin du 2 décembre 1805",
-      "archivalAsset": "hall-of-mirrors.jpg",
       "sfx": [
         { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.50 },
         { "file": "typewriter_click.wav", "offsetSeconds": 0.4, "volume": 0.35 }
@@ -22,57 +38,126 @@
         "chapterNumber": "ÉPISODE III // SÉRIE NAPOLÉON",
         "eyebrow": "L'ATLAS DE L'HISTOIRE",
         "title": "Austerlitz",
-        "subtitle": "L'apogée de l'Empire et la Grande Armée (1805-1809).",
+        "subtitle": "Comment Napoléon a redessiné la carte de l'Europe (1805-1809).",
         "yearLabel": "1805 - 1809",
         "accentColor": "#f5b942",
-        "backgroundImage": "archival/hall-of-mirrors.jpg"
+        "backgroundImage": "archival/battle-of-austerlitz.jpg"
       }
     },
     {
-      "id": "nap3-boulogne-trafalgar-map",
+      "id": "nap3-hook-pratzen",
+      "type": "KenBurns",
+      "anchorPhrase": "Puis le soleil d'hiver perce soudain les nuages",
+      "sfx": [{ "file": "paper_rustle.wav", "offsetSeconds": 0.1, "volume": 0.25 }],
+      "props": {
+        "imageSrc": "archival/battle-of-austerlitz.jpg",
+        "caption": "2 décembre 1805 : le soleil d'Austerlitz perce le brouillard de Moravie"
+      }
+    },
+    {
+      "id": "nap3-boulogne-camp",
       "type": "MapScene",
       "anchorPhrase": "Au printemps 1805, l'obsession de Napoléon",
-      "sfx": [
-        { "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.45 }
-      ],
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.45 }],
       "props": {
-        "title": "BOULOGNE, TRAFALGAR & LA MANCHE (1805)",
+        "title": "LE CAMP DE BOULOGNE & LA MANCHE (1805)",
         "fromCenter": [1.6132, 50.7264],
-        "toCenter": [-6.0333, 36.1833],
-        "zoom": 4.2,
+        "toCenter": [-0.1276, 51.5072],
+        "zoom": 6.2,
         "markers": [
           { "name": "Camp de Boulogne", "coordinates": [1.6132, 50.7264] },
-          { "name": "Londres", "coordinates": [-0.1276, 51.5072] },
-          { "name": "Cap de Trafalgar", "coordinates": [-6.0333, 36.1833] }
+          { "name": "Londres", "coordinates": [-0.1276, 51.5072] }
         ],
         "routes": [
-          { "from": [1.6132, 50.7264], "to": [-0.1276, 51.5072], "label": "Projet d'invasion abandonné" },
-          { "from": [1.6132, 50.7264], "to": [-6.0333, 36.1833], "label": "Trafalgar (21 oct. 1805)" }
+          { "from": [1.6132, 50.7264], "to": [-0.1276, 51.5072], "label": "200 000 hommes prêts à traverser" }
         ]
       }
     },
     {
-      "id": "nap3-austerlitz-map",
+      "id": "nap3-pitt-coalition",
+      "type": "KenBurns",
+      "anchorPhrase": "Mais à Londres, le Premier ministre William Pitt",
+      "sfx": [{ "file": "paper_rustle.wav", "offsetSeconds": 0.1, "volume": 0.25 }],
+      "props": {
+        "imageSrc": "archival/william-pitt-younger.jpg",
+        "caption": "William Pitt finance la troisième coalition contre la France"
+      }
+    },
+    {
+      "id": "nap3-trafalgar-battle",
+      "type": "KenBurns",
+      "anchorPhrase": "Le 21 octobre 1805, le rêve d'invasion s'effondre",
+      "sfx": [{ "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.45 }],
+      "props": {
+        "imageSrc": "archival/battle-of-trafalgar.jpg",
+        "caption": "21 octobre 1805 : la bataille navale de Trafalgar"
+      }
+    },
+    {
+      "id": "nap3-nelson-legacy",
+      "type": "KenBurns",
+      "anchorPhrase": "Napoléon ne pourra plus jamais envahir l'Angleterre",
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.0, "volume": 0.30 }],
+      "props": {
+        "imageSrc": "archival/horatio-nelson.jpg",
+        "caption": "L'amiral Horatio Nelson assure la suprématie navale britannique"
+      }
+    },
+    {
+      "id": "nap3-corps-system",
       "type": "MapScene",
       "anchorPhrase": "Avant même que la nouvelle de Trafalgar",
-      "sfx": [
-        { "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.45 }
-      ],
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.45 }],
       "props": {
-        "title": "LA CAMPAGNE D'AUSTERLITZ (1805)",
+        "title": "LA MARCHE ÉCLAIR VERS LE DANUBE (1805)",
         "fromCenter": [1.6132, 50.7264],
-        "toCenter": [16.8764, 49.1489],
-        "zoom": 4.6,
+        "toCenter": [9.9916, 48.4011],
+        "zoom": 5.2,
         "markers": [
           { "name": "Boulogne", "coordinates": [1.6132, 50.7264] },
-          { "name": "Ulm", "coordinates": [9.9916, 48.4011] },
-          { "name": "Vienne", "coordinates": [16.3738, 48.2082] },
-          { "name": "Austerlitz", "coordinates": [16.8764, 49.1489] }
+          { "name": "Ulm", "coordinates": [9.9916, 48.4011] }
         ],
         "routes": [
-          { "from": [1.6132, 50.7264], "to": [9.9916, 48.4011], "label": "Marche éclair" },
-          { "from": [9.9916, 48.4011], "to": [16.3738, 48.2082], "label": "Prise de Vienne" },
-          { "from": [16.3738, 48.2082], "to": [16.8764, 49.1489], "label": "2 décembre 1805" }
+          { "from": [1.6132, 50.7264], "to": [9.9916, 48.4011], "label": "Les corps d'armée marchent vers l'est" }
+        ]
+      }
+    },
+    {
+      "id": "nap3-ulm-surrender",
+      "type": "KenBurns",
+      "anchorPhrase": "En octobre 1805, cette manœuvre éclair",
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.0, "volume": 0.35 }],
+      "props": {
+        "imageSrc": "archival/battle-of-ulm.jpg",
+        "caption": "Octobre 1805 : reddition de 60 000 Autrichiens à Ulm"
+      }
+    },
+    {
+      "id": "nap3-tsar-alexander",
+      "type": "KenBurns",
+      "anchorPhrase": "Mais la guerre n'est pas finie",
+      "sfx": [{ "file": "paper_rustle.wav", "offsetSeconds": 0.1, "volume": 0.25 }],
+      "props": {
+        "imageSrc": "archival/alexander-i-russia.jpg",
+        "caption": "Le tsar Alexandre Ier rejoint les restes de l'armée autrichienne"
+      }
+    },
+    {
+      "id": "nap3-austerlitz-trap",
+      "type": "MapScene",
+      "anchorPhrase": "Il feint la faiblesse",
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.45 }],
+      "props": {
+        "title": "LE PIÈGE D'AUSTERLITZ (2 DÉC. 1805)",
+        "fromCenter": [16.3738, 48.2082],
+        "toCenter": [16.8764, 49.1489],
+        "zoom": 7.5,
+        "markers": [
+          { "name": "Vienne", "coordinates": [16.3738, 48.2082] },
+          { "name": "Austerlitz (Pratzen)", "coordinates": [16.8764, 49.1489] }
+        ],
+        "routes": [
+          { "from": [16.3738, 48.2082], "to": [16.8764, 49.1489], "label": "Offensives vers le plateau de Pratzen" }
         ]
       }
     },
@@ -98,97 +183,133 @@
       "id": "nap3-timeline-empire",
       "type": "HistoricalTimeline",
       "anchorPhrase": "Les conséquences politiques d'Austerlitz sont immenses",
-      "sfx": [
-        { "file": "typewriter_click.wav", "offsetSeconds": 0.0, "volume": 0.35 }
-      ],
+      "sfx": [{ "file": "typewriter_click.wav", "offsetSeconds": 0.0, "volume": 0.35 }],
       "props": {
         "eraTitle": "L'APOGÉE DU PREMIER EMPIRE (1805 - 1809)",
         "startYear": 1805,
         "endYear": 1809,
         "milestones": [
-          {
-            "year": 1805,
-            "yearDisplay": "DÉC. 1805",
-            "title": "Austerlitz",
-            "description": "Fin du Saint-Empire romain germanique."
-          },
-          {
-            "year": 1806,
-            "yearDisplay": "OCT. 1806",
-            "title": "Iéna & Auerstaedt",
-            "description": "Effondrement de l'armée prussienne, entrée à Berlin."
-          },
-          {
-            "year": 1807,
-            "yearDisplay": "JUIN 1807",
-            "title": "Paix de Tilsit",
-            "description": "Alliance et partage de l'Europe avec la Russie."
-          },
-          {
-            "year": 1809,
-            "yearDisplay": "JUIL. 1809",
-            "title": "Wagram",
-            "description": "Dernière grande victoire décisive sur l'Autriche."
-          }
+          { "year": 1805, "yearDisplay": "DÉC. 1805", "title": "Austerlitz", "description": "Fin du Saint-Empire romain germanique." },
+          { "year": 1806, "yearDisplay": "OCT. 1806", "title": "Iéna & Auerstaedt", "description": "Effondrement de la Prusse, entrée à Berlin." },
+          { "year": 1807, "yearDisplay": "JUIN 1807", "title": "Paix de Tilsit", "description": "Alliance et partage de l'Europe avec la Russie." },
+          { "year": 1809, "yearDisplay": "JUIL. 1809", "title": "Wagram", "description": "Dernière grande victoire décisive sur l'Autriche." }
         ]
       }
     },
     {
-      "id": "nap3-berlin-tilsit-map",
-      "type": "MapScene",
+      "id": "nap3-jena-battle",
+      "type": "KenBurns",
       "anchorPhrase": "Le 14 octobre 1806, lors de la double bataille",
-      "sfx": [
-        { "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.45 }
-      ],
+      "sfx": [{ "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.45 }],
       "props": {
-        "title": "D'IÉNA À TILSIT (1806 - 1807)",
-        "fromCenter": [11.5892, 50.9271],
-        "toCenter": [21.8833, 55.0833],
-        "zoom": 4.8,
+        "imageSrc": "archival/battle-of-jena.jpg",
+        "caption": "14 octobre 1806 : l'armée prussienne est écrasée à Iéna"
+      }
+    },
+    {
+      "id": "nap3-davout-auerstaedt",
+      "type": "KenBurns",
+      "anchorPhrase": "Le maréchal Davout accomplit l'un des plus grands exploits",
+      "sfx": [{ "file": "paper_rustle.wav", "offsetSeconds": 0.1, "volume": 0.25 }],
+      "props": {
+        "imageSrc": "archival/louis-nicolas-davout.jpg",
+        "caption": "Le maréchal Davout triomphe à un contre deux à Auerstaedt"
+      }
+    },
+    {
+      "id": "nap3-eylau-winter",
+      "type": "KenBurns",
+      "anchorPhrase": "Pourtant, la Russie résiste toujours",
+      "sfx": [{ "file": "paper_rustle.wav", "offsetSeconds": 0.1, "volume": 0.25 }],
+      "props": {
+        "imageSrc": "archival/battle-of-eylau.jpg",
+        "caption": "Février 1807 : le bain de sang indécis d'Eylau dans la neige"
+      }
+    },
+    {
+      "id": "nap3-friedland-victory",
+      "type": "KenBurns",
+      "anchorPhrase": "Il faut attendre le 14 juin 1807",
+      "sfx": [{ "file": "camera_shutter.wav", "offsetSeconds": 0.0, "volume": 0.35 }],
+      "props": {
+        "imageSrc": "archival/battle-of-friedland.jpg",
+        "caption": "14 juin 1807 : la victoire décisive de Friedland"
+      }
+    },
+    {
+      "id": "nap3-tilsit-raft",
+      "type": "KenBurns",
+      "anchorPhrase": "Les 25 et 26 juin 1807, les deux hommes",
+      "sfx": [{ "file": "paper_rustle.wav", "offsetSeconds": 0.1, "volume": 0.25 }],
+      "props": {
+        "imageSrc": "archival/treaties-of-tilsit.jpg",
+        "caption": "25 juin 1807 : Napoléon et Alexandre Ier sur le radeau de Tilsit"
+      }
+    },
+    {
+      "id": "nap3-blocus-map",
+      "type": "MapScene",
+      "anchorPhrase": "Mais derrière ce triomphe se cache la faille fatale",
+      "sfx": [{ "file": "map_whoosh.wav", "offsetSeconds": 0.0, "volume": 0.45 }],
+      "props": {
+        "title": "LE BLOCUS CONTINENTAL & L'ESPAGNE (1806 - 1808)",
+        "fromCenter": [13.405, 52.52],
+        "toCenter": [-3.7038, 40.4168],
+        "zoom": 4.2,
         "markers": [
-          { "name": "Iéna / Auerstaedt", "coordinates": [11.5892, 50.9271] },
-          { "name": "Berlin", "coordinates": [13.405, 52.52] },
-          { "name": "Tilsit (Niémen)", "coordinates": [21.8833, 55.0833] }
+          { "name": "Berlin (Décret du Blocus)", "coordinates": [13.405, 52.52] },
+          { "name": "Madrid", "coordinates": [-3.7038, 40.4168] }
         ],
         "routes": [
-          { "from": [11.5892, 50.9271], "to": [13.405, 52.52], "label": "Prise de Berlin (1806)" },
-          { "from": [13.405, 52.52], "to": [21.8833, 55.0833], "label": "Traité de Tilsit (1807)" }
+          { "from": [13.405, 52.52], "to": [-3.7038, 40.4168], "label": "Fermer les ports européens à Londres" }
         ]
       }
     },
     {
-      "id": "nap3-spain-ulcer",
+      "id": "nap3-dos-de-mayo",
       "type": "KenBurns",
-      "anchorPhrase": "Mais derrière ce triomphe se cache la faille fatale",
-      "archivalAsset": "schonbrunn-palace.jpg",
-      "sfx": [
-        { "file": "paper_rustle.wav", "offsetSeconds": 0.1, "volume": 0.25 }
-      ],
+      "anchorPhrase": "Le 2 mai 1808, le peuple de Madrid",
+      "sfx": [{ "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.45 }],
       "props": {
-        "imageSrc": "archival/schonbrunn-palace.jpg",
-        "caption": "Le Blocus continental et le piège de la guerre d'Espagne (1808)"
+        "imageSrc": "archival/dos-de-mayo.jpg",
+        "caption": "2 mai 1808 : le soulèvement de Madrid peint par Goya"
       }
     },
     {
-      "id": "nap3-wagram",
+      "id": "nap3-wellington-guerrilla",
+      "type": "KenBurns",
+      "anchorPhrase": "C'est le début d'une guerre impitoyable",
+      "sfx": [{ "file": "paper_rustle.wav", "offsetSeconds": 0.1, "volume": 0.25 }],
+      "props": {
+        "imageSrc": "archival/duke-of-wellington.jpg",
+        "caption": "Arthur Wellesley (Wellington) soutient la guérilla espagnole"
+      }
+    },
+    {
+      "id": "nap3-wagram-battle",
       "type": "KenBurns",
       "anchorPhrase": "Encouragée par les difficultés françaises en Espagne",
-      "archivalAsset": "versailles-palace.jpg",
-      "sfx": [
-        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.45 }
-      ],
+      "sfx": [{ "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.45 }],
       "props": {
-        "imageSrc": "archival/versailles-palace.jpg",
-        "caption": "Juillet 1809 : la bataille géante de Wagram face à l'Autriche"
+        "imageSrc": "archival/battle-of-wagram.jpg",
+        "caption": "5-6 juillet 1809 : la bataille géante de Wagram"
+      }
+    },
+    {
+      "id": "nap3-marie-louise",
+      "type": "KenBurns",
+      "anchorPhrase": "En 1810, pour assurer sa dynastie",
+      "sfx": [{ "file": "paper_rustle.wav", "offsetSeconds": 0.1, "volume": 0.25 }],
+      "props": {
+        "imageSrc": "archival/marie-louise-austria.jpg",
+        "caption": "1810 : mariage avec l'archiduchesse Marie-Louise d'Autriche"
       }
     },
     {
       "id": "nap3-empire-chart",
       "type": "DataChart",
       "anchorPhrase": "Sur la carte, l'Empire français compte désormais",
-      "sfx": [
-        { "file": "typewriter_click.wav", "offsetSeconds": 0.0, "volume": 0.35 }
-      ],
+      "sfx": [{ "file": "typewriter_click.wav", "offsetSeconds": 0.0, "volume": 0.35 }],
       "props": {
         "mode": "bar",
         "title": "Évolution de la taille de la France (nombre de départements)",
@@ -205,10 +326,7 @@
       "id": "nap3-outro-ep4",
       "type": "TitleCard",
       "anchorPhrase": "En juin 1812, Napoléon va commettre l'erreur",
-      "archivalAsset": "tuileries-palace.jpg",
-      "sfx": [
-        { "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.48 }
-      ],
+      "sfx": [{ "file": "bass_riser.wav", "offsetSeconds": 0.0, "volume": 0.48 }],
       "props": {
         "chapterNumber": "À SUIVRE : ÉPISODE 4",
         "eyebrow": "L'ATLAS DE L'HISTOIRE",
@@ -216,7 +334,7 @@
         "subtitle": "L'erreur fatale qui a brisé la Grande Armée (1812).",
         "yearLabel": "1812",
         "accentColor": "#f5b942",
-        "backgroundImage": "archival/tuileries-palace.jpg"
+        "backgroundImage": "archival/battle-of-eylau.jpg"
       }
     }
   ]
